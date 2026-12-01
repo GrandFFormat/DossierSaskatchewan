@@ -1,10 +1,731 @@
 {
  "source": "https://www.sasklobbyistregistry.ca/search-the-registry/",
  "attribution": "Saskatchewan Lobbyist Registry — Office of the Registrar of Lobbyists",
- "scrapedAt": "2026-11-24T02:46:18.331Z",
+ "scrapedAt": "2026-12-01T06:28:19.008Z",
  "total": 327,
  "complet": true,
  "inscriptions": [
+  {
+   "id": "05141951-d6ec-f111-995f-a4c91dd46f4a",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=05141951-d6ec-f111-995f-a4c91dd46f4a",
+   "organisation": "Saskatchewan Trucking Association",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-11-30",
+   "version": "22 of 22",
+   "detail": {
+    "numero": "1016-1341-22",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-11-30",
+    "effetLe": "2026-11-30",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Work with stakeholders to improve regulation and policy for the transport industry in Saskatchewan whether it be thru safety, employment practices, training and infrastructure. Activities we are involved with include the New West Partnership, Wide Base Tires, Phase II Green House Gas Emissions, LCV, Regina By Pass, Boat Tails, Vehicle Weights & Dimensions, ELD, MELT, Trucking HR Policy",
+      "sujets": [
+       "Economic Development",
+       "Employment & Training",
+       "Infrastructure",
+       "Transportation"
+      ],
+      "categories": [
+       "Grant or Financial Benefit",
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "SGI standardized entry level training, vehicle standards, autofund",
+      "sujets": [
+       "Education",
+       "Employment & Training",
+       "Workplace Safety"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Solutions to the truck driver training funding gap, approach to immigration in for the trucking industry, creating more truck drivers, the set of solutions to a truck driver supply issue.",
+      "sujets": [
+       "Economic Development",
+       "Education",
+       "Employment & Training",
+       "International Trade"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Rest stop infrastructure",
+      "sujets": [
+       "Infrastructure"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Amend Provincial Hours of Service and adoption of ELD's for all carriers in the province of SK",
+      "sujets": [
+       "Transportation"
+      ],
+      "categories": [
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Allow the use of Marked Diesel in Reefer trailers in Saskatchewan",
+      "sujets": [
+       "Finance & Budget"
+      ],
+      "categories": [
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Advocate for more Highway Patrol to ensure safety on highways with open weigh scales and additional Commercial Vehicle Inspections",
+      "sujets": [
+       "Law Enforcement"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     }
+    ],
+    "institutions": [
+     "Community Safety",
+     "Crown Investments Corporation",
+     "Legislative Assembly",
+     "Government Relations",
+     "Highways",
+     "Labour Relations & Workplace Safety",
+     "Trade and Export Development",
+     "Finance",
+     "Saskatchewan Government Insurance (SGI)",
+     "Saskatchewan Worker's Compensation Board",
+     "Immigration and Career Training",
+     "Executive Council",
+     "Apprenticeship and Trade Certification Commission",
+     "Education",
+     "Advanced Education",
+     "Environment",
+     "Status of Women",
+     "Global Transportation Hub"
+    ],
+    "ministres": [
+     {
+      "nom": "Jim Reiter",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Crown Investments Corporation"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Saskatchewan Government Insurance (SGI)"
+     },
+     {
+      "nom": "Everett Hindley",
+      "institution": "Education"
+     },
+     {
+      "nom": "Ken Cheveldayoff",
+      "institution": "Advanced Education"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Alana Ross",
+      "institution": "Status of Women"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Government Relations"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Ken Cheveldayoff",
+      "institution": "Saskatchewan Worker's Compensation Board"
+     },
+     {
+      "nom": "Sean Wilson",
+      "institution": "Global Transportation Hub"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Apprenticeship and Trade Certification Commission"
+     },
+     {
+      "nom": "Mike Weger",
+      "institution": "Community Safety"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     },
+     {
+      "nom": "Kim Gartner",
+      "institution": "Highways"
+     },
+     {
+      "nom": "Ken Cheveldayoff",
+      "institution": "Labour Relations & Workplace Safety"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Immigration and Career Training"
+     }
+    ],
+    "deputes": [
+     "Darlene Rowden",
+     "James Thorsteinson",
+     "Kim Gartner",
+     "Eric Schmalz",
+     "Hugh Gordon",
+     "Darcy Warrington",
+     "Michael Weger",
+     "Everett Hindley",
+     "Travis Keisig",
+     "Alana Ross",
+     "Aleana Young",
+     "Carla Beck",
+     "Ken Cheveldayoff",
+     "Jeremy Harrison",
+     "Warren Kaeding",
+     "David Marit",
+     "Scott Moe",
+     "Jim Reiter",
+     "Nicole Sarauer",
+     "Trent Wotherspoon"
+    ]
+   },
+   "lu": "2026-12-01"
+  },
+  {
+   "id": "08beb32a-9dea-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=08beb32a-9dea-f111-bda1-6045bd5c8f14",
+   "organisation": "Association for Reformed Political Action",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-11-27",
+   "version": "2 of 2",
+   "detail": {
+    "numero": "4929-3421-2",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-11-27",
+    "effetLe": "2026-11-27",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Advocacy regarding the introduction or modification of provincial MAiD legislation, regulations, or policies",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Advocacy for policies that seek to limit or regulate access to medical transitions for minors",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy"
+      ]
+     }
+    ],
+    "institutions": [
+     "Mental Health and Addictions",
+     "Seniors",
+     "Education",
+     "Health",
+     "Legislative Assembly",
+     "Justice and Attorney General"
+    ],
+    "ministres": [
+     {
+      "nom": "Lori Carr",
+      "institution": "Mental Health and Addictions"
+     },
+     {
+      "nom": "Lori Carr",
+      "institution": "Seniors"
+     },
+     {
+      "nom": "Everett Hindley",
+      "institution": "Education"
+     },
+     {
+      "nom": "Jeremy Cockrill",
+      "institution": "Health"
+     },
+     {
+      "nom": "Tim McLeod",
+      "institution": "Justice and Attorney General"
+     }
+    ],
+    "deputes": [
+     "Leroy Laliberte",
+     "Darlene Rowden",
+     "Sean Wilson",
+     "Terri Bromm",
+     "Jordan McPhail",
+     "James Thorsteinson",
+     "Barret Kropf",
+     "Racquel Hilbert",
+     "Chris Beaudry",
+     "Kim Gartner",
+     "Jamie Martens",
+     "Kevin Kasun",
+     "Jacqueline Roy",
+     "Bhajan Brar",
+     "Joan Pratchler",
+     "Sally Housser",
+     "Brent Blakley",
+     "Eric Schmalz",
+     "Don McBean",
+     "Keith Jorgenson",
+     "Kim Breckner",
+     "Hugh Gordon",
+     "Brittney Senger",
+     "Darcy Warrington",
+     "Tajinder Grewal",
+     "Michael Weger",
+     "Brad Crassweller",
+     "David Chan",
+     "Megan Patterson",
+     "Kevin Weedmark",
+     "April ChiefCalf",
+     "Everett Hindley",
+     "Todd Goudy",
+     "Jeremy Cockrill",
+     "Meara Conway",
+     "Daryl Harrison",
+     "Terry Jenson",
+     "Travis Keisig",
+     "Matt Love",
+     "Tim McLeod",
+     "Betty Nippi-Albright",
+     "Erika Ritchie",
+     "Alana Ross",
+     "Aleana Young",
+     "Blaine McLeod",
+     "Noor Burki",
+     "Jared Clarke",
+     "Nathaniel Teed",
+     "Vicki Mowat",
+     "Carla Beck",
+     "Lori Carr",
+     "Ken Cheveldayoff",
+     "Jeremy Harrison",
+     "Warren Kaeding",
+     "David Marit",
+     "Scott Moe",
+     "Jim Reiter",
+     "Nicole Sarauer",
+     "Doug Steele",
+     "Trent Wotherspoon",
+     "Colleen Young"
+    ]
+   },
+   "lu": "2026-12-01"
+  },
+  {
+   "id": "c4b214b2-b8e9-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=c4b214b2-b8e9-f111-bda1-6045bd5c8f14",
+   "organisation": "Steel Reef Infrastructure Corp",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-11-26",
+   "version": "13 of 13",
+   "detail": {
+    "numero": "3001-2299-13",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-11-27",
+    "effetLe": "2026-11-26",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Partnering with the Government of Saskatchewan on emissions reductions efforts, addressing power demands and energy solutions",
+      "sujets": [
+       "Economic Development",
+       "Energy",
+       "Environment",
+       "Finance & Budget",
+       "Infrastructure",
+       "Inter-governmental Relations",
+       "Taxes"
+      ],
+      "categories": [
+       "Contract",
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Finance",
+     "Environment",
+     "Energy and Resources",
+     "Crown Investments Corporation",
+     "Saskatchewan Power Corporation",
+     "SaskEnergy Incorporated",
+     "Executive Council",
+     "Intergovernmental Affairs",
+     "Trade and Export Development",
+     "Legislative Assembly"
+    ],
+    "ministres": [
+     {
+      "nom": "Jim Reiter",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Crown Investments Corporation"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "SaskEnergy Incorporated"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Saskatchewan Power Corporation"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Intergovernmental Affairs"
+     },
+     {
+      "nom": "Chris Beaudry",
+      "institution": "Energy and Resources"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     }
+    ],
+    "deputes": [
+     "Darlene Rowden",
+     "Chris Beaudry",
+     "Kim Gartner",
+     "Michael Weger",
+     "Daryl Harrison",
+     "Lori Carr",
+     "Jeremy Harrison",
+     "Warren Kaeding",
+     "Scott Moe",
+     "Jim Reiter"
+    ]
+   },
+   "lu": "2026-12-01"
+  },
+  {
+   "id": "db78f953-77e7-f111-a55c-a09bc8562d3a",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=db78f953-77e7-f111-a55c-a09bc8562d3a",
+   "organisation": "Saskatoon Oral Surgery",
+   "type": "Consultant",
+   "statut": "Active",
+   "effetLe": "2026-11-23",
+   "version": "1 of 1",
+   "detail": {
+    "numero": "4791-3531-1",
+    "type": "Consultant",
+    "statut": "Active",
+    "publieLe": "2026-11-27",
+    "effetLe": "2026-11-23",
+    "finPrevue": "2027-11-30",
+    "cabinet": "Merriman Management Corp",
+    "activites": [
+     {
+      "description": "Developing, refining, and communicating the Client’s policy positions to the appropriate levels of government. Approaching the appropriate levels of government to consider establishing the guidelines for a Provincial Association",
+      "sujets": [
+       "Economic Development",
+       "Finance & Budget",
+       "Health & Wellness",
+       "Small Business"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Finance",
+     "Health",
+     "Executive Council"
+    ],
+    "ministres": [
+     {
+      "nom": "Jim Reiter",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Jeremy Cockrill",
+      "institution": "Health"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     }
+    ],
+    "deputes": []
+   },
+   "lu": "2026-12-01"
+  },
+  {
+   "id": "c4edd84e-1ce8-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=c4edd84e-1ce8-f111-bda1-6045bd5c8f14",
+   "organisation": "Rental Housing Saskatchewan",
+   "type": "Consultant",
+   "statut": "Active",
+   "effetLe": "2026-11-23",
+   "version": "1 of 1",
+   "detail": {
+    "numero": "3325-2360-1",
+    "type": "Consultant",
+    "statut": "Active",
+    "publieLe": "2026-11-24",
+    "effetLe": "2026-11-23",
+    "finPrevue": "2027-12-31",
+    "cabinet": "Canadian Strategy Group",
+    "activites": [
+     {
+      "description": "Meetings with the Office of Residential Tenancies to discuss policy and procedural matters.",
+      "sujets": [
+       "Justice"
+      ],
+      "categories": [
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Discussions regarding housing programs and income support initiatives.",
+      "sujets": [
+       "Housing"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussions focused on strengthening Saskatchewan's rental housing sector through policy and procedural improvements, including the continuation of the Secondary Suite Incentive, rental development initiatives, and rent control measures.",
+      "sujets": [
+       "Finance & Budget"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Legislative Assembly",
+     "Finance",
+     "Justice and Attorney General",
+     "Office of Residential Tenancies",
+     "Saskatchewan Housing Corporation",
+     "Social Services",
+     "Executive Council"
+    ],
+    "ministres": [
+     {
+      "nom": "Tim McLeod",
+      "institution": "Justice and Attorney General"
+     },
+     {
+      "nom": "Terry Jenson",
+      "institution": "Social Services"
+     },
+     {
+      "nom": "Terry Jenson",
+      "institution": "Saskatchewan Housing Corporation"
+     },
+     {
+      "nom": "Tim McLeod",
+      "institution": "Office of Residential Tenancies"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     }
+    ],
+    "deputes": [
+     "Sally Housser",
+     "April ChiefCalf",
+     "Aleana Young",
+     "Carla Beck",
+     "Trent Wotherspoon"
+    ]
+   },
+   "lu": "2026-12-01"
+  },
+  {
+   "id": "f97b6827-78e7-f111-b2b5-884458f9cfcb",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=f97b6827-78e7-f111-b2b5-884458f9cfcb",
+   "organisation": "Big River First Nation",
+   "type": "Consultant",
+   "statut": "Active",
+   "effetLe": "2026-11-23",
+   "version": "4 of 4",
+   "detail": {
+    "numero": "4791-3194-4",
+    "type": "Consultant",
+    "statut": "Active",
+    "publieLe": "2026-11-24",
+    "effetLe": "2026-11-23",
+    "finPrevue": "2027-12-31",
+    "cabinet": "Merriman Management Corp",
+    "activites": [
+     {
+      "description": "Discuss with the government the benefits of an urgent care centre for Big River Cree Nation - including infrastructure and operations of the facility.",
+      "sujets": [
+       "Health & Wellness",
+       "Inter-governmental Relations"
+      ],
+      "categories": [
+       "Grant or Financial Benefit"
+      ]
+     }
+    ],
+    "institutions": [
+     "Finance",
+     "First Nations, Metis and Northern Affairs",
+     "Mental Health and Addictions",
+     "Rural and Remote Health",
+     "Health",
+     "Government Relations"
+    ],
+    "ministres": [
+     {
+      "nom": "Lori Carr",
+      "institution": "Mental Health and Addictions"
+     },
+     {
+      "nom": "Lori Carr",
+      "institution": "Rural and Remote Health"
+     },
+     {
+      "nom": "Jeremy Cockrill",
+      "institution": "Health"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Government Relations"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "First Nations, Metis and Northern Affairs"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     }
+    ],
+    "deputes": []
+   },
+   "lu": "2026-12-01"
+  },
+  {
+   "id": "1d3216d6-77e7-f111-b2b5-884458f9cfcb",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=1d3216d6-77e7-f111-b2b5-884458f9cfcb",
+   "organisation": "Canadian Association of Recycling Industries",
+   "type": "Consultant",
+   "statut": "Active",
+   "effetLe": "2026-11-23",
+   "version": "1 of 1",
+   "detail": {
+    "numero": "5196-3530-1",
+    "type": "Consultant",
+    "statut": "Active",
+    "publieLe": "2026-11-24",
+    "effetLe": "2026-11-23",
+    "finPrevue": "2027-05-24",
+    "cabinet": "PAA Advisory I Conseils",
+    "activites": [
+     {
+      "description": "Engaging on the regulation of sale of recycled materials in the province, including regarding the Pawned Property (Recording) Amendment Act, 2021.",
+      "sujets": [
+       "Environment",
+       "Justice"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Community Safety",
+     "Environment",
+     "Executive Council",
+     "Justice and Attorney General"
+    ],
+    "ministres": [
+     {
+      "nom": "Tim McLeod",
+      "institution": "Justice and Attorney General"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Mike Weger",
+      "institution": "Community Safety"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     }
+    ],
+    "deputes": []
+   },
+   "lu": "2026-12-01"
+  },
   {
    "id": "104f662f-04e5-f111-bda1-6045bd5c8f14",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=104f662f-04e5-f111-bda1-6045bd5c8f14",
@@ -790,6 +1511,114 @@
     ]
    },
    "lu": "2026-11-20"
+  },
+  {
+   "id": "f0382655-01ed-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=f0382655-01ed-f111-bda1-6045bd5c8f14",
+   "organisation": "Innovative Medicines Canada",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-11-17",
+   "version": "41 of 41",
+   "detail": {
+    "numero": "4149-1007-41",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-11-30",
+    "effetLe": "2026-11-17",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Innovative Medicines Canada works with the Saskatchewan government to ensure that policies and processes provide Saskatchewanians with appropriate access to innovative medicines through the Saskatchewan public drug plan and through Saskatchewan Cancer Agency. We advocate with government to support innovation and create a robust health research environment where industry can invest and partner for health system improvements and sustainability. We wish to collaborate with Canadian Governments to address pharmaceutical coverage in Canada.",
+      "sujets": [
+       "Economic Development",
+       "Education",
+       "Employment & Training",
+       "Finance & Budget",
+       "Health & Wellness",
+       "Intellectual Property",
+       "Government Procurement",
+       "Research & Development"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Intergovernmental Affairs",
+     "Executive Council",
+     "Mental Health and Addictions",
+     "Finance",
+     "Health",
+     "Innovation",
+     "Rural and Remote Health",
+     "Education",
+     "Social Services",
+     "Government Relations",
+     "Advanced Education",
+     "Trade and Export Development",
+     "Justice and Attorney General"
+    ],
+    "ministres": [
+     {
+      "nom": "Lori Carr",
+      "institution": "Mental Health and Addictions"
+     },
+     {
+      "nom": "Lori Carr",
+      "institution": "Rural and Remote Health"
+     },
+     {
+      "nom": "Everett Hindley",
+      "institution": "Education"
+     },
+     {
+      "nom": "Jeremy Cockrill",
+      "institution": "Health"
+     },
+     {
+      "nom": "Tim McLeod",
+      "institution": "Justice and Attorney General"
+     },
+     {
+      "nom": "Terry Jenson",
+      "institution": "Social Services"
+     },
+     {
+      "nom": "Ken Cheveldayoff",
+      "institution": "Advanced Education"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Innovation"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Government Relations"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Intergovernmental Affairs"
+     }
+    ],
+    "deputes": []
+   },
+   "lu": "2026-12-01"
   },
   {
    "id": "087b7d96-e3e1-f111-bda1-6045bd5c8f14",
@@ -3434,6 +4263,57 @@
    "lu": "2026-11-02"
   },
   {
+   "id": "085ef86a-e1ec-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=085ef86a-e1ec-f111-bda1-6045bd5c8f14",
+   "organisation": "Iron Mountain Canada Operations ULC",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-11-01",
+   "version": "26 of 26",
+   "detail": {
+    "numero": "4945-1884-26",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-11-30",
+    "effetLe": "2026-11-01",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Iron Mountain would like to discuss its services with government of Saskatchewan public office holders.",
+      "sujets": [
+       "Government Procurement"
+      ],
+      "categories": [
+       "Contract"
+      ]
+     }
+    ],
+    "institutions": [
+     "Agriculture",
+     "Crown Investments Corporation",
+     "Environment",
+     "Health",
+     "Immigration and Career Training",
+     "Innovation",
+     "Justice and Attorney General",
+     "Legislative Assembly",
+     "Parks, Culture and Sport",
+     "Saskatchewan Government Insurance (SGI)",
+     "Lotteries and Gaming Saskatchewan Corporation",
+     "Saskatchewan Power Corporation",
+     "Saskatchewan Telecommunication",
+     "SaskBuilds and Procurement",
+     "SaskEnergy Incorporated"
+    ],
+    "ministres": [],
+    "deputes": [
+     "Ken Cheveldayoff"
+    ]
+   },
+   "lu": "2026-12-01"
+  },
+  {
    "id": "d85af7d8-2ae4-f111-bda1-6045bd5c8f14",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=d85af7d8-2ae4-f111-bda1-6045bd5c8f14",
    "organisation": "Imperial Oil Ltd.",
@@ -5927,41 +6807,6 @@
    "lu": "2026-11-17"
   },
   {
-   "id": "5c3d7fde-34c7-f111-aad1-000d3af328df",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=5c3d7fde-34c7-f111-aad1-000d3af328df",
-   "organisation": "Ultragenyx",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-10-16",
-   "version": "1 of 1",
-   "detail": {
-    "numero": "5133-3506-1",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-10-16",
-    "effetLe": "2026-10-16",
-    "finPrevue": "2026-10-31",
-    "cabinet": "Global Public Affairs",
-    "activites": [
-     {
-      "description": "Introduction of Ultragenyx team to Saskatchewan Health & Wellness leaders, with a focus on public drug programs and access pathways for rare disease treatments.",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     }
-    ],
-    "institutions": [
-     "Health"
-    ],
-    "ministres": [],
-    "deputes": []
-   },
-   "lu": "2026-10-20"
-  },
-  {
    "id": "a96af4c4-c9c8-f111-a610-c516c0bb265b",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=a96af4c4-c9c8-f111-a610-c516c0bb265b",
    "organisation": "Canadian Red Cross",
@@ -7652,6 +8497,67 @@
     "deputes": []
    },
    "lu": "2026-10-06"
+  },
+  {
+   "id": "8589300d-deec-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=8589300d-deec-f111-bda1-6045bd5c8f14",
+   "organisation": "Yara Belle Plaine",
+   "type": "Consultant",
+   "statut": "Active",
+   "effetLe": "2026-10-01",
+   "version": "2 of 2",
+   "detail": {
+    "numero": "2561-2676-2",
+    "type": "Consultant",
+    "statut": "Active",
+    "publieLe": "2026-11-30",
+    "effetLe": "2026-10-01",
+    "finPrevue": "2027-06-30",
+    "cabinet": "Upstream Strategy Group",
+    "activites": [
+     {
+      "description": "Discuss how Government programs must provide adequate protection for domestic nitrogen fertilizer producers against carbon leakage, recognizing the cumulative impacts and pass-down costs borne by highly trade-exposed sectors.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Legislative Assembly",
+     "Energy and Resources",
+     "Environment",
+     "Trade and Export Development",
+     "Agriculture"
+    ],
+    "ministres": [
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Chris Beaudry",
+      "institution": "Energy and Resources"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     },
+     {
+      "nom": "Dave Marit",
+      "institution": "Agriculture"
+     }
+    ],
+    "deputes": [
+     "Megan Patterson",
+     "Tim McLeod"
+    ]
+   },
+   "lu": "2026-12-01"
   },
   {
    "id": "afba63c1-5e54-f111-b442-e811c93cf4d8",
@@ -10869,114 +11775,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "6e477f58-53b0-f111-9115-e552b361cf52",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=6e477f58-53b0-f111-9115-e552b361cf52",
-   "organisation": "Innovative Medicines Canada",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2026-09-11",
-   "version": "40 of 40",
-   "detail": {
-    "numero": "4149-1007-40",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-09-15",
-    "effetLe": "2026-09-11",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "Innovative Medicines Canada works with the Saskatchewan government to ensure that policies and processes provide Saskatchewanians with appropriate access to innovative medicines through the Saskatchewan public drug plan and through Saskatchewan Cancer Agency. We advocate with government to support innovation and create a robust health research environment where industry can invest and partner for health system improvements and sustainability. We wish to collaborate with Canadian Governments to address pharmaceutical coverage in Canada.",
-      "sujets": [
-       "Economic Development",
-       "Education",
-       "Employment & Training",
-       "Finance & Budget",
-       "Health & Wellness",
-       "Intellectual Property",
-       "Government Procurement",
-       "Research & Development"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     }
-    ],
-    "institutions": [
-     "Intergovernmental Affairs",
-     "Executive Council",
-     "Mental Health and Addictions",
-     "Finance",
-     "Health",
-     "Innovation",
-     "Rural and Remote Health",
-     "Education",
-     "Social Services",
-     "Government Relations",
-     "Advanced Education",
-     "Trade and Export Development",
-     "Justice and Attorney General"
-    ],
-    "ministres": [
-     {
-      "nom": "Lori Carr",
-      "institution": "Mental Health and Addictions"
-     },
-     {
-      "nom": "Lori Carr",
-      "institution": "Rural and Remote Health"
-     },
-     {
-      "nom": "Everett Hindley",
-      "institution": "Education"
-     },
-     {
-      "nom": "Jeremy Cockrill",
-      "institution": "Health"
-     },
-     {
-      "nom": "Tim McLeod",
-      "institution": "Justice and Attorney General"
-     },
-     {
-      "nom": "Terry Jenson",
-      "institution": "Social Services"
-     },
-     {
-      "nom": "Ken Cheveldayoff",
-      "institution": "Advanced Education"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Innovation"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Government Relations"
-     },
-     {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Intergovernmental Affairs"
-     }
-    ],
-    "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "0c9f38ec-efad-f111-aad1-000d3af328df",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=0c9f38ec-efad-f111-aad1-000d3af328df",
    "organisation": "Canadian Credit Union Association/ Association canadienne des coopératives financières",
@@ -11936,6 +12734,266 @@
     ]
    },
    "lu": "2026-10-06"
+  },
+  {
+   "id": "3d085c8f-dbec-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=3d085c8f-dbec-f111-bda1-6045bd5c8f14",
+   "organisation": "Abbott Diabetes Care Canada",
+   "type": "Consultant",
+   "statut": "Active",
+   "effetLe": "2026-09-01",
+   "version": "13 of 13",
+   "detail": {
+    "numero": "2561-2021-13",
+    "type": "Consultant",
+    "statut": "Active",
+    "publieLe": "2026-11-30",
+    "effetLe": "2026-09-01",
+    "finPrevue": "2027-06-30",
+    "cabinet": "Upstream Strategy Group",
+    "activites": [
+     {
+      "description": "To introduce public office holders to Abbott's FreeStyle Liber flash glucose monitor and discuss the benefits to patients.",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "To discuss expansion of coverage of sensor based glucose nonrioting devices",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     }
+    ],
+    "institutions": [
+     "Health",
+     "Executive Council",
+     "Rural and Remote Health"
+    ],
+    "ministres": [
+     {
+      "nom": "Lori Carr",
+      "institution": "Rural and Remote Health"
+     },
+     {
+      "nom": "Jeremy Cockrill",
+      "institution": "Health"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     }
+    ],
+    "deputes": []
+   },
+   "lu": "2026-12-01"
+  },
+  {
+   "id": "e6fe6a36-daec-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=e6fe6a36-daec-f111-bda1-6045bd5c8f14",
+   "organisation": "Accenture Inc.",
+   "type": "Consultant",
+   "statut": "Active",
+   "effetLe": "2026-09-01",
+   "version": "6 of 6",
+   "detail": {
+    "numero": "2561-3158-6",
+    "type": "Consultant",
+    "statut": "Active",
+    "publieLe": "2026-11-30",
+    "effetLe": "2026-09-01",
+    "finPrevue": "2027-06-30",
+    "cabinet": "Upstream Strategy Group",
+    "activites": [
+     {
+      "description": "Highlight Accenture's existing partnerships with the provincial government and commitment to growing their operations in Regina and across the province",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Contract",
+       "Directive, Guideline or Decision",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Provide opportunities for innovative technology solutions to deliver services to the people of Saskatchewan.",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Contract",
+       "Directive, Guideline or Decision",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Provide new partnership opportunities to strengthen the provincial government's ITD network and capabilities.",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Contract",
+       "Directive, Guideline or Decision",
+       "Program or Policy"
+      ]
+     }
+    ],
+    "institutions": [
+     "Rural and Remote Health",
+     "Health",
+     "Executive Council",
+     "Crown Investments Corporation",
+     "Saskatchewan Power Corporation"
+    ],
+    "ministres": [
+     {
+      "nom": "Jim Reiter",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Crown Investments Corporation"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Saskatchewan Power Corporation"
+     },
+     {
+      "nom": "Lori Carr",
+      "institution": "Rural and Remote Health"
+     },
+     {
+      "nom": "Jeremy Cockrill",
+      "institution": "Health"
+     }
+    ],
+    "deputes": []
+   },
+   "lu": "2026-12-01"
+  },
+  {
+   "id": "ef82cf10-e6e9-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=ef82cf10-e6e9-f111-bda1-6045bd5c8f14",
+   "organisation": "TransCanada PipeLines Limited",
+   "type": "Consultant",
+   "statut": "Active",
+   "effetLe": "2026-09-01",
+   "version": "1 of 1",
+   "detail": {
+    "numero": "2561-2080-1",
+    "type": "Consultant",
+    "statut": "Active",
+    "publieLe": "2026-11-27",
+    "effetLe": "2026-09-01",
+    "finPrevue": "2027-06-30",
+    "cabinet": "Upstream Strategy Group",
+    "activites": [
+     {
+      "description": "Environmental policy",
+      "sujets": [
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Influencing decision making on power market regulations, including renewable power projects and policies around decarbonizing the Saskatchewan power grid.",
+      "sujets": [
+       "Economic Development",
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "TC Energy and affiliates exploring business opportunities and business development in the province.",
+      "sujets": [
+       "Forestry",
+       "Aboriginal Affairs",
+       "Economic Development",
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Influencing policies around Saskatchewan's overall power generation strategy, including the use of natural gas in the province's power mix.",
+      "sujets": [
+       "Economic Development",
+       "Education",
+       "Energy",
+       "Environment",
+       "Infrastructure"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     }
+    ],
+    "institutions": [
+     "Energy and Resources",
+     "Environment",
+     "Crown Investments Corporation",
+     "Executive Council",
+     "Finance",
+     "Saskatchewan Power Corporation",
+     "Trade and Export Development",
+     "Legislative Assembly"
+    ],
+    "ministres": [
+     {
+      "nom": "Jim Reiter",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Crown Investments Corporation"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Saskatchewan Power Corporation"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Chris Beaudry",
+      "institution": "Energy and Resources"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     }
+    ],
+    "deputes": [
+     "Chris Beaudry",
+     "Brad Crassweller",
+     "Jeremy Cockrill",
+     "Aleana Young"
+    ]
+   },
+   "lu": "2026-12-01"
   },
   {
    "id": "6aa4d3cf-3ea6-f111-ae9b-e296f3351aa4",
@@ -13293,77 +14351,6 @@
      {
       "nom": "Jeremy Cockrill",
       "institution": "Health"
-     }
-    ],
-    "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
-   "id": "8fdb12e9-5aa2-f111-85ce-000d3ae8fe17",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=8fdb12e9-5aa2-f111-85ce-000d3ae8fe17",
-   "organisation": "Ray-Mont Logistics",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-08-21",
-   "version": "2 of 2",
-   "detail": {
-    "numero": "5079-3486-2",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-08-28",
-    "effetLe": "2026-08-21",
-    "finPrevue": "2026-10-31",
-    "cabinet": "TACT Conseil",
-    "activites": [
-     {
-      "description": "Meeting requests and meetings to inform the government of the company's plans to construct a Potash Export Facility in Prince Rupert and seek support for the company's federal proposal to expand the national Port's capacity for Potash exports from Saskatchewan.",
-      "sujets": [
-       "Economic Development",
-       "Energy",
-       "Finance & Budget",
-       "Inter-governmental Relations",
-       "International Trade",
-       "Transportation"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     }
-    ],
-    "institutions": [
-     "SaskBuilds and Procurement",
-     "Energy and Resources",
-     "Finance",
-     "Global Transportation Hub",
-     "Trade and Export Development",
-     "Executive Council",
-     "Highways"
-    ],
-    "ministres": [
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Kim Gartner",
-      "institution": "Highways"
-     },
-     {
-      "nom": "Sean Wilson",
-      "institution": "SaskBuilds and Procurement"
      }
     ],
     "deputes": []
@@ -21856,57 +22843,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "1a207192-296b-f111-87bb-fc9784511bc9",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=1a207192-296b-f111-87bb-fc9784511bc9",
-   "organisation": "Sazerac Company Inc",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-06-17",
-   "version": "1 of 1",
-   "detail": {
-    "numero": "4999-3458-1",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-06-18",
-    "effetLe": "2026-06-17",
-    "finPrevue": "2026-11-30",
-    "cabinet": "Crestview Strategy Inc.",
-    "activites": [
-     {
-      "description": "Brief provincial government officials on Sazeracs Saskatchewan business and the importance of a level playing field for ensuring consumer choice and market fairness.",
-      "sujets": [
-       "Taxes"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     }
-    ],
-    "institutions": [
-     "Executive Council",
-     "Saskatchewan Liquor & Gaming Authority",
-     "Trade and Export Development"
-    ],
-    "ministres": [
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Saskatchewan Liquor & Gaming Authority"
-     }
-    ],
-    "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "4efd0592-286b-f111-87bb-fc9784511bc9",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=4efd0592-286b-f111-87bb-fc9784511bc9",
    "organisation": "CARFAX Canada",
@@ -23162,72 +24098,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "1990e58b-bc69-f111-9b48-000d3a84cd84",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=1990e58b-bc69-f111-9b48-000d3a84cd84",
-   "organisation": "Big River First Nation",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-06-16",
-   "version": "3 of 3",
-   "detail": {
-    "numero": "4791-3194-3",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-06-16",
-    "effetLe": "2026-06-16",
-    "finPrevue": "2026-12-01",
-    "cabinet": "Merriman Management Corp",
-    "activites": [
-     {
-      "description": "Discuss with the government the benefits of an urgent care centre for Big River Cree Nation - including infrastructure and operations of the facility.",
-      "sujets": [
-       "Health & Wellness",
-       "Inter-governmental Relations"
-      ],
-      "categories": [
-       "Grant or Financial Benefit"
-      ]
-     }
-    ],
-    "institutions": [
-     "Finance",
-     "First Nations, Metis and Northern Affairs",
-     "Mental Health and Addictions",
-     "Rural and Remote Health",
-     "Health",
-     "Government Relations"
-    ],
-    "ministres": [
-     {
-      "nom": "Lori Carr",
-      "institution": "Mental Health and Addictions"
-     },
-     {
-      "nom": "Lori Carr",
-      "institution": "Rural and Remote Health"
-     },
-     {
-      "nom": "Jeremy Cockrill",
-      "institution": "Health"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Government Relations"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "First Nations, Metis and Northern Affairs"
-     },
-     {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     }
-    ],
-    "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "d25daf78-20bb-f011-a972-c7d53b7b3a2f",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=d25daf78-20bb-f011-a972-c7d53b7b3a2f",
    "organisation": "Canadian Prepaid Providers Organization",
@@ -24470,216 +25340,102 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "692ef053-6b5b-f111-9e24-e5fa24a949b2",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=692ef053-6b5b-f111-9e24-e5fa24a949b2",
-   "organisation": "Saskatchewan Trucking Association",
-   "type": "In-House",
+   "id": "08c697aa-76e7-f111-a55c-a09bc8562d3a",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=08c697aa-76e7-f111-a55c-a09bc8562d3a",
+   "organisation": "DEEP Earth Energy Production Corp.",
+   "type": "Consultant",
    "statut": "Active",
    "effetLe": "2026-05-27",
-   "version": "21 of 21",
+   "version": "3 of 3",
    "detail": {
-    "numero": "1016-1341-21",
-    "type": "In-House",
+    "numero": "4580-2699-3",
+    "type": "Consultant",
     "statut": "Active",
-    "publieLe": "2026-05-29",
+    "publieLe": "2026-11-24",
     "effetLe": "2026-05-27",
-    "finPrevue": null,
-    "cabinet": null,
+    "finPrevue": "2026-12-31",
+    "cabinet": "Self-employed",
     "activites": [
      {
-      "description": "Work with stakeholders to improve regulation and policy for the transport industry in Saskatchewan whether it be thru safety, employment practices, training and infrastructure. Activities we are involved with include the New West Partnership, Wide Base Tires, Phase II Green House Gas Emissions, LCV, Regina By Pass, Boat Tails, Vehicle Weights & Dimensions, ELD, MELT, Trucking HR Policy",
+      "description": "Work to help the development of a Geothermal energy project by meeting with and explaining the benefits of this kind of renewable energy and its benefits to the economy, the environment and the province generally.",
       "sujets": [
-       "Economic Development",
-       "Employment & Training",
+       "Environment",
        "Infrastructure",
-       "Transportation"
+       "Regional Development"
       ],
       "categories": [
-       "Grant or Financial Benefit",
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "SGI standardized entry level training, vehicle standards, autofund",
-      "sujets": [
-       "Education",
-       "Employment & Training",
-       "Workplace Safety"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Solutions to the truck driver training funding gap, approach to immigration in for the trucking industry, creating more truck drivers, the set of solutions to a truck driver supply issue.",
-      "sujets": [
-       "Economic Development",
-       "Education",
-       "Employment & Training",
-       "International Trade"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Rest stop infrastructure",
-      "sujets": [
-       "Infrastructure"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     },
-     {
-      "description": "Amend Provincial Hours of Service and adoption of ELD's for all carriers in the province of SK",
-      "sujets": [
-       "Transportation"
-      ],
-      "categories": [
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Allow the use of Marked Diesel in Reefer trailers in Saskatchewan",
-      "sujets": [
-       "Finance & Budget"
-      ],
-      "categories": [
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Advocate for more Highway Patrol to ensure safety on highways with open weigh scales and additional Commercial Vehicle Inspections",
-      "sujets": [
-       "Law Enforcement"
-      ],
-      "categories": [
+       "Contract",
        "Program or Policy"
       ]
      }
     ],
     "institutions": [
-     "Community Safety",
-     "Crown Investments Corporation",
      "Legislative Assembly",
-     "Government Relations",
-     "Highways",
-     "Labour Relations & Workplace Safety",
-     "Trade and Export Development",
-     "Finance",
-     "Saskatchewan Government Insurance (SGI)",
-     "Saskatchewan Worker's Compensation Board",
-     "Immigration and Career Training",
-     "Executive Council",
-     "Apprenticeship and Trade Certification Commission",
-     "Education",
-     "Advanced Education",
+     "Innovation",
+     "SaskBuilds and Procurement",
+     "SaskEnergy Incorporated",
+     "Crown Investments Corporation",
+     "Energy and Resources",
      "Environment",
-     "Status of Women",
-     "Global Transportation Hub"
+     "Executive Council",
+     "Government Relations",
+     "Saskatchewan Power Corporation",
+     "Trade and Export Development"
     ],
     "ministres": [
-     {
-      "nom": "Jim Reiter",
-      "institution": "Executive Council"
-     },
      {
       "nom": "Jeremy Harrison",
       "institution": "Crown Investments Corporation"
      },
      {
       "nom": "Jeremy Harrison",
-      "institution": "Saskatchewan Government Insurance (SGI)"
+      "institution": "SaskEnergy Incorporated"
      },
      {
-      "nom": "Everett Hindley",
-      "institution": "Education"
-     },
-     {
-      "nom": "Ken Cheveldayoff",
-      "institution": "Advanced Education"
+      "nom": "Jeremy Harrison",
+      "institution": "Saskatchewan Power Corporation"
      },
      {
       "nom": "Warren Kaeding",
       "institution": "Trade and Export Development"
      },
      {
-      "nom": "Alana Ross",
-      "institution": "Status of Women"
+      "nom": "Warren Kaeding",
+      "institution": "Innovation"
      },
      {
       "nom": "Eric Schmalz",
       "institution": "Government Relations"
      },
      {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     },
-     {
       "nom": "Scott Moe",
       "institution": "Executive Council"
      },
      {
-      "nom": "Ken Cheveldayoff",
-      "institution": "Saskatchewan Worker's Compensation Board"
+      "nom": "Chris Beaudry",
+      "institution": "Energy and Resources"
      },
      {
       "nom": "Sean Wilson",
-      "institution": "Global Transportation Hub"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Apprenticeship and Trade Certification Commission"
-     },
-     {
-      "nom": "Mike Weger",
-      "institution": "Community Safety"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     },
-     {
-      "nom": "Kim Gartner",
-      "institution": "Highways"
-     },
-     {
-      "nom": "Ken Cheveldayoff",
-      "institution": "Labour Relations & Workplace Safety"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Immigration and Career Training"
+      "institution": "SaskBuilds and Procurement"
      }
     ],
     "deputes": [
-     "Darlene Rowden",
-     "James Thorsteinson",
-     "Kim Gartner",
+     "Chris Beaudry",
      "Eric Schmalz",
-     "Hugh Gordon",
-     "Darcy Warrington",
-     "Michael Weger",
-     "Everett Hindley",
+     "Daryl Harrison",
+     "Terry Jenson",
      "Travis Keisig",
-     "Alana Ross",
-     "Aleana Young",
-     "Carla Beck",
+     "Lori Carr",
      "Ken Cheveldayoff",
      "Jeremy Harrison",
      "Warren Kaeding",
-     "David Marit",
      "Scott Moe",
      "Jim Reiter",
-     "Nicole Sarauer",
-     "Trent Wotherspoon"
+     "Colleen Young"
     ]
    },
-   "lu": "2026-10-06"
+   "lu": "2026-12-01"
   },
   {
    "id": "f194769a-5354-f111-89e7-6045bd5d144b",
@@ -25601,110 +26357,6 @@
      }
     ],
     "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
-   "id": "a6fcfae9-224a-f111-b72d-bcc79c634ffa",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=a6fcfae9-224a-f111-b72d-bcc79c634ffa",
-   "organisation": "Steel Reef Infrastructure Corp",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2026-05-06",
-   "version": "12 of 12",
-   "detail": {
-    "numero": "3001-2299-12",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-05-22",
-    "effetLe": "2026-05-06",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "Partnering with the Government of Saskatchewan on emissions reductions efforts, addressing power demands and energy solutions",
-      "sujets": [
-       "Economic Development",
-       "Energy",
-       "Environment",
-       "Finance & Budget",
-       "Infrastructure",
-       "Inter-governmental Relations",
-       "Taxes"
-      ],
-      "categories": [
-       "Contract",
-       "Program or Policy",
-       "Regulation"
-      ]
-     }
-    ],
-    "institutions": [
-     "Finance",
-     "Environment",
-     "Energy and Resources",
-     "Crown Investments Corporation",
-     "Saskatchewan Power Corporation",
-     "SaskEnergy Incorporated",
-     "Executive Council",
-     "Intergovernmental Affairs",
-     "Trade and Export Development",
-     "Legislative Assembly"
-    ],
-    "ministres": [
-     {
-      "nom": "Jim Reiter",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Crown Investments Corporation"
-     },
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "SaskEnergy Incorporated"
-     },
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Saskatchewan Power Corporation"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Intergovernmental Affairs"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     }
-    ],
-    "deputes": [
-     "Darlene Rowden",
-     "Chris Beaudry",
-     "Kim Gartner",
-     "Michael Weger",
-     "Daryl Harrison",
-     "Lori Carr",
-     "Jeremy Harrison",
-     "Warren Kaeding",
-     "Scott Moe",
-     "Jim Reiter"
-    ]
    },
    "lu": "2026-10-06"
   },
@@ -27850,140 +28502,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "9408f1fe-c732-f111-84ef-88a8d8f42652",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=9408f1fe-c732-f111-84ef-88a8d8f42652",
-   "organisation": "Association for Reformed Political Action",
-   "type": "In-House",
-   "statut": "Active Non-Compliant",
-   "effetLe": "2026-04-07",
-   "version": "1 of 1",
-   "detail": {
-    "numero": "4929-3421-1",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-04-08",
-    "effetLe": "2026-04-07",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "Advocacy regarding the introduction or modification of provincial MAiD legislation, regulations, or policies",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Advocacy for policies that seek to limit or regulate access to medical transitions for minors",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy"
-      ]
-     }
-    ],
-    "institutions": [
-     "Mental Health and Addictions",
-     "Seniors",
-     "Education",
-     "Health",
-     "Legislative Assembly",
-     "Justice and Attorney General"
-    ],
-    "ministres": [
-     {
-      "nom": "Lori Carr",
-      "institution": "Mental Health and Addictions"
-     },
-     {
-      "nom": "Lori Carr",
-      "institution": "Seniors"
-     },
-     {
-      "nom": "Everett Hindley",
-      "institution": "Education"
-     },
-     {
-      "nom": "Jeremy Cockrill",
-      "institution": "Health"
-     },
-     {
-      "nom": "Tim McLeod",
-      "institution": "Justice and Attorney General"
-     }
-    ],
-    "deputes": [
-     "Leroy Laliberte",
-     "Darlene Rowden",
-     "Sean Wilson",
-     "Terri Bromm",
-     "Jordan McPhail",
-     "James Thorsteinson",
-     "Barret Kropf",
-     "Racquel Hilbert",
-     "Chris Beaudry",
-     "Kim Gartner",
-     "Jamie Martens",
-     "Kevin Kasun",
-     "Jacqueline Roy",
-     "Bhajan Brar",
-     "Joan Pratchler",
-     "Sally Housser",
-     "Brent Blakley",
-     "Eric Schmalz",
-     "Don McBean",
-     "Keith Jorgenson",
-     "Kim Breckner",
-     "Hugh Gordon",
-     "Brittney Senger",
-     "Darcy Warrington",
-     "Tajinder Grewal",
-     "Michael Weger",
-     "Brad Crassweller",
-     "David Chan",
-     "Megan Patterson",
-     "Kevin Weedmark",
-     "April ChiefCalf",
-     "Everett Hindley",
-     "Todd Goudy",
-     "Jeremy Cockrill",
-     "Meara Conway",
-     "Daryl Harrison",
-     "Terry Jenson",
-     "Travis Keisig",
-     "Matt Love",
-     "Tim McLeod",
-     "Betty Nippi-Albright",
-     "Erika Ritchie",
-     "Alana Ross",
-     "Aleana Young",
-     "Blaine McLeod",
-     "Noor Burki",
-     "Jared Clarke",
-     "Nathaniel Teed",
-     "Vicki Mowat",
-     "Carla Beck",
-     "Lori Carr",
-     "Ken Cheveldayoff",
-     "Jeremy Harrison",
-     "Warren Kaeding",
-     "David Marit",
-     "Scott Moe",
-     "Jim Reiter",
-     "Nicole Sarauer",
-     "Doug Steele",
-     "Trent Wotherspoon",
-     "Colleen Young"
-    ]
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "67d69881-8c32-f111-84ef-e60c334a462e",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=67d69881-8c32-f111-84ef-e60c334a462e",
    "organisation": "National Electrical Trade Council",
@@ -28105,57 +28623,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "b2eda5e0-583e-f111-ad63-e939fbcc6e12",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=b2eda5e0-583e-f111-ad63-e939fbcc6e12",
-   "organisation": "Iron Mountain Canada Operations ULC",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2026-04-01",
-   "version": "25 of 25",
-   "detail": {
-    "numero": "4945-1884-25",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-05-01",
-    "effetLe": "2026-04-01",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "Iron Mountain would like to discuss its services with government of Saskatchewan public office holders.",
-      "sujets": [
-       "Government Procurement"
-      ],
-      "categories": [
-       "Contract"
-      ]
-     }
-    ],
-    "institutions": [
-     "Agriculture",
-     "Crown Investments Corporation",
-     "Environment",
-     "Health",
-     "Immigration and Career Training",
-     "Innovation",
-     "Justice and Attorney General",
-     "Legislative Assembly",
-     "Parks, Culture and Sport",
-     "Saskatchewan Government Insurance (SGI)",
-     "Lotteries and Gaming Saskatchewan Corporation",
-     "Saskatchewan Power Corporation",
-     "Saskatchewan Telecommunication",
-     "SaskBuilds and Procurement",
-     "SaskEnergy Incorporated"
-    ],
-    "ministres": [],
-    "deputes": [
-     "Ken Cheveldayoff"
-    ]
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "0fa06822-7050-f111-a2ad-b473012cc279",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=0fa06822-7050-f111-a2ad-b473012cc279",
    "organisation": "Canadian Nuclear Association",
@@ -28254,62 +28721,6 @@
      "Scott Moe",
      "Jim Reiter"
     ]
-   },
-   "lu": "2026-10-06"
-  },
-  {
-   "id": "56b8ad39-4e2d-f111-9730-70a8a50bc799",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=56b8ad39-4e2d-f111-9730-70a8a50bc799",
-   "organisation": "Energy Storage Canada",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-04-01",
-   "version": "4 of 4",
-   "detail": {
-    "numero": "2561-3186-4",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-04-29",
-    "effetLe": "2026-04-01",
-    "finPrevue": "2026-12-31",
-    "cabinet": "Upstream Strategy Group",
-    "activites": [
-     {
-      "description": "To discuss energy storage and opportunities for further partnership and advancement in Saskatchewan.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     }
-    ],
-    "institutions": [
-     "Energy and Resources",
-     "Crown Investments Corporation",
-     "Environment",
-     "Saskatchewan Power Corporation"
-    ],
-    "ministres": [
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Crown Investments Corporation"
-     },
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Saskatchewan Power Corporation"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     }
-    ],
-    "deputes": []
    },
    "lu": "2026-10-06"
   },
@@ -28499,41 +28910,6 @@
      "Aleana Young",
      "Trent Wotherspoon"
     ]
-   },
-   "lu": "2026-10-06"
-  },
-  {
-   "id": "4c9d205e-cc47-f111-ad4b-86d35e913a2e",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=4c9d205e-cc47-f111-ad4b-86d35e913a2e",
-   "organisation": "SkyScout AI",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2026-03-31",
-   "version": "1 of 1",
-   "detail": {
-    "numero": "4955-3430-1",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-05-04",
-    "effetLe": "2026-03-31",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "Spoke on a Teams call with Ms. Rhodes and Prince Albert officials to discuss SkyScout AI",
-      "sujets": [
-       "Environment"
-      ],
-      "categories": [
-       "Contract"
-      ]
-     }
-    ],
-    "institutions": [
-     "Saskatchewan Public Safety Agency"
-    ],
-    "ministres": [],
-    "deputes": []
    },
    "lu": "2026-10-06"
   },
@@ -28837,6 +29213,41 @@
      "Warren Kaeding",
      "Jim Reiter"
     ]
+   },
+   "lu": "2026-10-06"
+  },
+  {
+   "id": "4c9d205e-cc47-f111-ad4b-86d35e913a2e",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=4c9d205e-cc47-f111-ad4b-86d35e913a2e",
+   "organisation": "SkyScout AI",
+   "type": "In-House",
+   "statut": "Active Non-Compliant",
+   "effetLe": "2026-03-31",
+   "version": "1 of 1",
+   "detail": {
+    "numero": "4955-3430-1",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-05-04",
+    "effetLe": "2026-03-31",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Spoke on a Teams call with Ms. Rhodes and Prince Albert officials to discuss SkyScout AI",
+      "sujets": [
+       "Environment"
+      ],
+      "categories": [
+       "Contract"
+      ]
+     }
+    ],
+    "institutions": [
+     "Saskatchewan Public Safety Agency"
+    ],
+    "ministres": [],
+    "deputes": []
    },
    "lu": "2026-10-06"
   },
@@ -29377,112 +29788,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "b32a5f18-db43-f111-aac9-a0ede73a4756",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=b32a5f18-db43-f111-aac9-a0ede73a4756",
-   "organisation": "Yara Belle Plaine",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-03-01",
-   "version": "1 of 1",
-   "detail": {
-    "numero": "2561-2676-1",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-05-04",
-    "effetLe": "2026-03-01",
-    "finPrevue": "2026-12-31",
-    "cabinet": "Upstream Strategy Group",
-    "activites": [
-     {
-      "description": "Discuss how Government programs must provide adequate protection for domestic nitrogen fertilizer producers against carbon leakage, recognizing the cumulative impacts and pass-down costs borne by highly trade-exposed sectors.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     }
-    ],
-    "institutions": [
-     "Legislative Assembly",
-     "Energy and Resources",
-     "Environment",
-     "Trade and Export Development",
-     "Agriculture"
-    ],
-    "ministres": [
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     },
-     {
-      "nom": "Dave Marit",
-      "institution": "Agriculture"
-     }
-    ],
-    "deputes": [
-     "Megan Patterson",
-     "Tim McLeod"
-    ]
-   },
-   "lu": "2026-10-06"
-  },
-  {
-   "id": "fb5321cc-4e43-f111-9a90-70a8a50cfd63",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=fb5321cc-4e43-f111-9a90-70a8a50cfd63",
-   "organisation": "13952291 Canada Inc. (DBA: TLC Laser Eye Centers)",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-03-01",
-   "version": "3 of 3",
-   "detail": {
-    "numero": "2561-3192-3",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-04-29",
-    "effetLe": "2026-03-01",
-    "finPrevue": "2026-12-31",
-    "cabinet": "Upstream Strategy Group",
-    "activites": [
-     {
-      "description": "Provision of Third Party Insured Surgical Services",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Contract"
-      ]
-     }
-    ],
-    "institutions": [
-     "Health",
-     "Rural and Remote Health"
-    ],
-    "ministres": [
-     {
-      "nom": "Lori Carr",
-      "institution": "Rural and Remote Health"
-     },
-     {
-      "nom": "Jeremy Cockrill",
-      "institution": "Health"
-     }
-    ],
-    "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "dee40305-d40d-f111-83da-7c1e52544fb7",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=dee40305-d40d-f111-83da-7c1e52544fb7",
    "organisation": "Amrize Canada Inc. (formerly Lafarge Canada Inc.)",
@@ -29927,134 +30232,6 @@
      "Doug Steele",
      "Trent Wotherspoon"
     ]
-   },
-   "lu": "2026-10-06"
-  },
-  {
-   "id": "3f294d46-bc69-f111-bc18-dde1a9bc7a6c",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=3f294d46-bc69-f111-bc18-dde1a9bc7a6c",
-   "organisation": "Accenture Inc.",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-02-01",
-   "version": "5 of 5",
-   "detail": {
-    "numero": "2561-3158-5",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-06-16",
-    "effetLe": "2026-02-01",
-    "finPrevue": "2026-12-31",
-    "cabinet": "Upstream Strategy Group",
-    "activites": [
-     {
-      "description": "Highlight Accenture's existing partnerships with the provincial government and commitment to growing their operations in Regina and across the province",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Contract",
-       "Directive, Guideline or Decision",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Provide opportunities for innovative technology solutions to deliver services to the people of Saskatchewan.",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Contract",
-       "Directive, Guideline or Decision",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Provide new partnership opportunities to strengthen the provincial government's ITD network and capabilities.",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Contract",
-       "Directive, Guideline or Decision",
-       "Program or Policy"
-      ]
-     }
-    ],
-    "institutions": [
-     "Rural and Remote Health",
-     "Health"
-    ],
-    "ministres": [
-     {
-      "nom": "Lori Carr",
-      "institution": "Rural and Remote Health"
-     },
-     {
-      "nom": "Jeremy Cockrill",
-      "institution": "Health"
-     }
-    ],
-    "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
-   "id": "95f174af-da43-f111-a3c2-d68bc952bb99",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=95f174af-da43-f111-a3c2-d68bc952bb99",
-   "organisation": "Abbott Diabetes Care Canada",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-02-01",
-   "version": "12 of 12",
-   "detail": {
-    "numero": "2561-2021-12",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-06-16",
-    "effetLe": "2026-02-01",
-    "finPrevue": "2026-12-31",
-    "cabinet": "Upstream Strategy Group",
-    "activites": [
-     {
-      "description": "To introduce public office holders to Abbott's FreeStyle Liber flash glucose monitor and discuss the benefits to patients.",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "To discuss expansion of coverage of sensor based glucose nonrioting devices",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     }
-    ],
-    "institutions": [
-     "Health",
-     "Executive Council",
-     "Rural and Remote Health"
-    ],
-    "ministres": [
-     {
-      "nom": "Lori Carr",
-      "institution": "Rural and Remote Health"
-     },
-     {
-      "nom": "Jeremy Cockrill",
-      "institution": "Health"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     }
-    ],
-    "deputes": []
    },
    "lu": "2026-10-06"
   },

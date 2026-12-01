@@ -6,7 +6,35 @@
     <atom:link href="https://dossiersaskatchewan.ca/api/feed-data.xml" rel="self" type="application/rss+xml"/>
     <description>Bills introduced and assented to, and days of recorded divisions in Saskatchewan's Legislative Assembly. Independent citizen site, official public data.</description>
     <language>en-CA</language>
-    <lastBuildDate>Tue, 24 Nov 2026 02:46:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:28:19 GMT</lastBuildDate>
+    <item>
+      <title>Bill 84 introduced — The Protection of Economic Infrastructure Act</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/84-30</link>
+      <guid isPermaLink="false">depot-84-2026-11-25</guid>
+      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Bill 84 introduced — The Protection of Economic Infrastructure Act</description>
+    </item>
+    <item>
+      <title>Bill 83 introduced — The Driver, Vehicle Use and Safe Roads Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/83-30</link>
+      <guid isPermaLink="false">depot-83-2026-11-24</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Bill 83 introduced — The Driver, Vehicle Use and Safe Roads Act, 2026</description>
+    </item>
+    <item>
+      <title>Bill 81 introduced — The Adoption Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/81-30</link>
+      <guid isPermaLink="false">depot-81-2026-11-23</guid>
+      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Bill 81 introduced — The Adoption Act, 2026</description>
+    </item>
+    <item>
+      <title>Bill 82 introduced — The Adoption Consequential Amendments Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/82-30</link>
+      <guid isPermaLink="false">depot-82-2026-11-23</guid>
+      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Bill 82 introduced — The Adoption Consequential Amendments Act, 2026</description>
+    </item>
     <item>
       <title>Bill 79 introduced — The Red Tape Reduction and Accountability Act</title>
       <link>https://dossiersaskatchewan.ca/projets-de-loi/79-30</link>
@@ -538,34 +566,6 @@
       <guid isPermaLink="false">depot-57-2026-04-22</guid>
       <pubDate>Wed, 22 Apr 2026 16:00:00 GMT</pubDate>
       <description>Bill 57 introduced — The Information Services Corporation Amendment Act, 2026</description>
-    </item>
-    <item>
-      <title>Bill 56 introduced — The King's Bench Amendment Act, 2026</title>
-      <link>https://dossiersaskatchewan.ca/projets-de-loi/56-30</link>
-      <guid isPermaLink="false">depot-56-2026-04-21</guid>
-      <pubDate>Tue, 21 Apr 2026 16:00:00 GMT</pubDate>
-      <description>Bill 56 introduced — The King's Bench Amendment Act, 2026</description>
-    </item>
-    <item>
-      <title>Bill 620 introduced — The Restricting Property Controls for Grocery Stores and Supermarkets Act</title>
-      <link>https://dossiersaskatchewan.ca/projets-de-loi/620-30</link>
-      <guid isPermaLink="false">depot-620-2026-04-21</guid>
-      <pubDate>Tue, 21 Apr 2026 16:00:00 GMT</pubDate>
-      <description>Bill 620 introduced — The Restricting Property Controls for Grocery Stores and Supermarkets Act</description>
-    </item>
-    <item>
-      <title>1 recorded division held in the Assembly.</title>
-      <link>https://dossiersaskatchewan.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-04-21</guid>
-      <pubDate>Tue, 21 Apr 2026 16:00:00 GMT</pubDate>
-      <description>1 recorded division held in the Assembly.</description>
-    </item>
-    <item>
-      <title>1 recorded division held in the Assembly.</title>
-      <link>https://dossiersaskatchewan.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-04-16</guid>
-      <pubDate>Thu, 16 Apr 2026 16:00:00 GMT</pubDate>
-      <description>1 recorded division held in the Assembly.</description>
     </item>
   </channel>
 </rss>

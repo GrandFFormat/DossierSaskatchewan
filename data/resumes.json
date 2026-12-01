@@ -3587,6 +3587,186 @@
     }
    }
   },
+  "300081": {
+   "en": {
+    "resumeExecutif": "Replaces Saskatchewan's adoption law with a new framework covering consent, permanent wards, private and international adoptions, cultural plans and disclosure of adoption records.",
+    "puces": [
+     "Requires best-interests factors to be considered, with extra cultural-continuity factors for Indigenous children",
+     "Sets out consent rules, including that children 12 or older must consent and consent cannot be given until the child is 72 hours old",
+     "Requires cultural plans for adopted children to preserve their identity, heritage, language and traditions",
+     "Requires connection agreements between adoptive parents and birth families or other close relations to maintain contact",
+     "Allows financial assistance grants for adoptive parents of permanent wards with special needs",
+     "Sets rules for private, step-parent, adult, interprovincial and international adoptions",
+     "Establishes confidentiality rules and a process for adopted adults and birth parents to request identifying information"
+    ],
+    "sansContenu": false,
+    "source": "texte",
+    "tronque": true,
+    "empreinte": "8168da6e3e4cfca5",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-01T06:24:23.172Z",
+    "jetons": {
+     "entree": 20516,
+     "sortie": 396
+    }
+   },
+   "fr": {
+    "resumeExecutif": "Remplace l'actuelle loi sur l'adoption par un nouveau cadre légal régissant les consentements, les placements, les procédures et la confidentialité des adoptions en Saskatchewan.",
+    "puces": [
+     "Oblige à toujours considérer l'intérêt supérieur de l'enfant, avec des facteurs culturels additionnels pour les enfants autochtones",
+     "Précise qui doit consentir à une adoption et comment ce consentement peut être révoqué ou expirer après un an",
+     "Encadre les adoptions de pupilles permanents, par beau-parent, privées, interprovinciales, internationales et entre adultes",
+     "Exige un plan culturel et parfois une entente de communication pour préserver les liens de l'enfant avec sa famille d'origine",
+     "Établit les effets juridiques de l'adoption, dont l'extinction des droits des parents de naissance et le changement de nom possible",
+     "Fixe des règles de confidentialité et de divulgation des renseignements identificatoires entre personnes adoptées et parents de naissance",
+     "Prévoit des infractions, un pouvoir d'enquête ministérielle et des dispositions transitoires remplaçant la Loi de 1998 sur l'adoption"
+    ],
+    "sansContenu": false,
+    "source": "texte",
+    "tronque": true,
+    "empreinte": "60b9551ed6cc1cc0",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-01T06:24:28.617Z",
+    "jetons": {
+     "entree": 26238,
+     "sortie": 487
+    }
+   }
+  },
+  "300082": {
+   "en": {
+    "resumeExecutif": "Updates references in several Saskatchewan laws to replace mentions of the old Adoption Act with the new Adoption Act, 2026.",
+    "puces": [
+     "Replaces references to The Adoption Act, 1998 with The Adoption Act, 2026 in the Advocate for Children and Youth Act",
+     "Updates several sections of the Child and Family Services Act to reference the new Adoption Act, 2026",
+     "Updates the Freedom of Information and Protection of Privacy Act to reference the new Adoption Act, 2026",
+     "Amends the Health Information Protection Act to list all three adoption acts, including the new one",
+     "Takes effect on the same day as the main provision of The Adoption Act, 2026"
+    ],
+    "sansContenu": false,
+    "source": "texte",
+    "tronque": false,
+    "empreinte": "3aac69ae0df0968d",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-01T06:24:32.237Z",
+    "jetons": {
+     "entree": 2207,
+     "sortie": 306
+    }
+   },
+   "fr": {
+    "resumeExecutif": "Met à jour plusieurs lois existantes pour remplacer les références à l'ancienne loi sur l'adoption par celles de la nouvelle Adoption Act, 2026.",
+    "puces": [
+     "Modifie l'Advocate for Children and Youth Act pour renvoyer à The Adoption Act, 2026",
+     "Modifie le Child and Family Services Act pour remplacer les mentions de l'ancienne loi sur l'adoption",
+     "Modifie le Freedom of Information and Protection of Privacy Act pour citer The Adoption Act, 2026",
+     "Modifie le Health Information Protection Act pour inclure les trois versions de la loi sur l'adoption",
+     "Entre en vigueur en même temps que l'article 1-1 de The Adoption Act, 2026"
+    ],
+    "sansContenu": false,
+    "source": "texte-anglais",
+    "tronque": false,
+    "empreinte": "ff028a3fb229fd03",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-01T06:24:35.650Z",
+    "jetons": {
+     "entree": 2512,
+     "sortie": 338
+    }
+   }
+  },
+  "300083": {
+   "en": {
+    "resumeExecutif": "Overhauls Saskatchewan's traffic safety and vehicle-for-hire rules, renaming the Highway Traffic Board, tightening impaired-driving penalties, and creating new licensing and administrative suspension systems.",
+    "puces": [
+     "Renames the Highway Traffic Board as the Traffic Safety Board and updates its membership, powers and hearing rules",
+     "Requires at least one lawyer on the board and allows electronic or telephonic hearings through panels",
+     "Lets temporary foreign workers in agriculture use a foreign class 1 licence under certain agreements",
+     "Increases driving suspensions and vehicle impound periods for repeat impaired-driving offences, up to 90 days suspension and 30 days impound",
+     "Adds a new administrative suspension for drivers with blood alcohol content at or above .08, including mandatory ignition interlock for 18 to 36 months",
+     "Requires licence suspension or cancellation for convictions involving specified drug offences under the Controlled Drugs and Substances Act",
+     "Creates a new administrative penalty system requiring payment or restricted ignition-interlock licences before a licence can be reissued"
+    ],
+    "sansContenu": false,
+    "source": "notes",
+    "tronque": true,
+    "empreinte": "55e6515d5213a222",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-01T06:24:41.374Z",
+    "jetons": {
+     "entree": 21640,
+     "sortie": 482
+    }
+   },
+   "fr": {
+    "resumeExecutif": "Réforme en profondeur les règles sur les permis de conduire, l'immatriculation des véhicules et les sanctions liées à l'alcool et aux drogues au volant en Saskatchewan.",
+    "puces": [
+     "Renomme le « Highway Traffic Board » en « Traffic Safety Board » et modernise son fonctionnement, incluant des audiences par téléphone ou moyens électroniques",
+     "Ajoute une nouvelle suspension administrative obligatoire de 30 jours (permis) et 30 jours (véhicule) pour une alcoolémie égale ou supérieure à 0,08",
+     "Modifie les durées de suspension et de mise en fourrière pour les infractions liées à l'alcool et aux drogues selon le nombre d'infractions antérieures sur 10 ans",
+     "Exige l'utilisation d'un antidémarreur éthylométrique pendant 18 mois pour une première infraction et 36 mois pour une récidive sous la nouvelle section 147.1",
+     "Oblige l'administrateur à suspendre ou annuler un permis en cas de condamnation pour certaines infractions liées aux substances désignées",
+     "Permet à un travailleur étranger temporaire du secteur agricole d'utiliser un permis de classe 1 étranger si une entente existe avec son pays",
+     "Crée une nouvelle loi distincte, The Vehicles for Hire Act, 2026, et des modifications corrélatives connexes"
+    ],
+    "sansContenu": false,
+    "source": "notes",
+    "tronque": true,
+    "empreinte": "55e6515d5213a222",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-01T06:24:47.119Z",
+    "jetons": {
+     "entree": 21952,
+     "sortie": 562
+    }
+   }
+  },
+  "300084": {
+   "en": {
+    "resumeExecutif": "Creates offences and penalties for entering, damaging, or blocking economic infrastructure like pipelines, farms, mines, railways and utilities without the owner's consent.",
+    "puces": [
+     "Defines economic infrastructure broadly, covering farms, mines, pipelines, highways, railways, utilities and telecom equipment",
+     "Bans entering, damaging, obstructing or blocking access to such infrastructure without the owner's permission",
+     "Sets fines up to $10,000 for individuals and $25,000 for corporations on a first offence",
+     "Raises fines to $25,000 for individuals and $200,000 for corporations for repeat offences",
+     "Allows police to arrest without warrant anyone believed to be contravening the Act",
+     "Lets the minister ask a court for orders forcing people to stop obstructing infrastructure",
+     "Limits the owner's duty of care toward people who enter infrastructure illegally"
+    ],
+    "sansContenu": false,
+    "source": "texte",
+    "tronque": false,
+    "empreinte": "7967ae9dcfb52c72",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-01T06:24:51.279Z",
+    "jetons": {
+     "entree": 5292,
+     "sortie": 363
+    }
+   },
+   "fr": {
+    "resumeExecutif": "Interdit d'entrer, de bloquer ou d'endommager des infrastructures économiques en Saskatchewan sans le consentement du propriétaire, avec amendes et pouvoirs d'arrestation.",
+    "puces": [
+     "Définit largement « infrastructure économique » : fermes, routes, mines, pipelines, réseaux d'électricité, de gaz, d'eau et de télécommunications",
+     "Interdit d'entrer, d'endommager ou d'obstruer ces infrastructures sans l'accord du propriétaire",
+     "Oblige toute personne à quitter les lieux dès qu'on le lui demande",
+     "Prévoit des amendes allant jusqu'à 10 000 $ pour un particulier et 25 000 $ pour une entreprise en cas de première infraction",
+     "Augmente les amendes jusqu'à 25 000 $ pour un particulier et 200 000 $ pour une entreprise en cas de récidive",
+     "Permet à un agent de la paix d'arrêter sans mandat une personne qui contrevient à la loi",
+     "Permet au ministre de demander une ordonnance judiciaire pour faire cesser une obstruction et autoriser la police à intervenir"
+    ],
+    "sansContenu": false,
+    "source": "texte-anglais",
+    "tronque": false,
+    "empreinte": "bbf8c59c17c4e8f4",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-01T06:24:56.759Z",
+    "jetons": {
+     "entree": 5597,
+     "sortie": 476
+    }
+   }
+  },
   "300601": {
    "en": {
     "resumeExecutif": "Declares the month of April as Sikh Heritage Month in Saskatchewan.",
@@ -5223,7 +5403,7 @@
  "modele": "claude-sonnet-5",
  "avertissementEn": "Written by AI from the bill as introduced (official PDF on legassembly.sk.ca), not from the law as amended since. Not an official document.",
  "avertissementFr": "Rédigé par une IA à partir du projet de loi tel que déposé (PDF officiel sur legassembly.sk.ca), et non de la loi telle qu'amendée depuis. Ce n'est pas un document officiel.",
- "maj": "2026-11-24T02:45:02.239Z",
- "nombre": 117,
- "coutCumule": 2.277
+ "maj": "2026-12-01T06:24:56.759Z",
+ "nombre": 121,
+ "coutCumule": 2.523
 }

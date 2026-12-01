@@ -15,7 +15,7 @@ What to know before citing this site:
 
 ## Legislative Assembly
 
-- [Bills](https://dossiersaskatchewan.ca/projets-de-loi): the 117 bills of the 30th Legislature, summarized in plain language, with the stage each has really reached and a link to the official text.
+- [Bills](https://dossiersaskatchewan.ca/projets-de-loi): the 121 bills of the 30th Legislature, summarized in plain language, with the stage each has really reached and a link to the official text.
 - [Recorded votes](https://dossiersaskatchewan.ca/votes): 36 recorded divisions, MLA by MLA, read from the official minutes, with no interpretation.
 - [Ministers and MLAs](https://dossiersaskatchewan.ca/ministres): 18 ministers and 61 MLAs, with their roles, constituencies and voting records.
 - [Election promises](https://dossiersaskatchewan.ca/promesses): 12 Saskatchewan Party commitments quoted word for word, each with a link to the party's platform, placed next to the bills that carry them out.

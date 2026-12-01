@@ -1,0 +1,19 @@
+{
+ "session": "30L3S",
+ "date": "2026-11-24",
+ "numero": 15,
+ "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261124Minutes-HTML.htm",
+ "urlPdf": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261124Minutes.pdf",
+ "version": "20261125195751",
+ "lecteur": 3,
+ "evenements": [
+  {
+   "type": "premiere",
+   "bill": 83,
+   "titre": "The Driver, Vehicle Use and Safe Roads Act, 2026",
+   "titreFr": null,
+   "parrain": "Tim McLeod"
+  }
+ ],
+ "divisions": []
+}

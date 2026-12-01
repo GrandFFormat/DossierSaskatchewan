@@ -1,8 +1,8 @@
 {
   "source": "Procès-verbaux (Votes and Proceedings) de l'Assemblée législative de la Saskatchewan",
   "legislature": 30,
-  "scrapedAt": "2026-11-24T02:43:21.374Z",
-  "count": 117,
+  "scrapedAt": "2026-12-01T06:23:10.980Z",
+  "count": 121,
   "bills": [
     {
       "id": 300001,
@@ -3211,6 +3211,138 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261119Minutes-HTML.htm"
+      ],
+      "summary": null,
+      "summaryEn": null
+    },
+    {
+      "id": 300081,
+      "num": 81,
+      "legislature": 30,
+      "introSession": 3,
+      "session": "30L3S",
+      "type": "Government Bill",
+      "typeFr": "Projet de loi du gouvernement",
+      "title": "The Adoption Act, 2026",
+      "titleEn": "The Adoption Act, 2026",
+      "titleFrOfficiel": "Loi de 2026 sur l'adoption",
+      "status": "encours",
+      "step": 1,
+      "note": "Déposé le 2026-11-23",
+      "noteEn": "Introduced on 2026-11-23",
+      "presentedOn": "2026-11-23",
+      "lastActivity": "2026-11-23",
+      "dates": {
+        "premiere": "2026-11-23"
+      },
+      "comites": [],
+      "amende": false,
+      "sponsor": "Terry Jenson",
+      "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-81.pdf",
+      "urlEn": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-81.pdf",
+      "notesUrl": null,
+      "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
+      "sources": [
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261123Minutes-HTML.htm"
+      ],
+      "summary": null,
+      "summaryEn": null
+    },
+    {
+      "id": 300082,
+      "num": 82,
+      "legislature": 30,
+      "introSession": 3,
+      "session": "30L3S",
+      "type": "Government Bill",
+      "typeFr": "Projet de loi du gouvernement",
+      "title": "The Adoption Consequential Amendments Act, 2026",
+      "titleEn": "The Adoption Consequential Amendments Act, 2026",
+      "titleFrOfficiel": null,
+      "status": "encours",
+      "step": 1,
+      "note": "Déposé le 2026-11-23",
+      "noteEn": "Introduced on 2026-11-23",
+      "presentedOn": "2026-11-23",
+      "lastActivity": "2026-11-23",
+      "dates": {
+        "premiere": "2026-11-23"
+      },
+      "comites": [],
+      "amende": false,
+      "sponsor": "Terry Jenson",
+      "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-82.pdf",
+      "urlEn": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-82.pdf",
+      "notesUrl": null,
+      "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
+      "sources": [
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261123Minutes-HTML.htm"
+      ],
+      "summary": null,
+      "summaryEn": null
+    },
+    {
+      "id": 300083,
+      "num": 83,
+      "legislature": 30,
+      "introSession": 3,
+      "session": "30L3S",
+      "type": "Government Bill",
+      "typeFr": "Projet de loi du gouvernement",
+      "title": "The Driver, Vehicle Use and Safe Roads Act, 2026",
+      "titleEn": "The Driver, Vehicle Use and Safe Roads Act, 2026",
+      "titleFrOfficiel": null,
+      "status": "encours",
+      "step": 1,
+      "note": "Déposé le 2026-11-24",
+      "noteEn": "Introduced on 2026-11-24",
+      "presentedOn": "2026-11-24",
+      "lastActivity": "2026-11-24",
+      "dates": {
+        "premiere": "2026-11-24"
+      },
+      "comites": [],
+      "amende": false,
+      "sponsor": "Tim McLeod",
+      "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-83.pdf",
+      "urlEn": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-83.pdf",
+      "notesUrl": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L3S/Bill30-83EN.pdf",
+      "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
+      "sources": [
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261124Minutes-HTML.htm"
+      ],
+      "summary": null,
+      "summaryEn": null
+    },
+    {
+      "id": 300084,
+      "num": 84,
+      "legislature": 30,
+      "introSession": 3,
+      "session": "30L3S",
+      "type": "Government Bill",
+      "typeFr": "Projet de loi du gouvernement",
+      "title": "The Protection of Economic Infrastructure Act",
+      "titleEn": "The Protection of Economic Infrastructure Act",
+      "titleFrOfficiel": null,
+      "status": "encours",
+      "step": 1,
+      "note": "Déposé le 2026-11-25",
+      "noteEn": "Introduced on 2026-11-25",
+      "presentedOn": "2026-11-25",
+      "lastActivity": "2026-11-25",
+      "dates": {
+        "premiere": "2026-11-25"
+      },
+      "comites": [],
+      "amende": false,
+      "sponsor": "Tim McLeod",
+      "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-84.pdf",
+      "urlEn": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-84.pdf",
+      "notesUrl": null,
+      "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
+      "sources": [
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261125Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
