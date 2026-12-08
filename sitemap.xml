@@ -3,25 +3,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dossiersaskatchewan.ca/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://dossiersaskatchewan.ca/ministres</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dossiersaskatchewan.ca/projets-de-loi</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://dossiersaskatchewan.ca/votes</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://dossiersaskatchewan.ca/promesses</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -429,7 +429,7 @@
   </url>
   <url>
     <loc>https://dossiersaskatchewan.ca/projets-de-loi/62-30</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -447,13 +447,13 @@
   </url>
   <url>
     <loc>https://dossiersaskatchewan.ca/projets-de-loi/65-30</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dossiersaskatchewan.ca/projets-de-loi/66-30</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -465,19 +465,19 @@
   </url>
   <url>
     <loc>https://dossiersaskatchewan.ca/projets-de-loi/68-30</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dossiersaskatchewan.ca/projets-de-loi/69-30</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dossiersaskatchewan.ca/projets-de-loi/70-30</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -562,6 +562,12 @@
   <url>
     <loc>https://dossiersaskatchewan.ca/projets-de-loi/84-30</loc>
     <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossiersaskatchewan.ca/projets-de-loi/85-30</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -784,6 +790,12 @@
   <url>
     <loc>https://dossiersaskatchewan.ca/projets-de-loi/639-30</loc>
     <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossiersaskatchewan.ca/projets-de-loi/640-30</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

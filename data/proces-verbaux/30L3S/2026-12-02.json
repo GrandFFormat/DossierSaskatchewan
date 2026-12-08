@@ -1,0 +1,46 @@
+{
+ "session": "30L3S",
+ "date": "2026-12-02",
+ "numero": 20,
+ "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm",
+ "urlPdf": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes.pdf",
+ "version": "20261204214011",
+ "lecteur": 3,
+ "evenements": [
+  {
+   "type": "premiere",
+   "bill": 85,
+   "titre": "The Miscellaneous Statutes (Scope of Practice Expansion) Amendment Act, 2026",
+   "titreFr": null,
+   "parrain": "Jeremy Cockrill"
+  },
+  {
+   "type": "deuxieme",
+   "bill": 66
+  },
+  {
+   "type": "renvoi",
+   "bill": 66,
+   "comite": "Standing Committee on Intergovernmental Affairs and Justice"
+  },
+  {
+   "type": "deuxieme",
+   "bill": 69
+  },
+  {
+   "type": "renvoi",
+   "bill": 69,
+   "comite": "Standing Committee on Intergovernmental Affairs and Justice"
+  },
+  {
+   "type": "deuxieme",
+   "bill": 70
+  },
+  {
+   "type": "renvoi",
+   "bill": 70,
+   "comite": "Standing Committee on Intergovernmental Affairs and Justice"
+  }
+ ],
+ "divisions": []
+}

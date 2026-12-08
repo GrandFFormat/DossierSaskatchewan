@@ -1,8 +1,8 @@
 {
   "source": "Procès-verbaux (Votes and Proceedings) de l'Assemblée législative de la Saskatchewan",
   "legislature": 30,
-  "scrapedAt": "2026-12-01T06:23:10.980Z",
-  "count": 121,
+  "scrapedAt": "2026-12-08T04:46:28.030Z",
+  "count": 123,
   "bills": [
     {
       "id": 300001,
@@ -2600,15 +2600,19 @@
       "titleEn": "The Statute Law Amendment Act, 2026",
       "titleFrOfficiel": null,
       "status": "encours",
-      "step": 1,
-      "note": "Déposé le 2026-10-29",
-      "noteEn": "Introduced on 2026-10-29",
+      "step": 3,
+      "note": "Renvoyé en comité le 2026-12-01",
+      "noteEn": "Referred to committee on 2026-12-01",
       "presentedOn": "2026-10-29",
-      "lastActivity": "2026-10-29",
+      "lastActivity": "2026-12-01",
       "dates": {
-        "premiere": "2026-10-29"
+        "premiere": "2026-10-29",
+        "deuxieme": "2026-12-01",
+        "renvoi": "2026-12-01"
       },
-      "comites": [],
+      "comites": [
+        "Standing Committee on Intergovernmental Affairs and Justice"
+      ],
       "amende": false,
       "sponsor": "Tim McLeod",
       "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-62.pdf",
@@ -2616,7 +2620,8 @@
       "notesUrl": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L3S/Bill30-62EN.pdf",
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261029Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261029Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261201Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -2699,15 +2704,19 @@
       "titleEn": "The Protection From Human Trafficking Amendment Act, 2026",
       "titleFrOfficiel": null,
       "status": "encours",
-      "step": 1,
-      "note": "Déposé le 2026-11-02",
-      "noteEn": "Introduced on 2026-11-02",
+      "step": 3,
+      "note": "Renvoyé en comité le 2026-12-01",
+      "noteEn": "Referred to committee on 2026-12-01",
       "presentedOn": "2026-11-02",
-      "lastActivity": "2026-11-02",
+      "lastActivity": "2026-12-01",
       "dates": {
-        "premiere": "2026-11-02"
+        "premiere": "2026-11-02",
+        "deuxieme": "2026-12-01",
+        "renvoi": "2026-12-01"
       },
-      "comites": [],
+      "comites": [
+        "Standing Committee on Intergovernmental Affairs and Justice"
+      ],
       "amende": false,
       "sponsor": "Tim McLeod",
       "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-65.pdf",
@@ -2715,7 +2724,8 @@
       "notesUrl": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L3S/Bill30-65EN.pdf",
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261102Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261102Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261201Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -2732,15 +2742,19 @@
       "titleEn": "The Pooled Registered Pension Plans (Saskatchewan) Amendment Act, 2026",
       "titleFrOfficiel": null,
       "status": "encours",
-      "step": 1,
-      "note": "Déposé le 2026-11-03",
-      "noteEn": "Introduced on 2026-11-03",
+      "step": 3,
+      "note": "Renvoyé en comité le 2026-12-02",
+      "noteEn": "Referred to committee on 2026-12-02",
       "presentedOn": "2026-11-03",
-      "lastActivity": "2026-11-03",
+      "lastActivity": "2026-12-02",
       "dates": {
-        "premiere": "2026-11-03"
+        "premiere": "2026-11-03",
+        "deuxieme": "2026-12-02",
+        "renvoi": "2026-12-02"
       },
-      "comites": [],
+      "comites": [
+        "Standing Committee on Intergovernmental Affairs and Justice"
+      ],
       "amende": false,
       "sponsor": "Tim McLeod",
       "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-66.pdf",
@@ -2748,7 +2762,8 @@
       "notesUrl": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L3S/Bill30-66EN.pdf",
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261103Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261103Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -2798,15 +2813,19 @@
       "titleEn": "The Enforcement of Maintenance Orders Amendment Act, 2026",
       "titleFrOfficiel": "Loi modificative de 2026 sur l'exécution des ordonnances alimentaires",
       "status": "encours",
-      "step": 1,
-      "note": "Déposé le 2026-11-04",
-      "noteEn": "Introduced on 2026-11-04",
+      "step": 3,
+      "note": "Renvoyé en comité le 2026-12-01",
+      "noteEn": "Referred to committee on 2026-12-01",
       "presentedOn": "2026-11-04",
-      "lastActivity": "2026-11-04",
+      "lastActivity": "2026-12-01",
       "dates": {
-        "premiere": "2026-11-04"
+        "premiere": "2026-11-04",
+        "deuxieme": "2026-12-01",
+        "renvoi": "2026-12-01"
       },
-      "comites": [],
+      "comites": [
+        "Standing Committee on Intergovernmental Affairs and Justice"
+      ],
       "amende": false,
       "sponsor": "Tim McLeod",
       "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-68.pdf",
@@ -2814,7 +2833,8 @@
       "notesUrl": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L3S/Bill30-68EN.pdf",
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261104Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261104Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261201Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -2831,15 +2851,19 @@
       "titleEn": "The Legal Profession Amendment Act, 2026",
       "titleFrOfficiel": null,
       "status": "encours",
-      "step": 1,
-      "note": "Déposé le 2026-11-04",
-      "noteEn": "Introduced on 2026-11-04",
+      "step": 3,
+      "note": "Renvoyé en comité le 2026-12-02",
+      "noteEn": "Referred to committee on 2026-12-02",
       "presentedOn": "2026-11-04",
-      "lastActivity": "2026-11-04",
+      "lastActivity": "2026-12-02",
       "dates": {
-        "premiere": "2026-11-04"
+        "premiere": "2026-11-04",
+        "deuxieme": "2026-12-02",
+        "renvoi": "2026-12-02"
       },
-      "comites": [],
+      "comites": [
+        "Standing Committee on Intergovernmental Affairs and Justice"
+      ],
       "amende": false,
       "sponsor": "Tim McLeod",
       "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-69.pdf",
@@ -2847,7 +2871,8 @@
       "notesUrl": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L3S/Bill30-69EN.pdf",
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261104Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261104Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -2864,15 +2889,19 @@
       "titleEn": "The Legal Profession Consequential Amendment Act, 2026",
       "titleFrOfficiel": "Loi de 2026 corrélative de la loi intitulée The Legal Profession Amendment Act, 2026",
       "status": "encours",
-      "step": 1,
-      "note": "Déposé le 2026-11-04",
-      "noteEn": "Introduced on 2026-11-04",
+      "step": 3,
+      "note": "Renvoyé en comité le 2026-12-02",
+      "noteEn": "Referred to committee on 2026-12-02",
       "presentedOn": "2026-11-04",
-      "lastActivity": "2026-11-04",
+      "lastActivity": "2026-12-02",
       "dates": {
-        "premiere": "2026-11-04"
+        "premiere": "2026-11-04",
+        "deuxieme": "2026-12-02",
+        "renvoi": "2026-12-02"
       },
-      "comites": [],
+      "comites": [
+        "Standing Committee on Intergovernmental Affairs and Justice"
+      ],
       "amende": false,
       "sponsor": "Tim McLeod",
       "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-70.pdf",
@@ -2880,7 +2909,8 @@
       "notesUrl": null,
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261104Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261104Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -3343,6 +3373,39 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261125Minutes-HTML.htm"
+      ],
+      "summary": null,
+      "summaryEn": null
+    },
+    {
+      "id": 300085,
+      "num": 85,
+      "legislature": 30,
+      "introSession": 3,
+      "session": "30L3S",
+      "type": "Government Bill",
+      "typeFr": "Projet de loi du gouvernement",
+      "title": "The Miscellaneous Statutes (Scope of Practice Expansion) Amendment Act, 2026",
+      "titleEn": "The Miscellaneous Statutes (Scope of Practice Expansion) Amendment Act, 2026",
+      "titleFrOfficiel": null,
+      "status": "encours",
+      "step": 1,
+      "note": "Déposé le 2026-12-02",
+      "noteEn": "Introduced on 2026-12-02",
+      "presentedOn": "2026-12-02",
+      "lastActivity": "2026-12-02",
+      "dates": {
+        "premiere": "2026-12-02"
+      },
+      "comites": [],
+      "amende": false,
+      "sponsor": "Jeremy Cockrill",
+      "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-85.pdf",
+      "urlEn": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-85.pdf",
+      "notesUrl": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L3S/Bill30-85EN.pdf",
+      "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
+      "sources": [
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -4583,6 +4646,39 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261116Minutes-HTML.htm"
+      ],
+      "summary": null,
+      "summaryEn": null
+    },
+    {
+      "id": 300640,
+      "num": 640,
+      "legislature": 30,
+      "introSession": 3,
+      "session": "30L3S",
+      "type": "Private Members' Public Bill",
+      "typeFr": "Projet de loi d'un·e député·e",
+      "title": "The Public Interest Disclosure (Whistleblower Protection for Contracted Service Providers) Amendment Act",
+      "titleEn": "The Public Interest Disclosure (Whistleblower Protection for Contracted Service Providers) Amendment Act",
+      "titleFrOfficiel": null,
+      "status": "encours",
+      "step": 1,
+      "note": "Déposé le 2026-11-30",
+      "noteEn": "Introduced on 2026-11-30",
+      "presentedOn": "2026-11-30",
+      "lastActivity": "2026-11-30",
+      "dates": {
+        "premiere": "2026-11-30"
+      },
+      "comites": [],
+      "amende": false,
+      "sponsor": "Meara Conway",
+      "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-640.pdf",
+      "urlEn": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-640.pdf",
+      "notesUrl": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L3S/Bill30-640EN.pdf",
+      "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
+      "sources": [
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261130Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null

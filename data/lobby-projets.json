@@ -1,7 +1,7 @@
 {
  "source": "https://www.sasklobbyistregistry.ca/search-the-registry/",
  "attribution": "Saskatchewan Lobbyist Registry — Office of the Registrar of Lobbyists",
- "scrapedAt": "2026-12-01T06:28:19.008Z",
+ "scrapedAt": "2026-12-08T04:54:27.617Z",
  "regle": "Lien fait seulement quand l'inscription nomme la loi en toutes lettres et que les dates concordent (scrapers/lobby-liens.js).",
  "projets": {
   "300018": [
@@ -26,6 +26,19 @@
     "lu": "2026-10-06",
     "apres": true,
     "sanction": "2025-05-13"
+   }
+  ],
+  "300079": [
+   {
+    "organisation": "Alliance of Manufacturers & Exporters Canada",
+    "cabinet": null,
+    "numero": "5193-3537-1",
+    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=122a8668-2cef-f111-9883-c0fc4263f9d6",
+    "phrase": "CME seeks to provide manufacturers' input on regulatory burden, including under the proposed Red Tape Reduction and Accountability Act.",
+    "effetLe": "2026-10-25",
+    "lu": "2026-12-08",
+    "apres": false,
+    "sanction": null
    }
   ]
  }

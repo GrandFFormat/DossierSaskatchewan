@@ -6,7 +6,21 @@
     <atom:link href="https://dossiersaskatchewan.ca/api/feed-data.xml" rel="self" type="application/rss+xml"/>
     <description>Bills introduced and assented to, and days of recorded divisions in Saskatchewan's Legislative Assembly. Independent citizen site, official public data.</description>
     <language>en-CA</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:28:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:54:27 GMT</lastBuildDate>
+    <item>
+      <title>Bill 85 introduced — The Miscellaneous Statutes (Scope of Practice Expansion) Amendment Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/85-30</link>
+      <guid isPermaLink="false">depot-85-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 85 introduced — The Miscellaneous Statutes (Scope of Practice Expansion) Amendment Act, 2026</description>
+    </item>
+    <item>
+      <title>Bill 640 introduced — The Public Interest Disclosure (Whistleblower Protection for Contracted Service Providers) Amendment Act</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/640-30</link>
+      <guid isPermaLink="false">depot-640-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Bill 640 introduced — The Public Interest Disclosure (Whistleblower Protection for Contracted Service Providers) Amendment Act</description>
+    </item>
     <item>
       <title>Bill 84 introduced — The Protection of Economic Infrastructure Act</title>
       <link>https://dossiersaskatchewan.ca/projets-de-loi/84-30</link>
@@ -552,20 +566,6 @@
       <guid isPermaLink="false">depot-621-2026-04-29</guid>
       <pubDate>Wed, 29 Apr 2026 16:00:00 GMT</pubDate>
       <description>Bill 621 introduced — The Public Works and Services (Prioritizing Local Jobs) Amendment Act</description>
-    </item>
-    <item>
-      <title>2 recorded divisions held in the Assembly.</title>
-      <link>https://dossiersaskatchewan.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-04-29</guid>
-      <pubDate>Wed, 29 Apr 2026 16:00:00 GMT</pubDate>
-      <description>2 recorded divisions held in the Assembly.</description>
-    </item>
-    <item>
-      <title>Bill 57 introduced — The Information Services Corporation Amendment Act, 2026</title>
-      <link>https://dossiersaskatchewan.ca/projets-de-loi/57-30</link>
-      <guid isPermaLink="false">depot-57-2026-04-22</guid>
-      <pubDate>Wed, 22 Apr 2026 16:00:00 GMT</pubDate>
-      <description>Bill 57 introduced — The Information Services Corporation Amendment Act, 2026</description>
     </item>
   </channel>
 </rss>

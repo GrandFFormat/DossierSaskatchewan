@@ -3767,6 +3767,52 @@
     }
    }
   },
+  "300085": {
+   "en": {
+    "resumeExecutif": "Expands the scope of practice for dietitians, optometrists and registered psychiatric nurses by letting their regulatory bodies authorize new tests, procedures and prescribing powers.",
+    "puces": [
+     "Allows dietitians to order, perform and interpret designated screening, monitoring and diagnostic tests under bylaws",
+     "Lets optometrists inject pharmaceutical agents, use laser devices and perform minor surgical and invasive procedures",
+     "Allows optometry bylaws to set rules for accessing medical laboratory tests and minor procedures",
+     "Lets registered psychiatric nurses prescribe and dispense drugs, under bylaw conditions",
+     "Allows registered psychiatric nurses to perform minor surgical and invasive procedures and diagnose limited common medical conditions",
+     "Lets licensing boards and councils place conditions or restrictions on any practice licence",
+     "Removes prohibition headings from the Dietitians Act and the Registered Psychiatric Nurses Act"
+    ],
+    "sansContenu": false,
+    "source": "texte",
+    "tronque": false,
+    "empreinte": "a70af02c5209d6c4",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-08T04:47:38.100Z",
+    "jetons": {
+     "entree": 3673,
+     "sortie": 395
+    }
+   },
+   "fr": {
+    "resumeExecutif": "Élargit les champs de pratique des diététistes, des optométristes et des infirmières et infirmiers psychiatriques autorisés en Saskatchewan.",
+    "puces": [
+     "Permet aux diététistes d'ordonner, effectuer et interpréter certains tests de dépistage, de surveillance et de diagnostic désignés par règlement",
+     "Permet aux optométristes d'injecter des agents pharmaceutiques, d'utiliser des appareils laser et de réaliser des interventions chirurgicales mineures désignées",
+     "Permet aux optométristes d'accéder à des tests de laboratoire médicaux désignés et d'en ordonner ou utiliser les résultats",
+     "Permet aux infirmières et infirmiers psychiatriques autorisés de prescrire et distribuer des médicaments selon les règlements",
+     "Permet aux infirmières et infirmiers psychiatriques autorisés d'effectuer des interventions chirurgicales mineures et de diagnostiquer et traiter des affections médicales communes limitées",
+     "Donne aux conseils et offices des trois professions le pouvoir d'imposer des conditions ou restrictions sur les licences",
+     "Retire les mentions d'interdiction (« PROHIBITION ») précédant certains articles des lois touchées"
+    ],
+    "sansContenu": false,
+    "source": "texte-anglais",
+    "tronque": false,
+    "empreinte": "0bcd9f881ea877ac",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-08T04:47:43.479Z",
+    "jetons": {
+     "entree": 3978,
+     "sortie": 507
+    }
+   }
+  },
   "300601": {
    "en": {
     "resumeExecutif": "Declares the month of April as Sikh Heritage Month in Saskatchewan.",
@@ -5398,12 +5444,52 @@
      "sortie": 277
     }
    }
+  },
+  "300640": {
+   "en": {
+    "resumeExecutif": "Extends whistleblower protections under The Public Interest Disclosure Act to cover corporations contracted by government to provide services to the public.",
+    "puces": [
+     "Adds corporations contracted by a government Ministry or agency to deliver public services as covered institutions",
+     "Identifies the president, executive director, CEO or other responsible official as the designated authority for these corporations",
+     "Clarifies these contracted corporations are not treated the same as a government or its agencies for a specific provision",
+     "Takes effect immediately once it receives Assent"
+    ],
+    "sansContenu": false,
+    "source": "texte",
+    "tronque": false,
+    "empreinte": "4c78e08ef2d8269a",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-08T04:47:46.937Z",
+    "jetons": {
+     "entree": 1882,
+     "sortie": 244
+    }
+   },
+   "fr": {
+    "resumeExecutif": "Étend les protections pour dénonciateurs aux employés des entreprises privées sous contrat avec le gouvernement pour fournir des services au public.",
+    "puces": [
+     "Ajoute les entreprises sous contrat avec un ministère ou un organisme gouvernemental à la liste des institutions couvertes par la loi.",
+     "Précise que le président, le directeur général ou le chef de la direction de ces entreprises est le responsable visé par la loi.",
+     "Exclut ces entreprises contractantes de la définition générale d'un « ministère ou organisme » pour certains effets de la loi.",
+     "La modification entre en vigueur dès la sanction royale."
+    ],
+    "sansContenu": false,
+    "source": "texte-anglais",
+    "tronque": false,
+    "empreinte": "65e44673c9b9a485",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-08T04:47:50.466Z",
+    "jetons": {
+     "entree": 2187,
+     "sortie": 293
+    }
+   }
   }
  },
  "modele": "claude-sonnet-5",
  "avertissementEn": "Written by AI from the bill as introduced (official PDF on legassembly.sk.ca), not from the law as amended since. Not an official document.",
  "avertissementFr": "Rédigé par une IA à partir du projet de loi tel que déposé (PDF officiel sur legassembly.sk.ca), et non de la loi telle qu'amendée depuis. Ce n'est pas un document officiel.",
- "maj": "2026-12-01T06:24:56.759Z",
- "nombre": 121,
- "coutCumule": 2.523
+ "maj": "2026-12-08T04:47:50.466Z",
+ "nombre": 123,
+ "coutCumule": 2.5608
 }

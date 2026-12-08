@@ -1,7 +1,7 @@
 {
   "source": "https://www.legassembly.sk.ca/mlas/",
   "legislature": 30,
-  "scrapedAt": "2026-12-01T06:23:03.782Z",
+  "scrapedAt": "2026-12-08T04:46:22.898Z",
   "count": 61,
   "deputes": [
     {
@@ -198,9 +198,9 @@
       "name": "Racquel Hilbert",
       "riding": "Humboldt-Watrous",
       "region": null,
-      "party": "SKP",
-      "partyFull": "Saskatchewan Party",
-      "caucus": "Government Caucus",
+      "party": "IND",
+      "partyFull": "Independent",
+      "caucus": "Independent",
       "id": "racquel-hilbert"
     },
     {

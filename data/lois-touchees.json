@@ -985,6 +985,16 @@
     "lu": "2026-12-01",
     "lois": []
   },
+  "300085": {
+    "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-85.pdf",
+    "version": 4,
+    "lu": "2026-12-08",
+    "lois": [
+      "The Dietitians Act",
+      "The Optometry Act, 1985",
+      "The Registered Psychiatric Nurses Act"
+    ]
+  },
   "300601": {
     "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L1S/Bill30-601.pdf",
     "version": 4,
@@ -1216,5 +1226,11 @@
     "lois": [
       "The Saskatchewan Assistance Act"
     ]
+  },
+  "300640": {
+    "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-640.pdf",
+    "version": 4,
+    "lu": "2026-12-08",
+    "lois": []
   }
 }

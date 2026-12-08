@@ -1,0 +1,19 @@
+{
+ "session": "30L3S",
+ "date": "2026-11-30",
+ "numero": 18,
+ "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261130Minutes-HTML.htm",
+ "urlPdf": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261130Minutes.pdf",
+ "version": "20261201162821",
+ "lecteur": 3,
+ "evenements": [
+  {
+   "type": "premiere",
+   "bill": 640,
+   "titre": "The Public Interest Disclosure (Whistleblower Protection for Contracted Service Providers) Amendment Act",
+   "titreFr": null,
+   "parrain": "Meara Conway"
+  }
+ ],
+ "divisions": []
+}
