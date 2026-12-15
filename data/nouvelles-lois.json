@@ -4,14 +4,14 @@
   {
    "num": "24",
    "sanction": "2026-05-14",
-   "chapitre": "",
+   "chapitre": "SS 2026, c 28",
    "fr": {
     "titre": "Un bien ou un service approuvé ailleurs au Canada est accepté en Saskatchewan",
-    "texte": "Un bien ou un service qui respecte les normes d’une autre province, d’un territoire ou d’un cadre fédéral doit être traité comme s’il respectait les normes de la Saskatchewan, sans approbation ni frais de plus. Un fournisseur certifié ailleurs au Canada, en règle et sans plainte en cours, a droit à la certification en Saskatchewan. Le ministre peut ordonner à un organisme de réglementation de se conformer et le Cabinet peut modifier lui-même ses règles après 60 jours. Les sociétés de la Couronne, les achats publics et les professions réglementées ne sont pas visés, les municipalités ne comptent pas comme organismes de réglementation et l’amende est d’au plus 35 000 $ pour un particulier et 75 000 $ pour une société."
+    "texte": "Un bien ou un service qui respecte les normes d’une autre province, d’un territoire ou d’un cadre fédéral doit être traité comme s’il respectait les normes de la Saskatchewan, sans approbation ni frais de plus. Un fournisseur certifié ailleurs au Canada, en règle et sans plainte en cours, a droit à la certification en Saskatchewan. Le ministre peut ordonner à un organisme de réglementation de se conformer et le Cabinet peut modifier lui-même ses règles après 60 jours. Les sociétés de la Couronne, les achats publics et les professions réglementées ne sont pas visés, les municipalités ne comptent pas comme organismes de réglementation et entraver l’application de la loi ou fournir de faux renseignements expose à une amende d’au plus 35 000 $ pour un particulier et 75 000 $ pour une société."
    },
    "en": {
     "titre": "Goods and services approved elsewhere in Canada are accepted in Saskatchewan",
-    "texte": "A good or service that meets the standards of another province, a territory or a federal framework must be treated as meeting Saskatchewan standards, with no extra approval or fee. A supplier certified elsewhere in Canada, in good standing and with no outstanding complaint, is entitled to Saskatchewan certification. The minister may order a regulatory authority to comply and Cabinet may change its rules itself after 60 days. Crown corporations, public purchasing and regulated professions are excluded, municipalities do not count as regulatory authorities and fines are up to $35,000 for an individual and $75,000 for a corporation."
+    "texte": "A good or service that meets the standards of another province, a territory or a federal framework must be treated as meeting Saskatchewan standards, with no extra approval or fee. A supplier certified elsewhere in Canada, in good standing and with no outstanding complaint, is entitled to Saskatchewan certification. The minister may order a regulatory authority to comply and Cabinet may change its rules itself after 60 days. Crown corporations, public purchasing and regulated professions are excluded, municipalities do not count as regulatory authorities and obstructing the Act or giving false information carries fines of up to $35,000 for an individual and $75,000 for a corporation."
    },
    "etapes": [
     {
@@ -35,11 +35,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Rassemblements d’avant-match : apporter son alcool sur un lieu à permis de circonstance",
-    "texte": "Le titulaire d’un permis de circonstance peut, selon les règlements, avoir sur place des boissons alcoolisées apportées par d’autres personnes. Le gouvernement peut prévoir par règlement d’autres cas où les gens peuvent apporter et consommer leur propre alcool dans un lieu visé par un permis. Le titulaire de permis ou ses employés doivent exiger une preuve d’âge si une personne semble mineure et tente de posséder ou de consommer cet alcool. Sans preuve satisfaisante, ils ne peuvent pas la laisser le faire."
+    "texte": "Le titulaire d’un permis de circonstance pourra, selon les règlements, avoir sur place des boissons alcoolisées apportées par d’autres personnes. Le gouvernement pourra prévoir par règlement d’autres cas où les gens pourront apporter et consommer leur propre alcool dans un lieu visé par un permis. Le titulaire de permis ou ses employés devront exiger une preuve d’âge si une personne semble mineure et tente de posséder ou de consommer de l’alcool sur place. Sans preuve satisfaisante, ils ne pourront pas la laisser le faire."
    },
    "en": {
     "titre": "Tailgating: bringing your own alcohol to a special occasion permit site",
-    "texte": "A special occasion permittee may, under the regulations, have on the premises beverage alcohol brought by other people. Cabinet may prescribe by regulation other circumstances in which people may bring and consume their own alcohol at permitted premises. The permittee or its employees must demand proof of age if a person appears to be a minor and is trying to possess or consume that alcohol. Without satisfactory proof, they must not allow it."
+    "texte": "A special occasion permittee will be able, under the regulations, to have on the premises beverage alcohol brought by other people. Cabinet will be able to prescribe by regulation other circumstances in which people may bring and consume their own alcohol at permitted premises. The permittee or its employees will have to demand proof of age if a person appears to be a minor and is trying to possess or consume alcohol on the premises. Without satisfactory proof, they will not be allowed to let the person do so."
    },
    "etapes": [
     {
@@ -93,7 +93,7 @@
   {
    "num": "31",
    "sanction": "2026-05-14",
-   "chapitre": "",
+   "chapitre": "SS 2026, c 15",
    "fr": {
     "titre": "Diffamation en ligne : un tribunal peut ordonner le retrait et le déréférencement",
     "texte": "Dans une poursuite en diffamation, la Cour du Banc du Roi peut ordonner au défendeur de faire tout effort raisonnable pour rendre la publication inaccessible, y compris la faire retirer d’une plateforme et déréférencer des moteurs de recherche. Elle peut aussi ordonner à un intermédiaire Internet de retirer ou de déréférencer les publications diffamatoires. La personne qui se dit diffamée doit d’abord donner au publieur un avis écrit de 14 jours et, si la diffamation est prouvée, le dommage est présumé. La loi remplace The Libel and Slander Act et protège le compte rendu fidèle d’un procès public ou d’une réunion publique ainsi que la publication dans une revue scientifique révisée par des pairs, sauf malveillance pour ces deux derniers cas."
@@ -104,9 +104,9 @@
    },
    "etapes": [
     {
-     "date": null,
-     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
-     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+     "date": "2026-10-01",
+     "fr": "Toute la loi : en vigueur le 1er octobre 2026 selon la codification de l’Imprimeur du Roi (décret non lu)",
+     "en": "The whole Act: in force October 1, 2026 according to the King’s Printer consolidation (order not read)"
     }
    ],
    "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-31.pdf",
@@ -115,6 +115,11 @@
      "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260413Minute-IAJ.pdf",
      "fr": "Amendement adopté en comité le 13 avril 2026 (présomption de dommage)",
      "en": "Amendment passed in committee on April 13, 2026 (presumption of damage)"
+    },
+    {
+     "url": "https://publications.saskatchewan.ca/#/products/130027",
+     "fr": "Codification administrative de l’Imprimeur du Roi (non officielle) : en vigueur le 1er octobre 2026",
+     "en": "King’s Printer consolidation (unofficial): in force October 1, 2026"
     }
    ]
   },
@@ -132,9 +137,9 @@
    },
    "etapes": [
     {
-     "date": null,
-     "fr": "Toute la loi, le jour où entre en vigueur l’article 1 de la loi intitulée The Defamation Act (fixé par décret)",
-     "en": "The whole Act, on the day section 1 of The Defamation Act comes into force (set by order)"
+     "date": "2026-10-01",
+     "fr": "Toute la loi, avec l’article 1 de The Defamation Act : en vigueur le 1er octobre 2026 selon la codification de l’Imprimeur du Roi (décret non lu)",
+     "en": "The whole Act, with section 1 of The Defamation Act: in force October 1, 2026 according to the King’s Printer consolidation (order not read)"
     }
    ],
    "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-32.pdf",
@@ -143,6 +148,11 @@
      "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260413Minute-IAJ.pdf",
      "fr": "Procès-verbal du comité (adopté sans amendement)",
      "en": "Committee minutes (reported without amendment)"
+    },
+    {
+     "url": "https://publications.saskatchewan.ca/#/products/130027",
+     "fr": "Codification administrative de l’Imprimeur du Roi (non officielle) : en vigueur le 1er octobre 2026 (The Defamation Act)",
+     "en": "King’s Printer consolidation (unofficial): in force October 1, 2026 (The Defamation Act)"
     }
    ]
   },
@@ -152,11 +162,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Caisses de crédit : quitter, être exclu et faire appel selon des règles précises",
-    "texte": "Un membre peut quitter sa caisse de crédit par avis oral ou écrit et la caisse doit confirmer un avis oral par écrit dans les 7 jours. Le conseil peut exclure un membre par résolution après un avis écrit d’au moins 7 jours et le membre peut faire appel aux membres à l’assemblée suivante ou, dans certains cas, au tribunal dans les 30 jours. Une caisse peut traiter l’inactivité prolongée d’un membre comme un départ, selon les règlements et verser à la CUDGC les sommes d’un ancien membre introuvable. Un membre a droit sur demande à une copie papier gratuite des statuts et règlements de la caisse."
+    "texte": "Un membre pourra quitter sa caisse de crédit par avis oral ou écrit et la caisse devra confirmer un avis oral par écrit dans les 7 jours. Le conseil pourra exclure un membre par résolution après un avis écrit d’au moins 7 jours et le membre pourra faire appel aux membres à l’assemblée suivante ou, dans certains cas, au tribunal dans les 30 jours. Selon les règlements, une caisse pourra traiter l’inactivité prolongée d’un membre comme un départ. Elle devra verser à la CUDGC les sommes dues à un ancien membre introuvable au-delà d’un montant fixé par règlement et un membre aura droit sur demande à une copie papier gratuite des statuts et règlements de la caisse."
    },
    "en": {
     "titre": "Credit unions: clear rules to leave, be expelled and appeal",
-    "texte": "A member may withdraw from a credit union by oral or written notice and the credit union must confirm an oral notice in writing within 7 days. The board may terminate a membership by resolution after at least 7 days’ written notice and the member may appeal to the members at the next meeting or, in some cases, to the court within 30 days. A credit union may treat a member’s long inactivity as a withdrawal, under the regulations and transfer to CUDGC the money of a former member it cannot locate. On request, a member is entitled to one free paper copy of the credit union’s articles and bylaws."
+    "texte": "A member will be able to withdraw from a credit union by oral or written notice and the credit union will have to confirm an oral notice in writing within 7 days. The board will be able to terminate a membership by resolution after at least 7 days’ written notice and the member will be able to appeal to the members at the next meeting or, in some cases, to the court within 30 days. Under the regulations, a credit union will be able to treat a member’s long inactivity as a withdrawal. It will have to transfer to CUDGC the money owed to a former member it cannot locate, above an amount set by regulation and a member will be entitled on request to one free paper copy of the credit union’s articles and bylaws."
    },
    "etapes": [
     {
@@ -179,11 +189,11 @@
    "sanction": "2026-05-14",
    "chapitre": "",
    "fr": {
-    "titre": "Minéraux : le ministre peut autoriser l’exploitation sans l’accord de propriétaires introuvables",
-    "texte": "Une entreprise peut demander au ministre de désigner une « zone de mise en valeur souterraine » pour explorer ou exploiter des minéraux même si certains propriétaires de titres miniers n’ont pas donné leur accord. Les personnes touchées reçoivent un avis et ont 30 jours pour faire des observations et la désignation exige l’approbation du Cabinet. Si le propriétaire est introuvable après 5 ans de recherche, le ministre peut désigner la zone par simple arrêté. L’exploitant remet au ministre des Finances une part juste des revenus, au moins l’équivalent des loyers et redevances de la Couronne, qui sera versée à qui prouvera son droit."
+    "titre": "Minéraux : le ministre peut autoriser l’exploitation sans l’accord de tous les propriétaires",
+    "texte": "Une entreprise peut demander au ministre de désigner une zone de mise en valeur souterraine (designated subsurface development area) pour explorer ou exploiter des minéraux même si certains propriétaires de titres miniers n’ont pas donné leur accord. Les personnes touchées reçoivent un avis et ont 30 jours pour faire des observations et la désignation exige l’approbation du Cabinet. Si le propriétaire est introuvable après 5 ans de recherche, le ministre peut désigner la zone par simple arrêté. L’exploitant remet au ministre des Finances une part juste des revenus, au moins l’équivalent des loyers et redevances de la Couronne, qui sera versée à qui prouvera son droit."
    },
    "en": {
-    "titre": "Minerals: the minister may allow development without the consent of owners who cannot be found",
+    "titre": "Minerals: the minister may allow development without the consent of every owner",
     "texte": "A company may ask the minister to designate a “subsurface development area” to explore for or produce minerals even if some mineral title owners have not agreed. Affected persons get notice and 30 days to make representations and the designation requires Cabinet approval. If the owner cannot be found after 5 years of searching, the minister may designate the area by order alone. The operator pays the Minister of Finance a just and equitable share of the proceeds, at least equal to Crown rentals and royalties, to be paid to whoever proves entitlement."
    },
    "etapes": [
@@ -207,12 +217,12 @@
    "sanction": "2026-05-14",
    "chapitre": "",
    "fr": {
-    "titre": "Changement de nom : le mononyme culturel ou religieux devient possible",
-    "texte": "Une personne peut changer son nom pour un mononyme établi en fonction de sa culture ou de sa religion, si le directeur l’approuve sur preuve. D’autres caractères que l’alphabet romain pourront être permis par règlement. Le consentement écrit du conjoint est obligatoire pour demander le changement de son nom. Une personne ou son conjoint peut choisir un seul des éléments d’un nom de famille composé comme nom légal."
+    "titre": "Changement de nom : le mononyme culturel ou religieux deviendra possible",
+    "texte": "Une personne pourra changer son nom pour un mononyme établi en fonction de sa culture ou de sa religion, si le directeur l’approuve sur preuve. D’autres caractères que l’alphabet romain pourront être permis par règlement. Le consentement écrit du conjoint sera obligatoire pour demander le changement du nom de ce conjoint. Une personne ou son conjoint pourra choisir un seul des éléments d’un nom de famille composé comme nom légal."
    },
    "en": {
-    "titre": "Change of name: a cultural or religious single name becomes possible",
-    "texte": "A person may change their name to a single name based on their culture or religion if the director approves it on evidence. Characters other than the Roman alphabet may be allowed by regulation. A spouse’s written consent is required to apply to change the spouse’s name. A person or their spouse may choose one component of a multi-part surname as their legal surname."
+    "titre": "Change of name: a cultural or religious single name will become possible",
+    "texte": "A person will be able to change their name to a single name based on their culture or religion if the director approves it on evidence. Characters other than the Roman alphabet may be allowed by regulation. A spouse’s written consent will be required to apply to change the spouse’s name. A person or their spouse will be able to choose one component of a multi-part surname as their legal surname."
    },
    "etapes": [
     {
@@ -236,11 +246,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Nom de l’enfant : règles claires quand les parents ne s’entendent pas",
-    "texte": "Si les parents ne s’entendent pas sur le nom de famille d’un enfant et portent des noms différents, l’enfant reçoit un nom composé des noms de deux parents dans l’ordre alphabétique, avec ou sans trait d’union. Un enfant peut recevoir un mononyme établi en fonction de la culture ou de la religion des personnes qui enregistrent sa naissance, si le registraire l’approuve. Le registraire peut ajouter un parent à l’acte de naissance sur demande conjointe et ordonner le retour d’un certificat mal acheminé ou obtenu de façon irrégulière. Les frères, sœurs et enfants n’ont plus à être adultes pour obtenir certains documents."
+    "texte": "Si les parents ne s’entendent pas sur le nom de famille d’un enfant et portent des noms différents, l’enfant recevra un nom composé des noms de deux parents dans l’ordre alphabétique, avec ou sans trait d’union. Un enfant pourra recevoir un mononyme établi en fonction de la culture ou de la religion des personnes qui enregistrent sa naissance, si le registraire l’approuve. Le registraire pourra ajouter un parent à l’acte de naissance sur demande conjointe et ordonner le retour d’un certificat mal acheminé ou obtenu de façon irrégulière. Les frères, sœurs et enfants n’auront plus à être adultes pour obtenir certains documents."
    },
    "en": {
     "titre": "A child’s name: clear rules when parents disagree",
-    "texte": "If parents disagree on a child’s surname and have different surnames, the child gets a surname made of two parents’ surnames in alphabetical order, with or without a hyphen. A child may be given a single name based on the culture or religion of the people registering the birth if the registrar approves it. The registrar may add a parent to a birth registration on a joint application and may order the return of a misdirected or improperly obtained certificate. Siblings and children no longer need to be adults to obtain certain documents."
+    "texte": "If parents disagree on a child’s surname and have different surnames, the child will get a surname made of two parents’ surnames in alphabetical order, with or without a hyphen. A child will be able to receive a single name based on the culture or religion of the people registering the birth if the registrar approves it. The registrar will be able to add a parent to a birth registration on a joint application and to order the return of a misdirected or improperly obtained certificate. Siblings and children will no longer need to be adults to obtain certain documents."
    },
    "etapes": [
     {
@@ -263,12 +273,12 @@
    "sanction": "2026-05-14",
    "chapitre": "",
    "fr": {
-    "titre": "Nouvelles écoles : les municipalités doivent fournir le terrain viabilisé",
-    "texte": "La municipalité est responsable de planifier et d’acquérir un terrain viabilisé pour chaque nouvelle école que la division scolaire ou le conseil scolaire juge nécessaire. Le ministre peut lui ordonner d’acquérir ce terrain dans un délai fixé et, si elle n’obéit pas, le Cabinet peut retenir jusqu’à la pleine valeur marchande du terrain sur les sommes que la province lui doit, après un préavis de 60 jours. Les coûts sont partagés selon une entente de contribution avec le ministre et ces dépenses ne comptent pas dans la limite d’endettement de la municipalité. La loi permet aussi d’exiger 2 % de terrain de plus en réserve municipale pour les écoles, jusqu’à 12 % dans un lotissement résidentiel."
+    "titre": "Nouvelles écoles : les municipalités devront fournir le terrain viabilisé",
+    "texte": "La municipalité sera responsable de planifier et d’acquérir un terrain viabilisé pour chaque nouvelle école que la division scolaire ou le conseil scolaire juge nécessaire. Le ministre pourra lui ordonner d’acquérir ce terrain dans un délai fixé et, si elle n’obéit pas, le Cabinet pourra retenir jusqu’à la pleine valeur marchande du terrain sur les sommes que la province lui doit, après un préavis de 60 jours. Les coûts seront partagés selon une entente de contribution avec le ministre et ces dépenses ne compteront pas dans la limite d’endettement de la municipalité. La loi permettra aussi d’exiger 2 % de terrain de plus en réserve municipale pour les écoles, jusqu’à 12 % dans un lotissement résidentiel."
    },
    "en": {
-    "titre": "New schools: municipalities must provide serviced land",
-    "texte": "The municipality is responsible for planning and acquiring serviced land for each new school the school division or conseil scolaire says it needs. The minister may order it to acquire the land within a set period and, if it does not comply, Cabinet may withhold up to the land’s full fair market value from provincial money owed to it, after 60 days’ notice. Costs are shared under a contribution agreement with the minister and the spending does not count against the municipality’s debt limit. The Act also allows an extra 2% of municipal reserve land to be required for schools, up to 12% in a residential subdivision."
+    "titre": "New schools: municipalities will have to provide serviced land",
+    "texte": "The municipality will be responsible for planning and acquiring serviced land for each new school the school division or conseil scolaire says it needs. The minister will be able to order it to acquire the land within a set period and, if it does not comply, Cabinet will be able to withhold up to the land’s full fair market value from provincial money owed to it, after 60 days’ notice. Costs will be shared under a contribution agreement with the minister and the spending will not count against the municipality’s debt limit. The Act will also allow an extra 2% of municipal reserve land to be required for schools, up to 12% in a residential subdivision."
    },
    "etapes": [
     {
@@ -291,12 +301,12 @@
    "sanction": "2026-05-14",
    "chapitre": "",
    "fr": {
-    "titre": "Terrains pour les nouvelles écoles : l’article 350 de la Loi sur l’éducation ne s’applique plus",
-    "texte": "L’article 350 de la Loi de 1995 sur l’éducation ne s’applique pas à l’acquisition de terrains pour de nouvelles écoles faite selon la loi intitulée The Building Schools Faster Act (projet de loi 38)."
+    "titre": "Terrains pour les nouvelles écoles : l’article 350 de la Loi sur l’éducation ne s’appliquera plus",
+    "texte": "L’article 350 de la Loi de 1995 sur l’éducation ne s’appliquera pas à l’acquisition de terrains pour de nouvelles écoles faite selon la loi intitulée The Building Schools Faster Act (projet de loi 38)."
    },
    "en": {
-    "titre": "Land for new schools: section 350 of The Education Act no longer applies",
-    "texte": "Section 350 of The Education Act, 1995 does not apply to the acquisition of land for new schools under The Building Schools Faster Act (Bill 38)."
+    "titre": "Land for new schools: section 350 of The Education Act will no longer apply",
+    "texte": "Section 350 of The Education Act, 1995 will not apply to the acquisition of land for new schools under The Building Schools Faster Act (Bill 38)."
    },
    "etapes": [
     {
@@ -320,11 +330,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Protection des animaux : inspecteurs, comité d’appel et euthanasie encadrée",
-    "texte": "Un vétérinaire peut euthanasier un animal qui souffre si le propriétaire est introuvable ou l’a abandonné et que c’est la solution la plus humaine. Toute euthanasie doit causer le moins de douleur et de détresse possible et suivre les normes prescrites. Le ministre peut nommer des inspecteurs du bien-être animal et un agent en chef qui traite les plaintes contre les agents, tous soumis à un code de conduite. Le gouvernement peut créer par règlement un comité d’appel des décisions des agents sur la vente des animaux saisis et sur les frais de garde, qui seront plafonnés par un barème."
+    "texte": "Un vétérinaire pourra euthanasier un animal qui souffre si le propriétaire est introuvable ou l’a abandonné et que c’est la solution la plus humaine. Toute euthanasie devra causer le moins de douleur et de détresse possible et suivre les normes prescrites. Le ministre pourra nommer des inspecteurs du bien-être animal et un agent en chef qui traitera les plaintes contre les agents, tous soumis à un code de conduite. Le gouvernement pourra créer par règlement un comité d’appel des décisions des agents sur la vente des animaux saisis et sur les frais de garde, qui seront plafonnés par un barème."
    },
    "en": {
     "titre": "Animal protection: inspectors, an appeals board and rules on euthanasia",
-    "texte": "A veterinarian may euthanize a suffering animal if the owner cannot be found or has abandoned it and euthanasia is the most humane option. Any euthanasia must cause the least possible pain and distress and follow prescribed standards. The minister may appoint animal welfare inspectors and a chief officer who handles complaints against officers, all bound by a code of conduct. Cabinet may create by regulation an appeals board for officers’ decisions on the sale of seized animals and on care expenses, which will be capped by a schedule."
+    "texte": "A veterinarian will be able to euthanize a suffering animal if the owner cannot be found or has abandoned it and euthanasia is the most humane option. Any euthanasia will have to cause the least possible pain and distress and follow prescribed standards. The minister will be able to appoint animal welfare inspectors and a chief officer who will handle complaints against officers, all bound by a code of conduct. Cabinet will be able to create by regulation an appeals board for officers’ decisions on the sale of seized animals and on care expenses, which will be capped by a schedule."
    },
    "etapes": [
     {
@@ -345,7 +355,7 @@
   {
    "num": "41",
    "sanction": "2026-05-14",
-   "chapitre": "",
+   "chapitre": "SS 2026, c 19",
    "fr": {
     "titre": "Le Cabinet peut désigner des journées, semaines et mois du patrimoine",
     "texte": "Le lieutenant-gouverneur en conseil peut désigner par règlement une journée, une semaine ou un mois du patrimoine. Sauf règle contraire, la désignation revient chaque année jusqu’à son abrogation. La loi vise à reconnaître la force que tire la Saskatchewan des patrimoines de sa population diversifiée. Elle ne touche pas les journées déjà reconnues par une autre loi."
@@ -356,9 +366,9 @@
    },
    "etapes": [
     {
-     "date": null,
-     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
-     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+     "date": "2026-08-28",
+     "fr": "Toute la loi : en vigueur le 28 août 2026 selon la codification de l’Imprimeur du Roi (décret non lu)",
+     "en": "The whole Act: in force August 28, 2026 according to the King’s Printer consolidation (order not read)"
     }
    ],
    "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-41.pdf",
@@ -367,6 +377,11 @@
      "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L2S/20260414Minutes.pdf",
      "fr": "Procès-verbal : projet rapporté sans amendement",
      "en": "Minutes: bill reported without amendment"
+    },
+    {
+     "url": "https://publications.saskatchewan.ca/#/products/129867",
+     "fr": "Codification administrative de l’Imprimeur du Roi (non officielle) : en vigueur le 28 août 2026",
+     "en": "King’s Printer consolidation (unofficial): in force August 28, 2026"
     }
    ]
   },
@@ -375,12 +390,12 @@
    "sanction": "2026-03-12",
    "chapitre": "",
    "fr": {
-    "titre": "Armes à feu : Ottawa doit payer la pleine valeur d’une arme interdite",
-    "texte": "Une arme à feu est réputée saisie si une loi rend sa possession ou son transfert illégal et que le propriétaire n’a pas reçu une pleine indemnité dans les 12 mois. Le gouvernement du Canada doit alors payer au propriétaire la pleine valeur marchande, que le commissaire aux armes à feu peut évaluer et pour laquelle il peut entreposer l’arme. Les clubs et champs de tir peuvent être inspectés et un médecin peut signaler, de bonne foi et sans poursuite possible, une personne titulaire d’un permis dont l’état rend l’arme dangereuse. Seuls les instructeurs désignés par le contrôleur des armes à feu peuvent donner le Cours canadien de sécurité dans le maniement des armes à feu en Saskatchewan."
+    "titre": "Armes à feu : Ottawa devra payer la pleine valeur d’une arme interdite",
+    "texte": "Une arme à feu sera réputée saisie si une loi rend sa possession ou son transfert illégal et que le propriétaire n’a pas reçu une pleine indemnité dans les 12 mois. Le gouvernement du Canada devra alors payer au propriétaire la pleine valeur marchande, que le commissaire aux armes à feu pourra évaluer et pour laquelle il pourra entreposer l’arme. Les clubs et champs de tir pourront être inspectés et un professionnel de la santé pourra signaler, de bonne foi et sans poursuite possible, une personne titulaire d’un permis dont l’état rend l’arme dangereuse. Seuls les instructeurs désignés par le contrôleur des armes à feu pourront donner le Cours canadien de sécurité dans le maniement des armes à feu en Saskatchewan."
    },
    "en": {
-    "titre": "Firearms: Ottawa must pay full value for a banned firearm",
-    "texte": "A firearm is deemed seized if a law makes owning or transferring it illegal and the owner has not received full compensation within 12 months. The Government of Canada must then pay the owner full fair market value, which the firearms commissioner may assess and the commissioner may store the firearm. Shooting clubs and ranges may be inspected and a doctor may report, in good faith and without being sued, a licence holder whose condition makes having a firearm dangerous. Only instructors designated by the chief firearms officer may teach the Canadian Firearms Safety Course in Saskatchewan."
+    "titre": "Firearms: Ottawa will have to pay full value for a banned firearm",
+    "texte": "A firearm will be deemed seized if a law makes owning or transferring it illegal and the owner has not received full compensation within 12 months. The Government of Canada will then have to pay the owner full fair market value, which the firearms commissioner will be able to assess. The commissioner will also be able to store the firearm meanwhile. Shooting clubs and ranges will be open to inspection and a medical professional will be able to report, in good faith and without being sued, a licence holder whose condition makes having a firearm dangerous. Only instructors designated by the chief firearms officer will be able to teach the Canadian Firearms Safety Course in Saskatchewan."
    },
    "etapes": [
     {
@@ -404,11 +419,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Municipalités : documents en ligne gratuits, serment obligatoire et formation des élus",
-    "texte": "Un élu municipal qui n’a pas prêté serment ne peut participer à aucune séance du conseil et est considéré absent. Chaque municipalité doit offrir une formation d’accueil aux élus dans les 120 jours suivant chaque élection générale, à partir de celle de 2028. Les villes doivent publier gratuitement en ligne leurs états financiers et procès-verbaux dès le 1er septembre 2027 et leurs règlements dès le 1er septembre 2028 et répondre aux demandes de documents en 30 jours au plus à un prix qui ne dépasse pas le coût réel. Un élu reconnu coupable de harcèlement après une enquête viole le code d’éthique et le conseil peut nommer un aîné autochtone ou un gardien du savoir comme conseiller."
+    "texte": "Un élu municipal qui n’a pas prêté serment ne peut participer à aucune séance du conseil et est considéré absent. Chaque municipalité doit offrir une formation d’accueil aux élus dans les 120 jours suivant chaque élection générale (délai que le conseil peut prolonger de 60 jours), à partir de celle de 2028. Les municipalités doivent publier gratuitement en ligne leurs états financiers et procès-verbaux dès le 1er septembre 2027 et leurs règlements dès le 1er septembre 2028 et répondre aux demandes de documents en 30 jours au plus à un prix qui ne dépasse pas le coût réel. Un élu reconnu coupable de harcèlement après une enquête viole le code d’éthique et le conseil peut nommer un aîné autochtone ou un gardien du savoir comme conseiller."
    },
    "en": {
     "titre": "Municipalities: free online documents, mandatory oath and council training",
-    "texte": "A council member who has not taken the oath may not take part in any council meeting and is considered absent. Every municipality must offer orientation training to council members within 120 days after each general election, starting with the 2028 election. Cities must post their financial statements and minutes online for free starting September 1, 2027 and their bylaws starting September 1, 2028 and answer document requests within 30 days at most, at no more than actual cost. A council member found guilty of harassment after an investigation breaches the code of ethics and council may appoint an Indigenous Elder or Knowledge Keeper as an advisor."
+    "texte": "A council member who has not taken the oath may not take part in any council meeting and is considered absent. Every municipality must offer orientation training to council members within 120 days after each general election (council may extend this by 60 days), starting with the 2028 election. Municipalities must post their financial statements and minutes online for free starting September 1, 2027 and their bylaws starting September 1, 2028 and answer document requests within 30 days at most, at no more than actual cost. A council member found guilty of harassment after an investigation breaches the code of ethics and council may appoint an Indigenous Elder or Knowledge Keeper as an advisor."
    },
    "etapes": [
     {
@@ -418,13 +433,13 @@
     },
     {
      "date": "2027-01-01",
-     "fr": "Articles énumérés au paragraphe 6-1(3), surtout l’évaluation foncière et les appels (ex. 2-20, 2-21, 2-24, 3-6 à 3-9, 4-21, 4-22) : le 1er janvier 2027",
-     "en": "Sections listed in subsection 6-1(3), mainly property assessment and appeals (e.g. 2-20, 2-21, 2-24, 3-6 to 3-9, 4-21, 4-22): January 1, 2027"
+     "fr": "Articles énumérés au paragraphe 6-1(3), surtout l’évaluation foncière et les appels (ex. 2-20, 2-21, 2-24, 4-21, 4-22, numéros du projet imprimé) : le 1er janvier 2027",
+     "en": "Sections listed in subsection 6-1(3), mainly property assessment and appeals (e.g. 2-20, 2-21, 2-24, 4-21, 4-22, numbers in the printed bill): January 1, 2027"
     },
     {
      "date": null,
-     "fr": "Articles énumérés au paragraphe 6-1(2) (ex. 2-4, 2-17, 2-19, 3-10, 4-15, 5-1) : à une date fixée par décret",
-     "en": "Sections listed in subsection 6-1(2) (e.g. 2-4, 2-17, 2-19, 3-10, 4-15, 5-1): on a day fixed by order"
+     "fr": "Articles énumérés au paragraphe 6-1(2) (ex. 2-4, 2-17, 2-19, 3-10, 4-15, 5-1, numéros du projet imprimé) : à une date fixée par décret",
+     "en": "Sections listed in subsection 6-1(2) (e.g. 2-4, 2-17, 2-19, 3-10, 4-15, 5-1, numbers in the printed bill): on a day fixed by order"
     },
     {
      "date": "2027-09-01",
@@ -452,11 +467,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Une seule loi pour toutes les coopératives, coopératives multipartites comprises",
-    "texte": "La Loi de 2025 sur les coopératives remplace la Loi de 1996 sur les coopératives et la loi sur les coopératives de nouvelle génération. Elle encadre dans un même texte les coopératives de consommation, de services communautaires, d’habitation, de travail, de santé et de nouvelle génération. Elle prévoit des coopératives multipartites, dont chaque membre fait partie d’un seul groupe de parties prenantes. Sous réserve des règlements administratifs, une personne de moins de 18 ans peut être membre et voter et une infraction est passible d’une amende d’au plus 10 000 $, de 6 mois de prison au plus ou des deux."
+    "texte": "La Loi de 2025 sur les coopératives remplacera la Loi de 1996 sur les coopératives et la loi sur les coopératives de nouvelle génération. Elle encadrera dans un même texte les coopératives de consommation, de services communautaires, d’habitation, de travail, de santé et de nouvelle génération. Elle prévoit des coopératives multipartites, dont chaque membre fera partie d’un seul groupe de parties prenantes. Sous réserve des règlements administratifs, une personne de moins de 18 ans pourra être membre et voter et une infraction sera passible d’une amende d’au plus 10 000 $, de 6 mois de prison au plus ou des deux."
    },
    "en": {
     "titre": "One law for all co-operatives, multi-stakeholder co-ops included",
-    "texte": "The Co-operatives Act, 2025 replaces The Co-operatives Act, 1996 and The New Generation Co-operatives Act. It governs consumer, community service, housing, employment, health care and new generation co-operatives in a single Act. It provides for multi-stakeholder co-operatives, in which each member belongs to only one stakeholder group. Subject to the bylaws, a person under 18 may be a member and vote and an offence carries a fine of up to $10,000, up to 6 months in jail, or both."
+    "texte": "The Cooperatives Act, 2025 will replace The Co-operatives Act, 1996 and The New Generation Co-operatives Act. It will govern consumer, community service, housing, employment, health care and new generation co-operatives in a single Act. It provides for multi-stakeholder co-operatives, in which each member will belong to only one stakeholder group. Subject to the bylaws, a person under 18 will be able to be a member and vote and an offence will carry a fine of up to $10,000, up to 6 months in jail or both."
    },
    "etapes": [
     {
@@ -479,12 +494,12 @@
    "sanction": "2026-05-14",
    "chapitre": "",
    "fr": {
-    "titre": "Les autres lois suivent la nouvelle loi sur les coopératives",
-    "texte": "Dix-neuf lois renvoient désormais à la Loi de 2025 sur les coopératives au lieu des anciennes lois. La loi modifie aussi la Business Corporations Act, 2021 : le registre des personnes ayant un contrôle important sur une société doit indiquer leur citoyenneté et être vérifié au moins une fois par exercice. Les certificats d’actions peuvent être signés électroniquement et les certificats au porteur peuvent être échangés contre des certificats nominatifs."
+    "titre": "Les autres lois suivront la nouvelle loi sur les coopératives",
+    "texte": "Dix-neuf lois renverront à la Loi de 2025 sur les coopératives au lieu des anciennes lois. La loi modifie aussi la Business Corporations Act, 2021 : le registre des personnes ayant un contrôle important sur une société devra indiquer leur citoyenneté et être vérifié au moins une fois par exercice. Les certificats d’actions pourront être signés électroniquement et les certificats au porteur pourront être échangés contre des certificats nominatifs."
    },
    "en": {
-    "titre": "Other laws follow the new co-operatives law",
-    "texte": "Nineteen Acts now refer to The Co-operatives Act, 2025 instead of the former Acts. The Act also amends The Business Corporations Act, 2021: the register of individuals with significant control over a corporation must include their citizenship and be checked at least once each financial year. Share certificates may be signed electronically and bearer certificates may be exchanged for registered ones."
+    "titre": "Other laws will follow the new co-operatives law",
+    "texte": "Nineteen Acts will refer to The Cooperatives Act, 2025 instead of the former Acts. The Act also amends The Business Corporations Act, 2021: the register of individuals with significant control over a corporation will have to include their citizenship and be checked at least once each financial year. Share certificates will be able to be signed electronically and bearer certificates will be exchangeable for registered ones."
    },
    "etapes": [
     {
@@ -505,7 +520,7 @@
   {
    "num": "47",
    "sanction": "2026-05-14",
-   "chapitre": "",
+   "chapitre": "SS 2026, c 26",
    "fr": {
     "titre": "Trafic de drogues illicites : la province peut réclamer ses coûts de santé aux trafiquants",
     "texte": "Le gouvernement peut poursuivre une personne qui fait le trafic, l’importation, l’exportation ou la production de drogues illicites pour récupérer les coûts de santé, de coroner et de services résidentiels liés à ces drogues, même pour toute une population. Une victime peut aussi poursuivre le trafiquant et le tribunal peut accorder des dommages-intérêts punitifs et ordonner la remise des profits. Le gouvernement peut annuler une nomination, une subvention ou un contrat si la personne a été condamnée pour une telle infraction, y compris dans les 3 ans avant. La loi est en vigueur depuis le 1er juin 2026."
@@ -517,16 +532,16 @@
    "etapes": [
     {
      "date": "2026-06-01",
-     "fr": "Toute la loi, par décret : en vigueur le 1er juin 2026",
-     "en": "The whole Act, by order: in force June 1, 2026"
+     "fr": "Toute la loi : en vigueur le 1er juin 2026 selon la codification de l’Imprimeur du Roi (décret non lu)",
+     "en": "The whole Act: in force June 1, 2026 according to the King’s Printer consolidation (order not read)"
     }
    ],
    "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-47.pdf",
    "sources": [
     {
-     "url": "https://publications.saskatchewan.ca/#/freelaw",
-     "fr": "Avis de l’Imprimeur du Roi : entrée en vigueur le 1er juin 2026",
-     "en": "King’s Printer notice: in force June 1, 2026"
+     "url": "https://publications.saskatchewan.ca/#/products/130267",
+     "fr": "Codification administrative de l’Imprimeur du Roi (non officielle) : en vigueur le 1er juin 2026",
+     "en": "King’s Printer consolidation (unofficial): in force June 1, 2026"
     },
     {
      "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260422Minute-IAJ.pdf",
@@ -541,11 +556,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Dépendance grave : traitement imposé possible pour les adultes à risque",
-    "texte": "Un agent de la paix peut amener sans mandat un adulte qui souffre d’un trouble grave lié à l’usage de substances et risque de causer du tort vers un centre d’évaluation, où il doit être évalué dans les 24 heures. Une audience doit avoir lieu dans les 72 heures et un comité peut ordonner un traitement en établissement d’au plus 6 semaines, renouvelable, si la personne n’a pas la capacité de décider. La Cour du Banc du Roi peut prolonger la détention jusqu’à un an après au moins 60 jours de traitement. Les moins de 18 ans sont exclus et la personne a droit à un avocat gratuit."
+    "texte": "Un agent de la paix pourra amener sans mandat un adulte qui souffre d’un trouble grave lié à l’usage de substances et risque de causer du tort vers un centre d’évaluation, où il devra être évalué dans les 24 heures. Une audience devra avoir lieu dans les 72 heures après la recommandation de l’équipe d’évaluation et un comité pourra ordonner un traitement en établissement d’au plus 6 semaines, renouvelable, si la personne n’a pas la capacité de décider. La Cour du Banc du Roi pourra prolonger la détention jusqu’à un an après au moins 60 jours de traitement. Les moins de 18 ans seront exclus et la personne aura droit à un avocat gratuit."
    },
    "en": {
     "titre": "Severe addiction: involuntary treatment possible for adults at risk",
-    "texte": "A peace officer may take, without a warrant, an adult with a severe substance use disorder who is likely to cause harm to an assessment centre, where they must be assessed within 24 hours. A hearing must be held within 72 hours and a panel may order in-patient treatment of up to 6 weeks, renewable, if the person lacks capacity. The Court of King’s Bench may extend detention up to one year after at least 60 days of treatment. People under 18 are excluded and the person is entitled to a free lawyer."
+    "texte": "A peace officer will be able to take, without a warrant, an adult with a severe substance use disorder who is likely to cause harm to an assessment centre, where they will have to be assessed within 24 hours. A hearing will have to be held within 72 hours after the assessment team’s recommendation and a panel will be able to order in-patient treatment of up to 6 weeks, renewable, if the person lacks capacity. The Court of King’s Bench will be able to extend detention up to one year after at least 60 days of treatment. People under 18 will be excluded and the person will be entitled to a free lawyer."
    },
    "etapes": [
     {
@@ -568,11 +583,11 @@
    "sanction": "2026-05-14",
    "chapitre": "",
    "fr": {
-    "titre": "Impôt : crédit doublé à 6 000 $ pour les pompiers et premiers répondants volontaires",
+    "titre": "Impôt : le montant du crédit des pompiers et premiers répondants volontaires passe à 6 000 $ (jusqu’à 630 $ d’impôt en moins)",
     "texte": "Le montant des crédits d’impôt pour pompier volontaire, premier répondant médical volontaire et bénévole en recherche et sauvetage double de 3 000 $ à 6 000 $ dès l’année d’imposition 2026. Les montants de 2026 du crédit personnel de base (20 381 $), du crédit pour enfant à charge (8 358 $) et du supplément pour aînés (2 569 $) sont inscrits dans la loi, sans changer la hausse de 500 $ déjà prévue pour 2027 et 2028. Pour l’incitatif aux engrais chimiques, une société a jusqu’au 31 décembre 2031 pour atteindre 10 millions $ d’investissement et aucune remise n’est versée après l’année d’imposition 2044. La loi est réputée en vigueur depuis le 1er janvier 2026."
    },
    "en": {
-    "titre": "Income tax: credit doubled to $6,000 for volunteer firefighters and first responders",
+    "titre": "Income tax: the volunteer firefighter and first responder credit amount rises to $6,000 (up to $630 less tax)",
     "texte": "The volunteer firefighter, volunteer medical first responder and volunteer search and rescue tax credit amounts double from $3,000 to $6,000 starting in the 2026 taxation year. The 2026 amounts of the basic personal credit ($20,381), dependent child credit ($8,358) and senior supplement ($2,569) are written into the Act, without changing the $500 increase already set for 2027 and 2028. For the chemical fertilizer incentive, a corporation has until December 31, 2031 to reach $10 million in investment and no rebate is paid after the 2044 taxation year. The Act is deemed in force since January 1, 2026."
    },
    "etapes": [
@@ -673,11 +688,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Fouilles archéologiques et paléontologiques : des frais pour demander un permis",
-    "texte": "Une demande de permis de fouille archéologique ou paléontologique faite au ministre doit suivre le formulaire du ministre et peut être soumise à des frais non remboursables fixés par règlement. Le règlement sur ces frais peut être rétroactif au 1er avril 2026. La loi est en vigueur depuis la sanction mais réputée l’être depuis le 1er avril 2026."
+    "texte": "Une demande de permis de recherche archéologique ou paléontologique faite au ministre doit suivre le formulaire du ministre et peut être soumise à des frais non remboursables fixés par règlement. Le règlement sur ces frais peut être rétroactif au 1er avril 2026. La loi est en vigueur depuis la sanction mais réputée l’être depuis le 1er avril 2026."
    },
    "en": {
     "titre": "Archaeological and palaeontological digs: fees to apply for a permit",
-    "texte": "An application to the minister for an archaeological or palaeontological investigation permit must use the minister's form and may be subject to a non-refundable fee set by regulation. The regulation on these fees may be retroactive to April 1, 2026. The Act is in force since assent but deemed in force since April 1, 2026."
+    "texte": "An application to the minister for an archaeological or palaeontological investigation permit must use the minister’s form and may be subject to a non-refundable fee set by regulation. The regulation on these fees may be retroactive to April 1, 2026. The Act has been in force since assent and is deemed in force since April 1, 2026."
    },
    "etapes": [
     {
@@ -706,11 +721,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Incitatif aux engrais chimiques : délai repoussé de 2027 à 2032",
-    "texte": "Une société a jusqu’au 1er janvier 2032 au lieu du 1er janvier 2027 pour faire les nouvelles dépenses en capital qui donnent droit à l’incitatif aux engrais chimiques. Les demandes de certificat d’admissibilité doivent être reçues par le ministre au plus tard le 31 décembre 2034. Aucun certificat ne peut viser une année d’imposition après le 31 décembre 2034 et chaque certificat doit indiquer son année d’imposition. Certains articles sont rétroactifs au 17 juillet 2020."
+    "texte": "Une société a jusqu’au 31 décembre 2031 au lieu du 31 décembre 2026 pour faire les nouvelles dépenses en capital qui donnent droit à l’incitatif aux engrais chimiques. Les demandes de certificat d’admissibilité doivent être reçues par le ministre au plus tard le 31 décembre 2034. Aucun certificat ne peut viser une année d’imposition après le 31 décembre 2034 et chaque certificat doit indiquer son année d’imposition. Certains articles sont rétroactifs au 17 juillet 2020."
    },
    "en": {
     "titre": "Chemical fertilizer incentive: deadline moved from 2027 to 2032",
-    "texte": "A corporation has until January 1, 2032 instead of January 1, 2027 to make the new capital expenditures that qualify for the chemical fertilizer incentive. Applications for an eligibility certificate must be received by the minister by December 31, 2034. No certificate may be issued for a taxation year after December 31, 2034 and each certificate must state its taxation year. Some sections are retroactive to July 17, 2020."
+    "texte": "A corporation has until December 31, 2031 instead of December 31, 2026 to make the new capital expenditures that qualify for the chemical fertilizer incentive. Applications for an eligibility certificate must be received by the minister by December 31, 2034. No certificate may be issued for a taxation year after December 31, 2034 and each certificate must state its taxation year. Some sections are retroactive to July 17, 2020."
    },
    "etapes": [
     {
@@ -744,11 +759,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Prisons provinciales : isolement limité à 15 jours et contrôle indépendant",
-    "texte": "Un détenu ne peut pas être gardé en isolement préventif plus de 15 jours consécutifs et ce doit être un dernier recours de la plus courte durée possible. Il doit recevoir les motifs par écrit dans les 12 heures et pouvoir consulter un avocat sans délai. Le chef des services correctionnels révise la décision dans les 24 heures, puis un arbitre indépendant si l’isolement continue, avec une évaluation de santé chaque jour. La loi refait aussi le régime disciplinaire, avec un isolement disciplinaire d’au plus 10 jours et une amende d’au plus 200 $ pour une infraction majeure."
+    "texte": "Un détenu ne pourra pas être gardé en isolement préventif plus de 15 jours consécutifs et ce devra être un dernier recours de la plus courte durée possible. Il devra recevoir les motifs par écrit dans les 12 heures et pouvoir consulter un avocat sans délai. Le chef des services correctionnels révisera la décision dans les 24 heures, puis un arbitre indépendant si l’isolement continue, avec une évaluation de santé chaque jour. La loi refait aussi le régime disciplinaire, avec un isolement disciplinaire d’au plus 10 jours et une amende d’au plus 200 $ pour une infraction majeure."
    },
    "en": {
     "titre": "Provincial jails: segregation capped at 15 days with independent review",
-    "texte": "An inmate may not be held in administrative segregation for more than 15 consecutive days and it must be a last resort for as short a time as possible. The inmate must get written reasons within 12 hours and a chance to consult a lawyer without delay. The head of corrections reviews the decision within 24 hours, then an independent review adjudicator if segregation continues, with a health care assessment every day. The Act also overhauls discipline, with disciplinary segregation of up to 10 days and a fine of up to $200 for a major offence."
+    "texte": "An inmate will not be able to be held in administrative segregation for more than 15 consecutive days and it will have to be a last resort for as short a time as possible. The inmate will have to get written reasons within 12 hours and a chance to consult a lawyer without delay. The head of corrections will review the decision within 24 hours, then an independent review adjudicator if segregation continues, with a health care assessment every day. The Act also overhauls discipline, with disciplinary segregation of up to 10 days and a fine of up to $200 for a major offence."
    },
    "etapes": [
     {
@@ -805,11 +820,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Cour du Banc du Roi : création des juges adjoints",
-    "texte": "Le lieutenant-gouverneur en conseil peut nommer des juges adjoints à la Cour du Banc du Roi. Seul un avocat membre en règle d’un barreau canadien depuis au moins 10 ans peut être nommé et le juge en chef étudie les candidatures et fait des recommandations au ministre. Un juge adjoint a la même compétence qu’un juge, sauf exceptions et doit prendre sa retraite à 70 ans. Une commission recommande son traitement et un conseil d’examen traite les plaintes d’inconduite ou d’incapacité."
+    "texte": "Le lieutenant-gouverneur en conseil pourra nommer des juges adjoints à la Cour du Banc du Roi. Seul un avocat membre en règle d’un barreau canadien depuis au moins 10 ans pourra être nommé et le juge en chef étudiera les candidatures et fera des recommandations au ministre. Un juge adjoint aura la même compétence qu’un juge, sauf exceptions. Il devra prendre sa retraite à 70 ans. Une commission recommandera son traitement et un conseil d’examen traitera les plaintes d’inconduite ou d’incapacité."
    },
    "en": {
-    "titre": "Court of King’s Bench: associate judges are created",
-    "texte": "The Lieutenant Governor in Council may appoint associate judges to the Court of King’s Bench. Only a lawyer who has been a member in good standing of a Canadian bar for at least 10 years may be appointed and the chief justice reviews applications and makes recommendations to the minister. An associate judge has the same jurisdiction as a judge, with some exceptions and must retire at 70. A commission recommends their salary and a review council handles complaints of misconduct or incapacity."
+    "titre": "Court of King’s Bench: associate judges will be created",
+    "texte": "The Lieutenant Governor in Council will be able to appoint associate judges to the Court of King’s Bench. Only a lawyer who has been a member in good standing of a Canadian bar for at least 10 years will be eligible and the chief justice will review applications and make recommendations to the minister. An associate judge will have the same jurisdiction as a judge, with some exceptions. They will have to retire at 70. A commission will recommend their salary and a review council will handle complaints of misconduct or incapacity."
    },
    "etapes": [
     {
@@ -833,11 +848,11 @@
    "chapitre": "",
    "fr": {
     "titre": "ISC : fin du plafond de 15 % des actions avec droit de vote",
-    "texte": "La limite qui empêchait une personne ou un groupe de détenir plus de 15 % des actions avec droit de vote d’ISC (Information Services Corporation) est abrogée. Le Cabinet peut nommer chaque année 2 membres du conseil d’administration, au lieu d’un nombre calculé selon les actions de la Crown Investments Corporation (CIC). L’action privilégiée (golden share) de la CIC peut être acquise dans un plan d’arrangement si la CIC conserve une action privilégiée aux mêmes conditions. Cette action protège aussi contre le transfert hors de la province de la propriété intellectuelle et des actifs nécessaires aux ententes du 5 juillet 2023."
+    "texte": "La limite qui empêchait une personne ou un groupe de détenir plus de 15 % des actions avec droit de vote d’ISC (Information Services Corporation) sera abrogée. Le Cabinet pourra nommer chaque année 2 membres du conseil d’administration, au lieu d’un nombre calculé selon les actions de la Crown Investments Corporation (CIC). L’action spéciale (golden share) de la CIC pourra être acquise dans un plan d’arrangement si la CIC conserve une action spéciale aux mêmes conditions. Cette action couvrira aussi le transfert hors de la province de la propriété intellectuelle nécessaire aux ententes du 5 juillet 2023 et tout transfert d’actifs qui nuirait à leur exécution."
    },
    "en": {
-    "titre": "ISC: the 15% cap on voting shares ends",
-    "texte": "The limit that barred a person or group from holding more than 15% of the voting shares of ISC (Information Services Corporation) is repealed. Cabinet may appoint 2 board members each year, instead of a number calculated from the shares held by the Crown Investments Corporation (CIC). CIC's golden share may be acquired in a plan of arrangement if CIC keeps a golden share on the same terms. The share now also protects against moving out of the province the intellectual property and assets needed for the July 5, 2023 agreements."
+    "titre": "ISC: the 15% cap on voting shares will end",
+    "texte": "The limit that barred a person or group from holding more than 15% of the voting shares of ISC (Information Services Corporation) will be repealed. Cabinet will be able to appoint 2 board members each year, instead of a number calculated from the shares held by the Crown Investments Corporation (CIC). CIC’s golden share will be able to be acquired in a plan of arrangement if CIC keeps a golden share on the same terms. The share will also cover moving out of the province the intellectual property needed for the July 5, 2023 agreements and any transfer of assets that would hinder them."
    },
    "etapes": [
     {
@@ -865,12 +880,12 @@
    "sanction": "2026-05-14",
    "chapitre": "",
    "fr": {
-    "titre": "L’heure normale du Centre s’applique toute l’année, Lloydminster comprise",
-    "texte": "L’heure à observer en Saskatchewan est l’heure normale du Centre (UTC-6). La loi s’applique à la Ville de Lloydminster malgré sa charte. Le gouvernement peut créer par règlement une zone d’heure facultative près de la frontière, à l’heure UTC-5, UTC-6 ou UTC-7 pour tout ou partie de l’année, à la demande de toutes les municipalités visées ou après consultation des municipalités et des Premières Nations. Une telle zone ne peut commencer que 30 jours au moins après l’entrée en vigueur du règlement."
+    "titre": "Heure : la nouvelle loi s’appliquera à Lloydminster et permettra des zones d’heure facultatives",
+    "texte": "L’heure à observer en Saskatchewan sera l’heure normale du Centre (UTC-6), sauf dans une zone d’heure facultative. La loi s’appliquera à la Ville de Lloydminster malgré sa charte. Le gouvernement peut créer par règlement une zone d’heure facultative près de la frontière, à l’heure UTC-5, UTC-6 ou UTC-7 pour tout ou partie de l’année, à la demande de toutes les municipalités visées ou après consultation des municipalités et des Premières Nations. Une telle zone ne peut commencer que 30 jours au moins après l’entrée en vigueur du règlement."
    },
    "en": {
-    "titre": "Central Standard Time applies year-round, Lloydminster included",
-    "texte": "The time observed in Saskatchewan is Central Standard Time (UTC-6). The Act applies to the City of Lloydminster despite its charter. Cabinet may create by regulation a time option area near the border, on UTC-5, UTC-6 or UTC-7 for all or part of the year, at the request of all municipalities involved or after consulting municipalities and First Nations. Such an area can start no earlier than 30 days after the regulation comes into force."
+    "titre": "Time: the new law will apply to Lloydminster and allow optional time areas",
+    "texte": "The time observed in Saskatchewan will be Central Standard Time (UTC-6), except in a time option area. The Act will apply to the City of Lloydminster despite its charter. Cabinet may create by regulation a time option area near the border, on UTC-5, UTC-6 or UTC-7 for all or part of the year, at the request of all municipalities involved or after consulting municipalities and First Nations. Such an area can start no earlier than 30 days after the regulation comes into force."
    },
    "etapes": [
     {
@@ -879,19 +894,26 @@
      "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
     }
    ],
-   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-58.pdf"
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-58.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L2S/20260505Minutes.pdf",
+     "fr": "Comité plénier : rapporté sans amendement",
+     "en": "Committee of the Whole: reported without amendment"
+    }
+   ]
   },
   {
    "num": "59",
    "sanction": "2026-05-14",
    "chapitre": "",
    "fr": {
-    "titre": "Les renvois à l’ancienne loi sur l’heure deviennent The Time Act, 2026",
-    "texte": "Les mentions de « The Time Act » sont remplacées par « The Time Act, 2026 » dans l’article 72 de la Loi de 1997 sur la réglementation des boissons alcoolisées et des jeux de hasard et dans le paragraphe 2-28(11) de la Loi sur la législation. Ce changement suit la nouvelle loi sur l’heure (projet de loi 58)."
+    "titre": "Les renvois à l’ancienne loi sur l’heure deviendront The Time Act, 2026",
+    "texte": "Les mentions de « The Time Act » seront remplacées par « The Time Act, 2026 » dans l’article 72 de la Loi de 1997 sur la réglementation des boissons alcoolisées et des jeux de hasard et dans le paragraphe 2-28(11) de la Loi sur la législation. Ce changement suit la nouvelle loi sur l’heure (projet de loi 58)."
    },
    "en": {
-    "titre": "References to the old time law become The Time Act, 2026",
-    "texte": "References to “The Time Act” become “The Time Act, 2026” in section 72 of The Alcohol and Gaming Regulation Act, 1997 and subsection 2-28(11) of The Legislation Act. The change follows the new time law (Bill 58)."
+    "titre": "References to the old time law will become The Time Act, 2026",
+    "texte": "References to “The Time Act” will become “The Time Act, 2026” in section 72 of The Alcohol and Gaming Regulation Act, 1997 and subsection 2-28(11) of The Legislation Act. The change follows the new time law (Bill 58)."
    },
    "etapes": [
     {
@@ -900,7 +922,14 @@
      "en": "The whole Act, on the day section 1 of The Time Act, 2026 comes into force (set by order)"
     }
    ],
-   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-59.pdf"
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-59.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L2S/20260505Minutes.pdf",
+     "fr": "Comité plénier : rapporté sans amendement",
+     "en": "Committee of the Whole: reported without amendment"
+    }
+   ]
   },
   {
    "num": "60",
