@@ -1,0 +1,927 @@
+{
+ "verifieLe": "2026-12-14",
+ "lois": [
+  {
+   "num": "24",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Un bien ou un service approuvé ailleurs au Canada est accepté en Saskatchewan",
+    "texte": "Un bien ou un service qui respecte les normes d’une autre province, d’un territoire ou d’un cadre fédéral doit être traité comme s’il respectait les normes de la Saskatchewan, sans approbation ni frais de plus. Un fournisseur certifié ailleurs au Canada, en règle et sans plainte en cours, a droit à la certification en Saskatchewan. Le ministre peut ordonner à un organisme de réglementation de se conformer et le Cabinet peut modifier lui-même ses règles après 60 jours. Les sociétés de la Couronne, les achats publics et les professions réglementées ne sont pas visés, les municipalités ne comptent pas comme organismes de réglementation et l’amende est d’au plus 35 000 $ pour un particulier et 75 000 $ pour une société."
+   },
+   "en": {
+    "titre": "Goods and services approved elsewhere in Canada are accepted in Saskatchewan",
+    "texte": "A good or service that meets the standards of another province, a territory or a federal framework must be treated as meeting Saskatchewan standards, with no extra approval or fee. A supplier certified elsewhere in Canada, in good standing and with no outstanding complaint, is entitled to Saskatchewan certification. The minister may order a regulatory authority to comply and Cabinet may change its rules itself after 60 days. Crown corporations, public purchasing and regulated professions are excluded, municipalities do not count as regulatory authorities and fines are up to $35,000 for an individual and $75,000 for a corporation."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-24.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/ECO/Minutes/30L/20260422Minute-ECO.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "29",
+   "sanction": "2026-03-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "Rassemblements d’avant-match : apporter son alcool sur un lieu à permis de circonstance",
+    "texte": "Le titulaire d’un permis de circonstance peut, selon les règlements, avoir sur place des boissons alcoolisées apportées par d’autres personnes. Le gouvernement peut prévoir par règlement d’autres cas où les gens peuvent apporter et consommer leur propre alcool dans un lieu visé par un permis. Le titulaire de permis ou ses employés doivent exiger une preuve d’âge si une personne semble mineure et tente de posséder ou de consommer cet alcool. Sans preuve satisfaisante, ils ne peuvent pas la laisser le faire."
+   },
+   "en": {
+    "titre": "Tailgating: bringing your own alcohol to a special occasion permit site",
+    "texte": "A special occasion permittee may, under the regulations, have on the premises beverage alcohol brought by other people. Cabinet may prescribe by regulation other circumstances in which people may bring and consume their own alcohol at permitted premises. The permittee or its employees must demand proof of age if a person appears to be a minor and is trying to possess or consume that alcohol. Without satisfactory proof, they must not allow it."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-29.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/CCA/Minutes/30L/20260311Minute-CCA.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    },
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L2S/Bill30-29EN.pdf",
+     "fr": "Notes explicatives du ministère",
+     "en": "Explanatory notes from the ministry"
+    }
+   ]
+  },
+  {
+   "num": "30",
+   "sanction": "2026-03-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "Pensions alimentaires : la Convention de La Haye s’appliquera en Saskatchewan",
+    "texte": "La Convention sur le recouvrement international des aliments destinés aux enfants et à d’autres membres de la famille aura force de loi en Saskatchewan à compter de son entrée en vigueur dans la province, date que le ministre publie dans la Gazette. Une autorité centrale traite les demandes venant des autres pays signataires. Le demandeur et l’enfant n’ont pas à assister à l’audience et l’autorité centrale peut retirer les renseignements personnels d’une personne dont la sécurité ou la santé est menacée. Les communications par téléphone deviennent des communications par « moyen électronique »."
+   },
+   "en": {
+    "titre": "Support orders: the Hague Convention will apply in Saskatchewan",
+    "texte": "The Convention on the International Recovery of Child Support and Other Forms of Family Maintenance will have the force of law in Saskatchewan once it comes into force in the province, a date the minister publishes in the Gazette. A central authority handles applications from other signatory countries. The applicant and the child do not have to attend the hearing and the central authority may remove the personal information of a person whose safety or health is at risk. Communication by telephone becomes communication by “electronic means”."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-30.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260310Minute-IAJ.pdf",
+     "fr": "Procès-verbal du comité (adopté sans amendement)",
+     "en": "Committee minutes (reported without amendment)"
+    }
+   ]
+  },
+  {
+   "num": "31",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Diffamation en ligne : un tribunal peut ordonner le retrait et le déréférencement",
+    "texte": "Dans une poursuite en diffamation, la Cour du Banc du Roi peut ordonner au défendeur de faire tout effort raisonnable pour rendre la publication inaccessible, y compris la faire retirer d’une plateforme et déréférencer des moteurs de recherche. Elle peut aussi ordonner à un intermédiaire Internet de retirer ou de déréférencer les publications diffamatoires. La personne qui se dit diffamée doit d’abord donner au publieur un avis écrit de 14 jours et, si la diffamation est prouvée, le dommage est présumé. La loi remplace The Libel and Slander Act et protège le compte rendu fidèle d’un procès public ou d’une réunion publique ainsi que la publication dans une revue scientifique révisée par des pairs, sauf malveillance pour ces deux derniers cas."
+   },
+   "en": {
+    "titre": "Online defamation: a court can order removal and de-indexing",
+    "texte": "In a defamation action, the Court of King’s Bench may order the defendant to make every reasonable effort to make the publication unavailable, including having it removed from a platform and de-indexed from search engines. It may also order an internet intermediary to remove or de-index the defamatory publications. A person claiming defamation must first give the publisher 14 days’ written notice and, if defamation is proved, damage is presumed. The Act replaces The Libel and Slander Act and protects a fair and accurate report of a public trial or a public meeting, as well as publication in a peer-reviewed scientific journal, unless made with malice in those last two cases."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-31.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260413Minute-IAJ.pdf",
+     "fr": "Amendement adopté en comité le 13 avril 2026 (présomption de dommage)",
+     "en": "Amendment passed in committee on April 13, 2026 (presumption of damage)"
+    }
+   ]
+  },
+  {
+   "num": "32",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "« Diffamation » remplace « libelle » et « diffamation verbale » dans trois lois",
+    "texte": "Les mots « libelle » et « diffamation verbale » sont remplacés par « diffamation » dans la Loi de 1998 sur le jury, la Loi de 2007 sur l’Assemblée législative et la Loi de 2016 sur les petites créances. Ce changement suit la nouvelle loi sur la diffamation (projet de loi 31)."
+   },
+   "en": {
+    "titre": "“Defamation” replaces “libel” and “slander” in three Acts",
+    "texte": "The words “libel” and “slander” are replaced by “defamation” in The Jury Act, 1998, The Legislative Assembly Act, 2007 and The Small Claims Act, 2016. The change follows the new Defamation Act (Bill 31)."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, le jour où entre en vigueur l’article 1 de la loi intitulée The Defamation Act (fixé par décret)",
+     "en": "The whole Act, on the day section 1 of The Defamation Act comes into force (set by order)"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-32.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260413Minute-IAJ.pdf",
+     "fr": "Procès-verbal du comité (adopté sans amendement)",
+     "en": "Committee minutes (reported without amendment)"
+    }
+   ]
+  },
+  {
+   "num": "33",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Caisses de crédit : quitter, être exclu et faire appel selon des règles précises",
+    "texte": "Un membre peut quitter sa caisse de crédit par avis oral ou écrit et la caisse doit confirmer un avis oral par écrit dans les 7 jours. Le conseil peut exclure un membre par résolution après un avis écrit d’au moins 7 jours et le membre peut faire appel aux membres à l’assemblée suivante ou, dans certains cas, au tribunal dans les 30 jours. Une caisse peut traiter l’inactivité prolongée d’un membre comme un départ, selon les règlements et verser à la CUDGC les sommes d’un ancien membre introuvable. Un membre a droit sur demande à une copie papier gratuite des statuts et règlements de la caisse."
+   },
+   "en": {
+    "titre": "Credit unions: clear rules to leave, be expelled and appeal",
+    "texte": "A member may withdraw from a credit union by oral or written notice and the credit union must confirm an oral notice in writing within 7 days. The board may terminate a membership by resolution after at least 7 days’ written notice and the member may appeal to the members at the next meeting or, in some cases, to the court within 30 days. A credit union may treat a member’s long inactivity as a withdrawal, under the regulations and transfer to CUDGC the money of a former member it cannot locate. On request, a member is entitled to one free paper copy of the credit union’s articles and bylaws."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-33.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260422Minute-IAJ.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "35",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Minéraux : le ministre peut autoriser l’exploitation sans l’accord de propriétaires introuvables",
+    "texte": "Une entreprise peut demander au ministre de désigner une « zone de mise en valeur souterraine » pour explorer ou exploiter des minéraux même si certains propriétaires de titres miniers n’ont pas donné leur accord. Les personnes touchées reçoivent un avis et ont 30 jours pour faire des observations et la désignation exige l’approbation du Cabinet. Si le propriétaire est introuvable après 5 ans de recherche, le ministre peut désigner la zone par simple arrêté. L’exploitant remet au ministre des Finances une part juste des revenus, au moins l’équivalent des loyers et redevances de la Couronne, qui sera versée à qui prouvera son droit."
+   },
+   "en": {
+    "titre": "Minerals: the minister may allow development without the consent of owners who cannot be found",
+    "texte": "A company may ask the minister to designate a “subsurface development area” to explore for or produce minerals even if some mineral title owners have not agreed. Affected persons get notice and 30 days to make representations and the designation requires Cabinet approval. If the owner cannot be found after 5 years of searching, the minister may designate the area by order alone. The operator pays the Minister of Finance a just and equitable share of the proceeds, at least equal to Crown rentals and royalties, to be paid to whoever proves entitlement."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-35.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/ECO/Minutes/30L/20260401Minute-ECO.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "36",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Changement de nom : le mononyme culturel ou religieux devient possible",
+    "texte": "Une personne peut changer son nom pour un mononyme établi en fonction de sa culture ou de sa religion, si le directeur l’approuve sur preuve. D’autres caractères que l’alphabet romain pourront être permis par règlement. Le consentement écrit du conjoint est obligatoire pour demander le changement de son nom. Une personne ou son conjoint peut choisir un seul des éléments d’un nom de famille composé comme nom légal."
+   },
+   "en": {
+    "titre": "Change of name: a cultural or religious single name becomes possible",
+    "texte": "A person may change their name to a single name based on their culture or religion if the director approves it on evidence. Characters other than the Roman alphabet may be allowed by regulation. A spouse’s written consent is required to apply to change the spouse’s name. A person or their spouse may choose one component of a multi-part surname as their legal surname."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-36.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/HUS/Minutes/30L/20260401Minute-HUS.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "37",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Nom de l’enfant : règles claires quand les parents ne s’entendent pas",
+    "texte": "Si les parents ne s’entendent pas sur le nom de famille d’un enfant et portent des noms différents, l’enfant reçoit un nom composé des noms de deux parents dans l’ordre alphabétique, avec ou sans trait d’union. Un enfant peut recevoir un mononyme établi en fonction de la culture ou de la religion des personnes qui enregistrent sa naissance, si le registraire l’approuve. Le registraire peut ajouter un parent à l’acte de naissance sur demande conjointe et ordonner le retour d’un certificat mal acheminé ou obtenu de façon irrégulière. Les frères, sœurs et enfants n’ont plus à être adultes pour obtenir certains documents."
+   },
+   "en": {
+    "titre": "A child’s name: clear rules when parents disagree",
+    "texte": "If parents disagree on a child’s surname and have different surnames, the child gets a surname made of two parents’ surnames in alphabetical order, with or without a hyphen. A child may be given a single name based on the culture or religion of the people registering the birth if the registrar approves it. The registrar may add a parent to a birth registration on a joint application and may order the return of a misdirected or improperly obtained certificate. Siblings and children no longer need to be adults to obtain certain documents."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-37.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/HUS/Minutes/30L/20260401Minute-HUS.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "38",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Nouvelles écoles : les municipalités doivent fournir le terrain viabilisé",
+    "texte": "La municipalité est responsable de planifier et d’acquérir un terrain viabilisé pour chaque nouvelle école que la division scolaire ou le conseil scolaire juge nécessaire. Le ministre peut lui ordonner d’acquérir ce terrain dans un délai fixé et, si elle n’obéit pas, le Cabinet peut retenir jusqu’à la pleine valeur marchande du terrain sur les sommes que la province lui doit, après un préavis de 60 jours. Les coûts sont partagés selon une entente de contribution avec le ministre et ces dépenses ne comptent pas dans la limite d’endettement de la municipalité. La loi permet aussi d’exiger 2 % de terrain de plus en réserve municipale pour les écoles, jusqu’à 12 % dans un lotissement résidentiel."
+   },
+   "en": {
+    "titre": "New schools: municipalities must provide serviced land",
+    "texte": "The municipality is responsible for planning and acquiring serviced land for each new school the school division or conseil scolaire says it needs. The minister may order it to acquire the land within a set period and, if it does not comply, Cabinet may withhold up to the land’s full fair market value from provincial money owed to it, after 60 days’ notice. Costs are shared under a contribution agreement with the minister and the spending does not count against the municipality’s debt limit. The Act also allows an extra 2% of municipal reserve land to be required for schools, up to 12% in a residential subdivision."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-38.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260428Minute-IAJ.pdf",
+     "fr": "Procès-verbal du comité (adopté sans amendement)",
+     "en": "Committee minutes (reported without amendment)"
+    }
+   ]
+  },
+  {
+   "num": "39",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Terrains pour les nouvelles écoles : l’article 350 de la Loi sur l’éducation ne s’applique plus",
+    "texte": "L’article 350 de la Loi de 1995 sur l’éducation ne s’applique pas à l’acquisition de terrains pour de nouvelles écoles faite selon la loi intitulée The Building Schools Faster Act (projet de loi 38)."
+   },
+   "en": {
+    "titre": "Land for new schools: section 350 of The Education Act no longer applies",
+    "texte": "Section 350 of The Education Act, 1995 does not apply to the acquisition of land for new schools under The Building Schools Faster Act (Bill 38)."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, le jour où entre en vigueur l’article 1 de The Building Schools Faster Act (fixé par décret)",
+     "en": "The whole Act, on the day section 1 of The Building Schools Faster Act comes into force (set by order)"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-39.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260428Minute-IAJ.pdf",
+     "fr": "Procès-verbal du comité (adopté sans amendement)",
+     "en": "Committee minutes (reported without amendment)"
+    }
+   ]
+  },
+  {
+   "num": "40",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Protection des animaux : inspecteurs, comité d’appel et euthanasie encadrée",
+    "texte": "Un vétérinaire peut euthanasier un animal qui souffre si le propriétaire est introuvable ou l’a abandonné et que c’est la solution la plus humaine. Toute euthanasie doit causer le moins de douleur et de détresse possible et suivre les normes prescrites. Le ministre peut nommer des inspecteurs du bien-être animal et un agent en chef qui traite les plaintes contre les agents, tous soumis à un code de conduite. Le gouvernement peut créer par règlement un comité d’appel des décisions des agents sur la vente des animaux saisis et sur les frais de garde, qui seront plafonnés par un barème."
+   },
+   "en": {
+    "titre": "Animal protection: inspectors, an appeals board and rules on euthanasia",
+    "texte": "A veterinarian may euthanize a suffering animal if the owner cannot be found or has abandoned it and euthanasia is the most humane option. Any euthanasia must cause the least possible pain and distress and follow prescribed standards. The minister may appoint animal welfare inspectors and a chief officer who handles complaints against officers, all bound by a code of conduct. Cabinet may create by regulation an appeals board for officers’ decisions on the sale of seized animals and on care expenses, which will be capped by a schedule."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-40.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/ECO/Minutes/30L/20260427Minute-ECO.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "41",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Le Cabinet peut désigner des journées, semaines et mois du patrimoine",
+    "texte": "Le lieutenant-gouverneur en conseil peut désigner par règlement une journée, une semaine ou un mois du patrimoine. Sauf règle contraire, la désignation revient chaque année jusqu’à son abrogation. La loi vise à reconnaître la force que tire la Saskatchewan des patrimoines de sa population diversifiée. Elle ne touche pas les journées déjà reconnues par une autre loi."
+   },
+   "en": {
+    "titre": "Cabinet may designate heritage days, weeks and months",
+    "texte": "The Lieutenant Governor in Council may designate by regulation a heritage day, week or month. Unless otherwise prescribed, the designation recurs every year until it is repealed. The Act’s purpose is to recognize the strength Saskatchewan derives from the heritages of its many peoples. It does not apply to days already recognized under another law."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-41.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L2S/20260414Minutes.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "42",
+   "sanction": "2026-03-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "Armes à feu : Ottawa doit payer la pleine valeur d’une arme interdite",
+    "texte": "Une arme à feu est réputée saisie si une loi rend sa possession ou son transfert illégal et que le propriétaire n’a pas reçu une pleine indemnité dans les 12 mois. Le gouvernement du Canada doit alors payer au propriétaire la pleine valeur marchande, que le commissaire aux armes à feu peut évaluer et pour laquelle il peut entreposer l’arme. Les clubs et champs de tir peuvent être inspectés et un médecin peut signaler, de bonne foi et sans poursuite possible, une personne titulaire d’un permis dont l’état rend l’arme dangereuse. Seuls les instructeurs désignés par le contrôleur des armes à feu peuvent donner le Cours canadien de sécurité dans le maniement des armes à feu en Saskatchewan."
+   },
+   "en": {
+    "titre": "Firearms: Ottawa must pay full value for a banned firearm",
+    "texte": "A firearm is deemed seized if a law makes owning or transferring it illegal and the owner has not received full compensation within 12 months. The Government of Canada must then pay the owner full fair market value, which the firearms commissioner may assess and the commissioner may store the firearm. Shooting clubs and ranges may be inspected and a doctor may report, in good faith and without being sued, a licence holder whose condition makes having a firearm dangerous. Only instructors designated by the chief firearms officer may teach the Canadian Firearms Safety Course in Saskatchewan."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-42.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260310Minute-IAJ.pdf",
+     "fr": "Amendements adoptés en comité le 10 mars 2026",
+     "en": "Amendments passed in committee on March 10, 2026"
+    }
+   ]
+  },
+  {
+   "num": "43",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Municipalités : documents en ligne gratuits, serment obligatoire et formation des élus",
+    "texte": "Un élu municipal qui n’a pas prêté serment ne peut participer à aucune séance du conseil et est considéré absent. Chaque municipalité doit offrir une formation d’accueil aux élus dans les 120 jours suivant chaque élection générale, à partir de celle de 2028. Les villes doivent publier gratuitement en ligne leurs états financiers et procès-verbaux dès le 1er septembre 2027 et leurs règlements dès le 1er septembre 2028 et répondre aux demandes de documents en 30 jours au plus à un prix qui ne dépasse pas le coût réel. Un élu reconnu coupable de harcèlement après une enquête viole le code d’éthique et le conseil peut nommer un aîné autochtone ou un gardien du savoir comme conseiller."
+   },
+   "en": {
+    "titre": "Municipalities: free online documents, mandatory oath and council training",
+    "texte": "A council member who has not taken the oath may not take part in any council meeting and is considered absent. Every municipality must offer orientation training to council members within 120 days after each general election, starting with the 2028 election. Cities must post their financial statements and minutes online for free starting September 1, 2027 and their bylaws starting September 1, 2028 and answer document requests within 30 days at most, at no more than actual cost. A council member found guilty of harassment after an investigation breaches the code of ethics and council may appoint an Indigenous Elder or Knowledge Keeper as an advisor."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "La plupart des articles, dès la sanction",
+     "en": "Most sections, on Royal Assent"
+    },
+    {
+     "date": "2027-01-01",
+     "fr": "Articles énumérés au paragraphe 6-1(3), surtout l’évaluation foncière et les appels (ex. 2-20, 2-21, 2-24, 3-6 à 3-9, 4-21, 4-22) : le 1er janvier 2027",
+     "en": "Sections listed in subsection 6-1(3), mainly property assessment and appeals (e.g. 2-20, 2-21, 2-24, 3-6 to 3-9, 4-21, 4-22): January 1, 2027"
+    },
+    {
+     "date": null,
+     "fr": "Articles énumérés au paragraphe 6-1(2) (ex. 2-4, 2-17, 2-19, 3-10, 4-15, 5-1) : à une date fixée par décret",
+     "en": "Sections listed in subsection 6-1(2) (e.g. 2-4, 2-17, 2-19, 3-10, 4-15, 5-1): on a day fixed by order"
+    },
+    {
+     "date": "2027-09-01",
+     "fr": "Publication en ligne des états financiers et procès-verbaux : à compter du 1er septembre 2027 (règlements municipaux : 1er septembre 2028)",
+     "en": "Online posting of financial statements and minutes: from September 1, 2027 (bylaws: September 1, 2028)"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-43.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260428Minute-IAJ.pdf",
+     "fr": "Amendements adoptés en comité le 28 avril 2026",
+     "en": "Amendments passed in committee on April 28, 2026"
+    },
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L2S/20260511Minutes.pdf",
+     "fr": "Comité plénier du 11 mai 2026 : articles 2-2, 2-34 et 2-39 rejetés",
+     "en": "Committee of the Whole, May 11, 2026: clauses 2-2, 2-34 and 2-39 defeated"
+    }
+   ]
+  },
+  {
+   "num": "44",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Une seule loi pour toutes les coopératives, coopératives multipartites comprises",
+    "texte": "La Loi de 2025 sur les coopératives remplace la Loi de 1996 sur les coopératives et la loi sur les coopératives de nouvelle génération. Elle encadre dans un même texte les coopératives de consommation, de services communautaires, d’habitation, de travail, de santé et de nouvelle génération. Elle prévoit des coopératives multipartites, dont chaque membre fait partie d’un seul groupe de parties prenantes. Sous réserve des règlements administratifs, une personne de moins de 18 ans peut être membre et voter et une infraction est passible d’une amende d’au plus 10 000 $, de 6 mois de prison au plus ou des deux."
+   },
+   "en": {
+    "titre": "One law for all co-operatives, multi-stakeholder co-ops included",
+    "texte": "The Co-operatives Act, 2025 replaces The Co-operatives Act, 1996 and The New Generation Co-operatives Act. It governs consumer, community service, housing, employment, health care and new generation co-operatives in a single Act. It provides for multi-stakeholder co-operatives, in which each member belongs to only one stakeholder group. Subject to the bylaws, a person under 18 may be a member and vote and an offence carries a fine of up to $10,000, up to 6 months in jail, or both."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-44.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260422Minute-IAJ.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "45",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Les autres lois suivent la nouvelle loi sur les coopératives",
+    "texte": "Dix-neuf lois renvoient désormais à la Loi de 2025 sur les coopératives au lieu des anciennes lois. La loi modifie aussi la Business Corporations Act, 2021 : le registre des personnes ayant un contrôle important sur une société doit indiquer leur citoyenneté et être vérifié au moins une fois par exercice. Les certificats d’actions peuvent être signés électroniquement et les certificats au porteur peuvent être échangés contre des certificats nominatifs."
+   },
+   "en": {
+    "titre": "Other laws follow the new co-operatives law",
+    "texte": "Nineteen Acts now refer to The Co-operatives Act, 2025 instead of the former Acts. The Act also amends The Business Corporations Act, 2021: the register of individuals with significant control over a corporation must include their citizenship and be checked at least once each financial year. Share certificates may be signed electronically and bearer certificates may be exchanged for registered ones."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, le jour où entre en vigueur l’article 1 de la Loi de 2025 sur les coopératives (fixé par décret)",
+     "en": "The whole Act, on the day section 1 of The Co-operatives Act, 2025 comes into force (set by order)"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-45.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260422Minute-IAJ.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "47",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Trafic de drogues illicites : la province peut réclamer ses coûts de santé aux trafiquants",
+    "texte": "Le gouvernement peut poursuivre une personne qui fait le trafic, l’importation, l’exportation ou la production de drogues illicites pour récupérer les coûts de santé, de coroner et de services résidentiels liés à ces drogues, même pour toute une population. Une victime peut aussi poursuivre le trafiquant et le tribunal peut accorder des dommages-intérêts punitifs et ordonner la remise des profits. Le gouvernement peut annuler une nomination, une subvention ou un contrat si la personne a été condamnée pour une telle infraction, y compris dans les 3 ans avant. La loi est en vigueur depuis le 1er juin 2026."
+   },
+   "en": {
+    "titre": "Illicit drug trafficking: the province can sue traffickers for its health costs",
+    "texte": "The government may sue a person who traffics, imports, exports or produces illicit drugs to recover health care, coroner and residential services costs linked to those drugs, even for a whole population. A victim may also sue the trafficker and the court may award punitive damages and order profits handed over. The government may cancel an appointment, grant or contract if the person has been convicted of such an offence, including in the 3 years before. The Act has been in force since June 1, 2026."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-01",
+     "fr": "Toute la loi, par décret : en vigueur le 1er juin 2026",
+     "en": "The whole Act, by order: in force June 1, 2026"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-47.pdf",
+   "sources": [
+    {
+     "url": "https://publications.saskatchewan.ca/#/freelaw",
+     "fr": "Avis de l’Imprimeur du Roi : entrée en vigueur le 1er juin 2026",
+     "en": "King’s Printer notice: in force June 1, 2026"
+    },
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260422Minute-IAJ.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "48",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Dépendance grave : traitement imposé possible pour les adultes à risque",
+    "texte": "Un agent de la paix peut amener sans mandat un adulte qui souffre d’un trouble grave lié à l’usage de substances et risque de causer du tort vers un centre d’évaluation, où il doit être évalué dans les 24 heures. Une audience doit avoir lieu dans les 72 heures et un comité peut ordonner un traitement en établissement d’au plus 6 semaines, renouvelable, si la personne n’a pas la capacité de décider. La Cour du Banc du Roi peut prolonger la détention jusqu’à un an après au moins 60 jours de traitement. Les moins de 18 ans sont exclus et la personne a droit à un avocat gratuit."
+   },
+   "en": {
+    "titre": "Severe addiction: involuntary treatment possible for adults at risk",
+    "texte": "A peace officer may take, without a warrant, an adult with a severe substance use disorder who is likely to cause harm to an assessment centre, where they must be assessed within 24 hours. A hearing must be held within 72 hours and a panel may order in-patient treatment of up to 6 weeks, renewable, if the person lacks capacity. The Court of King’s Bench may extend detention up to one year after at least 60 days of treatment. People under 18 are excluded and the person is entitled to a free lawyer."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-48.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/HUS/Minutes/30L/20260504Minute-HUS.pdf",
+     "fr": "Amendements adoptés en comité le 4 mai 2026",
+     "en": "Amendments passed in committee on May 4, 2026"
+    }
+   ]
+  },
+  {
+   "num": "49",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Impôt : crédit doublé à 6 000 $ pour les pompiers et premiers répondants volontaires",
+    "texte": "Le montant des crédits d’impôt pour pompier volontaire, premier répondant médical volontaire et bénévole en recherche et sauvetage double de 3 000 $ à 6 000 $ dès l’année d’imposition 2026. Les montants de 2026 du crédit personnel de base (20 381 $), du crédit pour enfant à charge (8 358 $) et du supplément pour aînés (2 569 $) sont inscrits dans la loi, sans changer la hausse de 500 $ déjà prévue pour 2027 et 2028. Pour l’incitatif aux engrais chimiques, une société a jusqu’au 31 décembre 2031 pour atteindre 10 millions $ d’investissement et aucune remise n’est versée après l’année d’imposition 2044. La loi est réputée en vigueur depuis le 1er janvier 2026."
+   },
+   "en": {
+    "titre": "Income tax: credit doubled to $6,000 for volunteer firefighters and first responders",
+    "texte": "The volunteer firefighter, volunteer medical first responder and volunteer search and rescue tax credit amounts double from $3,000 to $6,000 starting in the 2026 taxation year. The 2026 amounts of the basic personal credit ($20,381), dependent child credit ($8,358) and senior supplement ($2,569) are written into the Act, without changing the $500 increase already set for 2027 and 2028. For the chemical fertilizer incentive, a corporation has until December 31, 2031 to reach $10 million in investment and no rebate is paid after the 2044 taxation year. The Act is deemed in force since January 1, 2026."
+   },
+   "etapes": [
+    {
+     "date": "2026-01-01",
+     "fr": "La loi, en vigueur à la sanction avec effet rétroactif au 1er janvier 2026",
+     "en": "The Act, in force on assent, retroactive to January 1, 2026"
+    },
+    {
+     "date": "2025-01-01",
+     "fr": "Articles 7 et 14 : en vigueur à la sanction avec effet rétroactif au 1er janvier 2025",
+     "en": "Sections 7 and 14: in force on assent, retroactive to January 1, 2025"
+    },
+    {
+     "date": "2026-05-14",
+     "fr": "Paragraphes 15(1) à (3) (remise pour engrais chimiques) : dès la sanction",
+     "en": "Subsections 15(1) to (3) (chemical fertilizer rebate): on Royal Assent"
+    },
+    {
+     "date": "2020-01-01",
+     "fr": "Paragraphe 15(4) : en vigueur à la sanction avec effet rétroactif au 1er janvier 2020",
+     "en": "Subsection 15(4): in force on assent, retroactive to January 1, 2020"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-49.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/CCA/Minutes/30L/20260421Minute-CCA.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    },
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L2S/Bill30-49EN.pdf",
+     "fr": "Notes explicatives du ministère",
+     "en": "Explanatory notes from the ministry"
+    }
+   ]
+  },
+  {
+   "num": "50",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Le ministre des Finances peut verser des subventions selon des programmes fixés par règlement",
+    "texte": "Le ministre des Finances peut accorder des subventions ou une aide semblable à une personne, un organisme, une entreprise ou une Première Nation, en Saskatchewan ou ailleurs. Ces subventions doivent suivre des programmes et des conditions prescrits par règlement. Un tel règlement peut être rétroactif au début de l’année civile où l’aide est versée. La Couronne, le ministre et les employés du ministère sont à l’abri des poursuites pour ce qu’ils font de bonne foi selon la loi."
+   },
+   "en": {
+    "titre": "The Finance minister may pay grants under programs set by regulation",
+    "texte": "The Minister of Finance may give grants or similar financial assistance to a person, organization, business or First Nation, in or outside Saskatchewan. The grants must follow programs and conditions prescribed in the regulations. Such a regulation may be retroactive to the start of the calendar year in which the assistance is paid. The Crown, the minister and Ministry of Finance employees are immune from lawsuits for anything done in good faith under the Act."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-50.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/CCA/Minutes/30L/20260421Minute-CCA.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "51",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Taxe sur le capital : les grandes institutions financières paient 6 % au lieu de 4 %",
+    "texte": "Depuis le 1er avril 2026, le taux de la taxe sur le capital des institutions financières passe de 4 % à 6 %. Les petites institutions financières, dont le capital versé imposable est d’au plus 1,5 milliard $, ne paient plus rien au lieu de 0,7 %. Pour les sociétés de la Couronne désignées, le taux baisse de 0,6 % à 0,3 % pour 2026-2027, puis à 0 % dès le 1er avril 2027. La taxe sur le capital des sociétés de télécommunications de la Couronne cesse pour les exercices qui commencent le 1er avril 2027 ou après."
+   },
+   "en": {
+    "titre": "Capital tax: large financial institutions pay 6% instead of 4%",
+    "texte": "Since April 1, 2026, the corporation capital tax rate for financial institutions rises from 4% to 6%. Small financial institutions, with taxable paid-up capital of $1.5 billion or less, now pay nothing instead of 0.7%. For designated Crown corporations, the rate drops from 0.6% to 0.3% for 2026-27, then to 0% from April 1, 2027. The capital tax on telecommunications Crown corporations ends for fiscal years starting on or after April 1, 2027."
+   },
+   "etapes": [
+    {
+     "date": "2026-04-01",
+     "fr": "Toute la loi, en vigueur à la sanction avec effet rétroactif au 1er avril 2026",
+     "en": "The whole Act, in force on assent, retroactive to April 1, 2026"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-51.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/CCA/Minutes/30L/20260421Minute-CCA.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "52",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Fouilles archéologiques et paléontologiques : des frais pour demander un permis",
+    "texte": "Une demande de permis de fouille archéologique ou paléontologique faite au ministre doit suivre le formulaire du ministre et peut être soumise à des frais non remboursables fixés par règlement. Le règlement sur ces frais peut être rétroactif au 1er avril 2026. La loi est en vigueur depuis la sanction mais réputée l’être depuis le 1er avril 2026."
+   },
+   "en": {
+    "titre": "Archaeological and palaeontological digs: fees to apply for a permit",
+    "texte": "An application to the minister for an archaeological or palaeontological investigation permit must use the minister's form and may be subject to a non-refundable fee set by regulation. The regulation on these fees may be retroactive to April 1, 2026. The Act is in force since assent but deemed in force since April 1, 2026."
+   },
+   "etapes": [
+    {
+     "date": "2026-04-01",
+     "fr": "Toute la loi, en vigueur à la sanction (14 mai 2026) avec effet rétroactif au 1er avril 2026",
+     "en": "The whole Act, in force on assent (May 14, 2026), retroactive to April 1, 2026"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-52.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260505Minute-IAJ.pdf",
+     "fr": "Procès-verbal du comité (adopté sans amendement)",
+     "en": "Committee minutes (reported without amendment)"
+    },
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L2S/Bill30-52EN.pdf",
+     "fr": "Notes explicatives du ministère",
+     "en": "Explanatory notes from the ministry"
+    }
+   ]
+  },
+  {
+   "num": "53",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Incitatif aux engrais chimiques : délai repoussé de 2027 à 2032",
+    "texte": "Une société a jusqu’au 1er janvier 2032 au lieu du 1er janvier 2027 pour faire les nouvelles dépenses en capital qui donnent droit à l’incitatif aux engrais chimiques. Les demandes de certificat d’admissibilité doivent être reçues par le ministre au plus tard le 31 décembre 2034. Aucun certificat ne peut viser une année d’imposition après le 31 décembre 2034 et chaque certificat doit indiquer son année d’imposition. Certains articles sont rétroactifs au 17 juillet 2020."
+   },
+   "en": {
+    "titre": "Chemical fertilizer incentive: deadline moved from 2027 to 2032",
+    "texte": "A corporation has until January 1, 2032 instead of January 1, 2027 to make the new capital expenditures that qualify for the chemical fertilizer incentive. Applications for an eligibility certificate must be received by the minister by December 31, 2034. No certificate may be issued for a taxation year after December 31, 2034 and each certificate must state its taxation year. Some sections are retroactive to July 17, 2020."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "La loi, dès la sanction",
+     "en": "The Act, on Royal Assent"
+    },
+    {
+     "date": "2020-07-17",
+     "fr": "Paragraphe 4(1) et articles 5 et 7 : en vigueur à la sanction, avec effet rétroactif au 17 juillet 2020",
+     "en": "Subsection 4(1) and sections 5 and 7: in force on assent, retroactive to July 17, 2020"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-53.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/CCA/Minutes/30L/20260421Minute-CCA.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    },
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L2S/Bill30-53EN.pdf",
+     "fr": "Notes explicatives du ministère",
+     "en": "Explanatory notes from the ministry"
+    }
+   ]
+  },
+  {
+   "num": "54",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Prisons provinciales : isolement limité à 15 jours et contrôle indépendant",
+    "texte": "Un détenu ne peut pas être gardé en isolement préventif plus de 15 jours consécutifs et ce doit être un dernier recours de la plus courte durée possible. Il doit recevoir les motifs par écrit dans les 12 heures et pouvoir consulter un avocat sans délai. Le chef des services correctionnels révise la décision dans les 24 heures, puis un arbitre indépendant si l’isolement continue, avec une évaluation de santé chaque jour. La loi refait aussi le régime disciplinaire, avec un isolement disciplinaire d’au plus 10 jours et une amende d’au plus 200 $ pour une infraction majeure."
+   },
+   "en": {
+    "titre": "Provincial jails: segregation capped at 15 days with independent review",
+    "texte": "An inmate may not be held in administrative segregation for more than 15 consecutive days and it must be a last resort for as short a time as possible. The inmate must get written reasons within 12 hours and a chance to consult a lawyer without delay. The head of corrections reviews the decision within 24 hours, then an independent review adjudicator if segregation continues, with a health care assessment every day. The Act also overhauls discipline, with disciplinary segregation of up to 10 days and a fine of up to $200 for a major offence."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-54.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260505Minute-IAJ.pdf",
+     "fr": "Procès-verbal du comité (adopté sans amendement)",
+     "en": "Committee minutes (reported without amendment)"
+    }
+   ]
+  },
+  {
+   "num": "55",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Pratique illégale de la médecine : amendes jusqu’à 100 000 $",
+    "texte": "Nul ne peut pratiquer la médecine ou se présenter comme médecin, chirurgien podiatre ou adjoint au médecin sans être inscrit au Collège et titulaire d’un permis valide. L’amende est d’au plus 25 000 $ pour une première infraction et 50 000 $ ensuite pour un particulier et de 50 000 $ puis 100 000 $ pour une société. Le Collège peut demander une injonction au tribunal, obtenir une ordonnance pour forcer la remise de renseignements et poursuivre lui-même. Un seul acte suffit pour prouver l’infraction et le délai de poursuite est de 2 ans après la découverte."
+   },
+   "en": {
+    "titre": "Illegal practice of medicine: fines of up to $100,000",
+    "texte": "No one may practise or claim to practise medicine, or as a podiatric surgeon or physician assistant, without being registered with the College and holding a valid licence. Fines are up to $25,000 for a first offence and $50,000 after that for an individual and $50,000 then $100,000 for a corporation. The College may seek a court injunction, get an order compelling information and prosecute on its own. A single act is enough to prove the offence and prosecution must start within 2 years after discovery."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Parties 1, 2 et 4 (loi sur la profession médicale), dès la sanction",
+     "en": "Parts 1, 2 and 4 (Medical Profession Act), on Royal Assent"
+    },
+    {
+     "date": null,
+     "fr": "Partie 3 (Regulated Health Professions Act) : à une date fixée par décret",
+     "en": "Part 3 (Regulated Health Professions Act): on a day fixed by order"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-55.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/HUS/Minutes/30L/20260504Minute-HUS.pdf",
+     "fr": "Procès-verbal : projet rapporté sans amendement",
+     "en": "Minutes: bill reported without amendment"
+    }
+   ]
+  },
+  {
+   "num": "56",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Cour du Banc du Roi : création des juges adjoints",
+    "texte": "Le lieutenant-gouverneur en conseil peut nommer des juges adjoints à la Cour du Banc du Roi. Seul un avocat membre en règle d’un barreau canadien depuis au moins 10 ans peut être nommé et le juge en chef étudie les candidatures et fait des recommandations au ministre. Un juge adjoint a la même compétence qu’un juge, sauf exceptions et doit prendre sa retraite à 70 ans. Une commission recommande son traitement et un conseil d’examen traite les plaintes d’inconduite ou d’incapacité."
+   },
+   "en": {
+    "titre": "Court of King’s Bench: associate judges are created",
+    "texte": "The Lieutenant Governor in Council may appoint associate judges to the Court of King’s Bench. Only a lawyer who has been a member in good standing of a Canadian bar for at least 10 years may be appointed and the chief justice reviews applications and makes recommendations to the minister. An associate judge has the same jurisdiction as a judge, with some exceptions and must retire at 70. A commission recommends their salary and a review council handles complaints of misconduct or incapacity."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-56.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/IAJ/Minutes/30L/20260505Minute-IAJ.pdf",
+     "fr": "Amendement adopté en comité le 5 mai 2026 (conditions de nomination)",
+     "en": "Amendment passed in committee on May 5, 2026 (appointment criteria)"
+    }
+   ]
+  },
+  {
+   "num": "57",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "ISC : fin du plafond de 15 % des actions avec droit de vote",
+    "texte": "La limite qui empêchait une personne ou un groupe de détenir plus de 15 % des actions avec droit de vote d’ISC (Information Services Corporation) est abrogée. Le Cabinet peut nommer chaque année 2 membres du conseil d’administration, au lieu d’un nombre calculé selon les actions de la Crown Investments Corporation (CIC). L’action privilégiée (golden share) de la CIC peut être acquise dans un plan d’arrangement si la CIC conserve une action privilégiée aux mêmes conditions. Cette action protège aussi contre le transfert hors de la province de la propriété intellectuelle et des actifs nécessaires aux ententes du 5 juillet 2023."
+   },
+   "en": {
+    "titre": "ISC: the 15% cap on voting shares ends",
+    "texte": "The limit that barred a person or group from holding more than 15% of the voting shares of ISC (Information Services Corporation) is repealed. Cabinet may appoint 2 board members each year, instead of a number calculated from the shares held by the Crown Investments Corporation (CIC). CIC's golden share may be acquired in a plan of arrangement if CIC keeps a golden share on the same terms. The share now also protects against moving out of the province the intellectual property and assets needed for the July 5, 2023 agreements."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-57.pdf",
+   "sources": [
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Committees/CCA/Minutes/30L/20260505Minute-CCA.pdf",
+     "fr": "Amendement adopté en comité le 5 mai 2026",
+     "en": "Amendment passed in committee on May 5, 2026"
+    },
+    {
+     "url": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L2S/Bill30-57EN.pdf",
+     "fr": "Notes explicatives du ministère",
+     "en": "Explanatory notes from the ministry"
+    }
+   ]
+  },
+  {
+   "num": "58",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "L’heure normale du Centre s’applique toute l’année, Lloydminster comprise",
+    "texte": "L’heure à observer en Saskatchewan est l’heure normale du Centre (UTC-6). La loi s’applique à la Ville de Lloydminster malgré sa charte. Le gouvernement peut créer par règlement une zone d’heure facultative près de la frontière, à l’heure UTC-5, UTC-6 ou UTC-7 pour tout ou partie de l’année, à la demande de toutes les municipalités visées ou après consultation des municipalités et des Premières Nations. Une telle zone ne peut commencer que 30 jours au moins après l’entrée en vigueur du règlement."
+   },
+   "en": {
+    "titre": "Central Standard Time applies year-round, Lloydminster included",
+    "texte": "The time observed in Saskatchewan is Central Standard Time (UTC-6). The Act applies to the City of Lloydminster despite its charter. Cabinet may create by regulation a time option area near the border, on UTC-5, UTC-6 or UTC-7 for all or part of the year, at the request of all municipalities involved or after consulting municipalities and First Nations. Such an area can start no earlier than 30 days after the regulation comes into force."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par décret du lieutenant-gouverneur en conseil",
+     "en": "The whole Act, on a day fixed by order of the Lieutenant Governor in Council"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-58.pdf"
+  },
+  {
+   "num": "59",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Les renvois à l’ancienne loi sur l’heure deviennent The Time Act, 2026",
+    "texte": "Les mentions de « The Time Act » sont remplacées par « The Time Act, 2026 » dans l’article 72 de la Loi de 1997 sur la réglementation des boissons alcoolisées et des jeux de hasard et dans le paragraphe 2-28(11) de la Loi sur la législation. Ce changement suit la nouvelle loi sur l’heure (projet de loi 58)."
+   },
+   "en": {
+    "titre": "References to the old time law become The Time Act, 2026",
+    "texte": "References to “The Time Act” become “The Time Act, 2026” in section 72 of The Alcohol and Gaming Regulation Act, 1997 and subsection 2-28(11) of The Legislation Act. The change follows the new time law (Bill 58)."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, le jour où entre en vigueur l’article 1 de The Time Act, 2026 (fixé par décret)",
+     "en": "The whole Act, on the day section 1 of The Time Act, 2026 comes into force (set by order)"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-59.pdf"
+  },
+  {
+   "num": "60",
+   "sanction": "2026-05-14",
+   "chapitre": "",
+   "fr": {
+    "titre": "Budget 2026-2027 : 18,96 milliards $ de crédits votés",
+    "texte": "La loi accorde des crédits votés d’au plus 18 958 410 000 $ pour l’exercice qui se termine le 31 mars 2027, dont 80 000 000 $ en prêts et placements pour l’Enseignement supérieur. Elle accorde aussi au plus 654 878 000 $ de plus pour l’exercice terminé le 31 mars 2026. La Santé reçoit la plus grosse part en 2026-2027 avec 8 478 701 000 $. La loi reste en vigueur jusqu’au 31 octobre 2027."
+   },
+   "en": {
+    "titre": "2026-27 budget: $18.96 billion in voted supply",
+    "texte": "The Act grants voted supply of up to $18,958,410,000 for the fiscal year ending March 31, 2027, including $80,000,000 in lending and investing for Advanced Education. It also grants up to $654,878,000 more for the fiscal year that ended March 31, 2026. Health gets the largest share in 2026-27 at $8,478,701,000. The Act stays in force until October 31, 2027."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Toute la loi, dès la sanction (en vigueur jusqu’au 31 octobre 2027)",
+     "en": "The whole Act, on Royal Assent (in force until October 31, 2027)"
+    }
+   ],
+   "source": "https://docs.legassembly.sk.ca/legdocs/Bills/30L2S/Bill30-60.pdf"
+  }
+ ]
+}

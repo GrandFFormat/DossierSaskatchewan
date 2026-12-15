@@ -45,7 +45,8 @@ function statut(l, jour) {
 
 function carte(l, b, jour) {
   const s = statut(l, jour);
-  const slug = b ? `${b.num}-${b.legislature}` : null;
+  // data/site/bills.json n'a pas `legislature` : l'identifiant la porte (300060 = 30e législature, projet 60).
+  const slug = b ? `${b.num}-${b.legislature ?? Math.floor(b.id / 10000)}` : null;
   const lien = (url, fr, en) => `<a href="${url}" target="_blank" rel="noopener">${deux(`${h(fr)} ↗`, `${h(en)} ↗`)}</a>`;
   const fr = chap(l, 'fr'), en = chap(l, 'en');
   return `      <article class="nl-carte nl-${s}" id="loi-${String(l.num).toLowerCase()}">
