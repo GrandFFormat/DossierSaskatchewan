@@ -201,11 +201,12 @@
     <a class="active" aria-current="page" href="/ministres" data-view="ministres"><span class="n">02</span><span data-i18n="nav.ministres">Ministers</span></a>
     <a href="/projets-de-loi" data-view="projets"><span class="n">03</span><span data-i18n="nav.projets">Bills</span></a>
     <!-- Votes a quitté la barre le 30 oct. 2026 (comme DQ) : lié du pied de page et de /projets-de-loi. -->
-    <a href="/archives" data-view="archives"><span class="n">04</span><span data-i18n="nav.archives">Archives</span></a>
-    <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Glossary</span></a>
+    <a href="/nouvelles-lois" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Law +</span></a>
+    <a href="/archives" data-view="archives"><span class="n">05</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">06</span><span data-i18n="nav.lexique">Glossary</span></a>
     <!-- Onglet 06 : menu des villes (7 nov. 2026), comme DossierCanada. Un seul lien vers « Représentez votre ville » sur DQ. -->
     <details class="villes-menu tab-villes" id="villesMenu">
-      <summary><span class="n">06</span><span data-i18n="nav.villes">Cities</span></summary>
+      <summary><span class="n">07</span><span data-i18n="nav.villes">Cities</span></summary>
       <ul>
         <li class="villes-rtv"><a href="https://dossierquebec.ca/represente-ta-ville?province=sk&lang=en" target="_blank" rel="noopener">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
       </ul>
@@ -268,7 +269,7 @@ function goToFederal(evt){
       <div class="min-colphoto"><p class="min-reseaux"><a href="https://x.com/TJenson33" target="_blank" rel="noopener" title="X" aria-label="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M17.7 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.5 4.7H5.7z"/></svg></a><a href="https://www.facebook.com/terryjenson.mla" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a></p></div>
       <div class="min-tete">
         <h1 class="hero-h1 hero-h1-md"><span class="hero-sujet"><span class="fr-txt">Ministre de la Saskatchewan</span><span class="en-txt">Saskatchewan minister</span></span><span>Terry Jenson</span></h1>
-        <p class="view-hero-sub"><span class="fr-txt">Terry Jenson est Ministre des Services sociaux au Conseil exécutif de la 30<sup>e</sup> législature, dirigé par le premier ministre Scott Moe (au 8 décembre 2026).</span><span class="en-txt">Terry Jenson is Minister of Social Services in the Executive Council of the 30th Parliament, led by Premier Scott Moe (as of December 8, 2026).</span></p>
+        <p class="view-hero-sub"><span class="fr-txt">Terry Jenson est Ministre des Services sociaux au Conseil exécutif de la 30<sup>e</sup> législature, dirigé par le premier ministre Scott Moe (au 15 décembre 2026).</span><span class="en-txt">Terry Jenson is Minister of Social Services in the Executive Council of the 30th Parliament, led by Premier Scott Moe (as of December 15, 2026).</span></p>
         <button class="follow-btn" onclick="toggleFollow('Terry Jenson')" data-i18n="btn.follow">Suivre</button>
       </div>
     </div>
@@ -314,6 +315,9 @@ function goToFederal(evt){
   <!-- ARCHIVES (d'après DossierQuébec, 30 oct. 2026) : les législatures terminées, une carte chacune
        (projets de loi, votes). Dessiné par commun/dq.js (renderArchives) depuis
        data/archives/index.json : la 30e y entre seule à l'ouverture de la 31e. -->
+  <!-- LES NOUVELLES LOIS (14 déc. 2026, repris de DossierQuébec) : scripts/build-nouvelles-lois.js. -->
+  
+
   
 
   <!-- COMPTE & ABONNEMENT -->
@@ -361,6 +365,7 @@ function goToFederal(evt){
     <a href="/votes" data-i18n="nav.votes">Votes</a>
     <a href="/promesses" data-i18n="fil.promesses">Promises</a>
     <a href="/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/nouvelles-lois" data-i18n="fil.nouvelleslois">New laws</a>
     <a href="/lexique" data-i18n="nav.lexique">Glossary</a>
     <a href="/sources" data-i18n="fil.bd">Site updates</a>
     <a href="/mon-dossier" data-i18n="nav.mondossier">My file</a>
