@@ -16,6 +16,7 @@
 // Usage : node scripts/build-section-pages.js   (appelé par scripts/refresh.js)
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { nouvellesLois } from './build-nouvelles-lois.js';
 const slugMinistre = (nom) => String(nom).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 const BASE = 'https://dossiersaskatchewan.ca';
@@ -239,6 +240,15 @@ const PAGES = [
     fil: 'Votes', cle: 'fil.votes', frequence: 'daily', priorite: '0.9',
   },
   {
+    // Les lois sanctionnées depuis janvier 2026, mois par mois (14 déc. 2026, repris de DossierQuébec) :
+    // scripts/build-nouvelles-lois.js et data/nouvelles-lois.json. Onglet « Loi + ».
+    fichier: 'nouvelles-lois.html', vue: 'nouvelles-lois', onglet: 'nouvelles-lois', url: '/nouvelles-lois',
+    donnees: [],
+    title: "New laws in Saskatchewan, month by month — DossierSaskatchewan",
+    desc: "Every Saskatchewan law given Royal Assent since January 2026, month by month: what it changes, what is already in force and what is still to come.",
+    fil: "New laws", cle: 'fil.nouvelleslois', frequence: 'weekly', priorite: '0.8',
+  },
+  {
     // Les législatures terminées (d'après DossierQuébec, 30 oct. 2026) : leurs projets de loi et
     // leurs votes. La liste se dessine depuis data/archives/index.json (commun/dq.js, renderArchives).
     fichier: 'archives.html', vue: 'archives', onglet: 'archives', url: '/archives',
@@ -386,6 +396,7 @@ function prerendus(valeurs) {
   // première lecture des sources, il n'y a rien, et on le dit.
   const pluriel = (n, un, plusieurs) => `${n} ${n === 1 ? un : plusieurs}`;
   return {
+    nouvellesLois: nouvellesLois(valeurs.bills),
     apercuBills: bloc('apercuBills', 'Recently active bills', bills.slice(0, 4).map(projet),
       `Official source: ${ASSEMBLEE}.`),
     // « Latest motions » remplace « What's new » à l'accueil (20 nov. 2026) : la même liste, écrite dans le HTML.

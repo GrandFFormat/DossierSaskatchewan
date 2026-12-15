@@ -164,11 +164,12 @@
     <a href="/ministres" data-view="ministres"><span class="n">02</span><span data-i18n="nav.ministres">Ministers</span></a>
     <a href="/projets-de-loi" data-view="projets"><span class="n">03</span><span data-i18n="nav.projets">Bills</span></a>
     <!-- Votes a quitté la barre le 30 oct. 2026 (comme DQ) : lié du pied de page et de /projets-de-loi. -->
-    <a href="/archives" data-view="archives"><span class="n">04</span><span data-i18n="nav.archives">Archives</span></a>
-    <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Glossary</span></a>
+    <a href="/nouvelles-lois" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Law +</span></a>
+    <a href="/archives" data-view="archives"><span class="n">05</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">06</span><span data-i18n="nav.lexique">Glossary</span></a>
     <!-- Onglet 06 : menu des villes (7 nov. 2026), comme DossierCanada. Un seul lien vers « Représentez votre ville » sur DQ. -->
     <details class="villes-menu tab-villes" id="villesMenu">
-      <summary><span class="n">06</span><span data-i18n="nav.villes">Cities</span></summary>
+      <summary><span class="n">07</span><span data-i18n="nav.villes">Cities</span></summary>
       <ul>
         <li class="villes-rtv"><a href="https://dossierquebec.ca/represente-ta-ville?province=sk&lang=en" target="_blank" rel="noopener">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
       </ul>
@@ -611,6 +612,19 @@ function goToFederal(evt){
   <!-- ARCHIVES (d'après DossierQuébec, 30 oct. 2026) : les législatures terminées, une carte chacune
        (projets de loi, votes). Dessiné par commun/dq.js (renderArchives) depuis
        data/archives/index.json : la 30e y entre seule à l'ouverture de la 31e. -->
+  <!-- LES NOUVELLES LOIS (14 déc. 2026, repris de DossierQuébec) : scripts/build-nouvelles-lois.js. -->
+  <section class="view" id="view-nouvelles-lois">
+    <div class="view-hero">
+      <h2 class="hero-h1 hero-h1-md">
+        <span class="hero-sujet" data-i18n="sujet.nouvelleslois">Saskatchewan's new laws</span>
+        <span data-i18n="nlhero.l1">What changed,</span>
+        <span class="hero-outline" data-i18n="nlhero.l2">month by month.</span>
+      </h2>
+      <p class="view-hero-sub" data-i18n="nlhero.sub"><b>Every Saskatchewan law given Royal Assent since January 2026, in a few sentences.</b> A law that has received Royal Assent is not always in force: each box says what already applies and what is still to come.</p>
+    </div>
+    <!--PRERENDU:nouvellesLois-->
+  </section>
+
   <section class="view" id="view-archives">
     <div class="view-hero">
       <h2 class="hero-h1 hero-h1-md">
@@ -1077,6 +1091,7 @@ function goToFederal(evt){
     <a href="/votes" data-i18n="nav.votes">Votes</a>
     <a href="/promesses" data-i18n="fil.promesses">Promises</a>
     <a href="/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/nouvelles-lois" data-i18n="fil.nouvelleslois">New laws</a>
     <a href="/lexique" data-i18n="nav.lexique">Glossary</a>
     <a href="/sources" data-i18n="fil.bd">Site updates</a>
     <a href="/mon-dossier" data-i18n="nav.mondossier">My file</a>
