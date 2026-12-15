@@ -1,10 +1,203 @@
 {
  "source": "https://www.sasklobbyistregistry.ca/search-the-registry/",
  "attribution": "Saskatchewan Lobbyist Registry — Office of the Registrar of Lobbyists",
- "scrapedAt": "2026-12-08T04:54:27.617Z",
- "total": 328,
+ "scrapedAt": "2026-12-15T12:29:25.624Z",
+ "total": 329,
  "complet": true,
  "inscriptions": [
+  {
+   "id": "74f7530f-e3f3-f111-bda1-6045bd60ecaa",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=74f7530f-e3f3-f111-bda1-6045bd60ecaa",
+   "organisation": "Trudell Healthcare Solutions Inc./Trudell Solutions Sante Inc.",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-12-09",
+   "version": "3 of 3",
+   "detail": {
+    "numero": "4577-3255-3",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-12-09",
+    "effetLe": "2026-12-09",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "To provide access to valved holding chambers for patients using metered dose inhalers.",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Contract",
+       "Program or Policy"
+      ]
+     }
+    ],
+    "institutions": [
+     "Health"
+    ],
+    "ministres": [],
+    "deputes": []
+   },
+   "lu": "2026-12-15"
+  },
+  {
+   "id": "62b7de54-6ff2-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=62b7de54-6ff2-f111-bda1-6045bd5c8f14",
+   "organisation": "Triton Uranium Corp.",
+   "type": "Consultant",
+   "statut": "Active",
+   "effetLe": "2026-12-08",
+   "version": "4 of 4",
+   "detail": {
+    "numero": "2235-3404-4",
+    "type": "Consultant",
+    "statut": "Active",
+    "publieLe": "2026-12-08",
+    "effetLe": "2026-12-08",
+    "finPrevue": "2027-11-30",
+    "cabinet": "Prairie Sky Strategy",
+    "activites": [
+     {
+      "description": "Triton is in the exploration phase of Uranium deposits in northern Saskatchewan and wants to keep the Government of Saskatchewan apprised of their findings and access any government programs that may exist to assist a mining operation.",
+      "sujets": [
+       "Economic Development",
+       "Energy",
+       "Environment",
+       "International Trade",
+       "Land Use",
+       "Taxes"
+      ],
+      "categories": [
+       "Grant or Financial Benefit",
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Crown Investments Corporation",
+     "Energy and Resources",
+     "Environment",
+     "Executive Council",
+     "Finance",
+     "Trade and Export Development"
+    ],
+    "ministres": [
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Crown Investments Corporation"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Chris Beaudry",
+      "institution": "Energy and Resources"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     }
+    ],
+    "deputes": []
+   },
+   "lu": "2026-12-15"
+  },
+  {
+   "id": "5e7fe284-83f2-f111-bda1-6045bd5c8f14",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=5e7fe284-83f2-f111-bda1-6045bd5c8f14",
+   "organisation": "Saskatchewan Association of Optometrists",
+   "type": "Consultant",
+   "statut": "Active",
+   "effetLe": "2026-12-07",
+   "version": "8 of 8",
+   "detail": {
+    "numero": "3325-3259-8",
+    "type": "Consultant",
+    "statut": "Active",
+    "publieLe": "2026-12-08",
+    "effetLe": "2026-12-07",
+    "finPrevue": "2027-12-31",
+    "cabinet": "Canadian Strategy Group",
+    "activites": [
+     {
+      "description": "Engaging with government regarding the priorities of the Saskatchewan Association of Optometrists including scope of practice and the implementation of The Regulated Health Professions Act.",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Advanced Education",
+     "Education",
+     "Executive Council",
+     "Health",
+     "Crown Investments Corporation",
+     "Saskatchewan Worker's Compensation Board",
+     "Rural and Remote Health"
+    ],
+    "ministres": [
+     {
+      "nom": "Jim Reiter",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Crown Investments Corporation"
+     },
+     {
+      "nom": "Lori Carr",
+      "institution": "Rural and Remote Health"
+     },
+     {
+      "nom": "Everett Hindley",
+      "institution": "Education"
+     },
+     {
+      "nom": "Jeremy Cockrill",
+      "institution": "Health"
+     },
+     {
+      "nom": "Ken Cheveldayoff",
+      "institution": "Advanced Education"
+     },
+     {
+      "nom": "Ken Cheveldayoff",
+      "institution": "Saskatchewan Worker's Compensation Board"
+     }
+    ],
+    "deputes": [
+     "Meara Conway",
+     "Jared Clarke"
+    ]
+   },
+   "lu": "2026-12-15",
+   "projets": [
+    {
+     "num": 18,
+     "legislature": 30,
+     "titre": "The Regulated Health Professions Act",
+     "phrase": "Engaging with government regarding the priorities of the Saskatchewan Association of Optometrists including scope of practice and the implementation of The Regulated Health Professions Act.",
+     "apres": true,
+     "sanction": "2025-05-13"
+    }
+   ]
+  },
   {
    "id": "6096fc15-5cf2-f111-bda1-6045bd5c8f14",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=6096fc15-5cf2-f111-bda1-6045bd5c8f14",
@@ -178,6 +371,182 @@
     ]
    },
    "lu": "2026-12-08"
+  },
+  {
+   "id": "566d3035-22f3-f111-a05b-84ac4f391f5a",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=566d3035-22f3-f111-a05b-84ac4f391f5a",
+   "organisation": "Nature Conservancy of Canada",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-12-04",
+   "version": "2 of 2",
+   "detail": {
+    "numero": "4950-3431-2",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-12-10",
+    "effetLe": "2026-12-04",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "NCC will engage with the Government of Saskatchewan to provide advice, input and feedback regarding regulations relating to the conservation of Canada’s natural spaces, eco-systems and species. We will advocate for policies that increase opportunities for protected areas and nature based solutions, and maximize biodiversity outcomes. We may seek government funding towards the same ends.",
+      "sujets": [
+       "Forestry",
+       "Agriculture",
+       "Economic Development",
+       "Environment",
+       "Land Use",
+       "Municipal Affairs"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Grant or Financial Benefit",
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Saskatchewan Water Corporation",
+     "Agriculture",
+     "Energy and Resources",
+     "Environment",
+     "Executive Council",
+     "Finance",
+     "First Nations, Metis and Northern Affairs",
+     "Legislative Assembly",
+     "Parks, Culture and Sport",
+     "Saskatchewan Crop Insurance Corporation",
+     "Saskatchewan Water Security Agency",
+     "Crown Investments Corporation",
+     "Trade and Export Development",
+     "Government Relations"
+    ],
+    "ministres": [
+     {
+      "nom": "Jim Reiter",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Crown Investments Corporation"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Saskatchewan Water Corporation"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Alana Ross",
+      "institution": "Parks, Culture and Sport"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Government Relations"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "First Nations, Metis and Northern Affairs"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Dave Marit",
+      "institution": "Saskatchewan Water Security Agency"
+     },
+     {
+      "nom": "Chris Beaudry",
+      "institution": "Energy and Resources"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     },
+     {
+      "nom": "Dave Marit",
+      "institution": "Agriculture"
+     },
+     {
+      "nom": "Dave Marit",
+      "institution": "Saskatchewan Crop Insurance Corporation"
+     }
+    ],
+    "deputes": [
+     "Leroy Laliberte",
+     "Darlene Rowden",
+     "Sean Wilson",
+     "Terri Bromm",
+     "Jordan McPhail",
+     "James Thorsteinson",
+     "Barret Kropf",
+     "Racquel Hilbert",
+     "Chris Beaudry",
+     "Kim Gartner",
+     "Jamie Martens",
+     "Kevin Kasun",
+     "Jacqueline Roy",
+     "Bhajan Brar",
+     "Joan Pratchler",
+     "Sally Housser",
+     "Brent Blakley",
+     "Eric Schmalz",
+     "Don McBean",
+     "Keith Jorgenson",
+     "Kim Breckner",
+     "Hugh Gordon",
+     "Brittney Senger",
+     "Darcy Warrington",
+     "Tajinder Grewal",
+     "Michael Weger",
+     "Brad Crassweller",
+     "David Chan",
+     "Megan Patterson",
+     "Kevin Weedmark",
+     "April ChiefCalf",
+     "Everett Hindley",
+     "Todd Goudy",
+     "Jeremy Cockrill",
+     "Meara Conway",
+     "Daryl Harrison",
+     "Terry Jenson",
+     "Travis Keisig",
+     "Matt Love",
+     "Tim McLeod",
+     "Betty Nippi-Albright",
+     "Erika Ritchie",
+     "Alana Ross",
+     "Aleana Young",
+     "Blaine McLeod",
+     "Noor Burki",
+     "Jared Clarke",
+     "Nathaniel Teed",
+     "Vicki Mowat",
+     "Carla Beck",
+     "Lori Carr",
+     "Ken Cheveldayoff",
+     "Jeremy Harrison",
+     "Warren Kaeding",
+     "David Marit",
+     "Scott Moe",
+     "Jim Reiter",
+     "Nicole Sarauer",
+     "Doug Steele",
+     "Trent Wotherspoon",
+     "Colleen Young"
+    ]
+   },
+   "lu": "2026-12-15"
   },
   {
    "id": "9981cd28-b7f0-f111-bda1-6045bd5c8f14",
@@ -2525,6 +2894,312 @@
     ]
    },
    "lu": "2026-12-08"
+  },
+  {
+   "id": "0547a0a0-e8f3-f111-bda1-6045bd60ecaa",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=0547a0a0-e8f3-f111-bda1-6045bd60ecaa",
+   "organisation": "Cenovus Energy Inc.",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-11-30",
+   "version": "93 of 93",
+   "detail": {
+    "numero": "3772-1525-93",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-12-10",
+    "effetLe": "2026-11-30",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Discussions with government on various policy levers to help accelerate the adoption of emissions reduction technologies.",
+      "sujets": [
+       "Economic Development",
+       "Energy",
+       "Environment",
+       "Finance & Budget",
+       "Research & Development"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Engage with the government on the design of the Management and Reduction of Greenhouse Gasses Regulations (the “large emitter program”) under the Saskatchewan Climate Change Plan.",
+      "sujets": [
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Environmental Assessment Requirements.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Implementation of an Area Based Closure (ABC) or similar program in Saskatchewan.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Regulatory efficiency. Discussions regarding regulatory process efficiency.",
+      "sujets": [
+       "Energy",
+       "Environment",
+       "Finance & Budget",
+       "Municipal Affairs"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Thermal Exploration Lease Extensions - Discussions related to potential lease extension for thermal exploration projects in Saskatchewan.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Contract"
+      ]
+     },
+     {
+      "description": "Discussion with the Saskatchewan government on evolving regulation related to well abandonment.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution"
+      ]
+     },
+     {
+      "description": "Well Abandonment Directive. Participation in meetings as part of the Industry/Government working group for the draft proposed Saskatchewan Well Abandonment Directive to provide input and suggestions on the content of the directive.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Seeking financial security and site closure regulations (FSSCR) that balance liability risks and cost competitiveness.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Rural Municipality Taxes - Discussion of rural municipality tax impact on operational costs in various Saskatchewan rural municipalities and the need for competitive taxation.",
+      "sujets": [
+       "Energy",
+       "Environment",
+       "Finance & Budget",
+       "Municipal Affairs"
+      ],
+      "categories": [
+       "Grant or Financial Benefit",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussions with regulator about how to improve and align combustion technical standards across provincial and federal jurisdictions.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussion with government regarding an effective structure of the SK Tech Fund",
+      "sujets": [
+       "Energy",
+       "Environment",
+       "Finance & Budget"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussions regarding the competitiveness of the Saskatchewan business environment",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Discussion on proposed changes to the Pipeline Code in relation to additional field work, notifications and requirements",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussion with government in regards to flexibility of commercial contracts with road builders",
+      "sujets": [
+       "Energy",
+       "Government Procurement"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussion with government regarding effective and efficient design and implementation of Directive PNG017: Measurement Requirements for Oil and Gas Operations",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Discussion with government regarding effective and efficient design and implementation of SK OBPS (Output-Based Performance Standards) Program",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussions with government on potential policy levers that could help enable further deployment of emissions and waste reducing technologies, including CCUS and related pore space tenure.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussion regarding lag in approval for Rush Lake waste disposal well application",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Discussion with government on potential policy levers to enable gas conservation",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussion with government regarding low-productivity well incentive program",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussion with government regarding federal policy and international relations",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussion regarding Rush Lake site restoration process and status.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Discussion with government regarding the Saskatchewan portion of the Cold Lake Air Weapons Range (CLAWR), and Cenovus’s ongoing accountabilities related to activity on the CLAWR.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     }
+    ],
+    "institutions": [
+     "SaskBuilds and Procurement",
+     "Legislative Assembly",
+     "Crown Investments Corporation",
+     "Saskatchewan Power Corporation",
+     "Trade and Export Development",
+     "Environment",
+     "Energy and Resources",
+     "Government Relations",
+     "Executive Council",
+     "Justice and Attorney General",
+     "Highways"
+    ],
+    "ministres": [
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Government Relations"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Chris Beaudry",
+      "institution": "Energy and Resources"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     }
+    ],
+    "deputes": [
+     "Darlene Rowden",
+     "James Thorsteinson",
+     "Chris Beaudry",
+     "Eric Schmalz"
+    ]
+   },
+   "lu": "2026-12-15"
   },
   {
    "id": "05141951-d6ec-f111-995f-a4c91dd46f4a",
@@ -4929,303 +5604,6 @@
      }
     ],
     "deputes": []
-   },
-   "lu": "2026-11-17"
-  },
-  {
-   "id": "092a71ac-32dd-f111-bda1-6045bd5c8f14",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=092a71ac-32dd-f111-bda1-6045bd5c8f14",
-   "organisation": "Cenovus Energy Inc.",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2026-11-10",
-   "version": "92 of 92",
-   "detail": {
-    "numero": "3772-1525-92",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-11-10",
-    "effetLe": "2026-11-10",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "Discussions with government on various policy levers to help accelerate the adoption of emissions reduction technologies.",
-      "sujets": [
-       "Economic Development",
-       "Energy",
-       "Environment",
-       "Finance & Budget",
-       "Research & Development"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Engage with the government on the design of the Management and Reduction of Greenhouse Gasses Regulations (the “large emitter program”) under the Saskatchewan Climate Change Plan.",
-      "sujets": [
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Environmental Assessment Requirements.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Implementation of an Area Based Closure (ABC) or similar program in Saskatchewan.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Regulatory efficiency. Discussions regarding regulatory process efficiency.",
-      "sujets": [
-       "Energy",
-       "Environment",
-       "Finance & Budget",
-       "Municipal Affairs"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Thermal Exploration Lease Extensions - Discussions related to potential lease extension for thermal exploration projects in Saskatchewan.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Contract"
-      ]
-     },
-     {
-      "description": "Discussion with the Saskatchewan government on evolving regulation related to well abandonment.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution"
-      ]
-     },
-     {
-      "description": "Well Abandonment Directive. Participation in meetings as part of the Industry/Government working group for the draft proposed Saskatchewan Well Abandonment Directive to provide input and suggestions on the content of the directive.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     },
-     {
-      "description": "Seeking financial security and site closure regulations (FSSCR) that balance liability risks and cost competitiveness.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Rural Municipality Taxes - Discussion of rural municipality tax impact on operational costs in various Saskatchewan rural municipalities and the need for competitive taxation.",
-      "sujets": [
-       "Energy",
-       "Environment",
-       "Finance & Budget",
-       "Municipal Affairs"
-      ],
-      "categories": [
-       "Grant or Financial Benefit",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussions with regulator about how to improve and align combustion technical standards across provincial and federal jurisdictions.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussion with government regarding an effective structure of the SK Tech Fund",
-      "sujets": [
-       "Energy",
-       "Environment",
-       "Finance & Budget"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussions regarding the competitiveness of the Saskatchewan business environment",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Discussion on proposed changes to the Pipeline Code in relation to additional field work, notifications and requirements",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussion with government in regards to flexibility of commercial contracts with road builders",
-      "sujets": [
-       "Energy",
-       "Government Procurement"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussion with government regarding effective and efficient design and implementation of Directive PNG017: Measurement Requirements for Oil and Gas Operations",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     },
-     {
-      "description": "Discussion with government regarding effective and efficient design and implementation of SK OBPS (Output-Based Performance Standards) Program",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussions with government on potential policy levers that could help enable further deployment of emissions and waste reducing technologies, including CCUS and related pore space tenure.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussion regarding lag in approval for Rush Lake waste disposal well application",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Discussion with government on potential policy levers to enable gas conservation",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussion with government regarding low-productivity well incentive program",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussion with government regarding federal policy and international relations",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussion regarding Rush Lake site restoration process and status.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     }
-    ],
-    "institutions": [
-     "SaskBuilds and Procurement",
-     "Legislative Assembly",
-     "Crown Investments Corporation",
-     "Saskatchewan Power Corporation",
-     "Trade and Export Development",
-     "Environment",
-     "Energy and Resources",
-     "Government Relations",
-     "Executive Council",
-     "Justice and Attorney General",
-     "Highways"
-    ],
-    "ministres": [
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Government Relations"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     }
-    ],
-    "deputes": [
-     "Darlene Rowden",
-     "James Thorsteinson",
-     "Chris Beaudry",
-     "Eric Schmalz"
-    ]
    },
    "lu": "2026-11-17"
   },
@@ -13513,88 +13891,6 @@
     ]
    },
    "lu": "2026-10-06"
-  },
-  {
-   "id": "c0bb4ab4-8fb7-f111-aad1-000d3af328df",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=c0bb4ab4-8fb7-f111-aad1-000d3af328df",
-   "organisation": "Saskatchewan Association of Optometrists",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-09-23",
-   "version": "7 of 7",
-   "detail": {
-    "numero": "3325-3259-7",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-09-28",
-    "effetLe": "2026-09-23",
-    "finPrevue": "2026-12-31",
-    "cabinet": "Canadian Strategy Group",
-    "activites": [
-     {
-      "description": "Engaging with government regarding the priorities of the Saskatchewan Association of Optometrists including scope of practice and the implementation of The Regulated Health Professions Act.",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Program or Policy",
-       "Regulation"
-      ]
-     }
-    ],
-    "institutions": [
-     "Advanced Education",
-     "Education",
-     "Executive Council",
-     "Health",
-     "Crown Investments Corporation",
-     "Saskatchewan Worker's Compensation Board",
-     "Rural and Remote Health"
-    ],
-    "ministres": [
-     {
-      "nom": "Jim Reiter",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Crown Investments Corporation"
-     },
-     {
-      "nom": "Lori Carr",
-      "institution": "Rural and Remote Health"
-     },
-     {
-      "nom": "Everett Hindley",
-      "institution": "Education"
-     },
-     {
-      "nom": "Jeremy Cockrill",
-      "institution": "Health"
-     },
-     {
-      "nom": "Ken Cheveldayoff",
-      "institution": "Advanced Education"
-     },
-     {
-      "nom": "Ken Cheveldayoff",
-      "institution": "Saskatchewan Worker's Compensation Board"
-     }
-    ],
-    "deputes": []
-   },
-   "lu": "2026-10-06",
-   "projets": [
-    {
-     "num": 18,
-     "legislature": 30,
-     "titre": "The Regulated Health Professions Act",
-     "phrase": "Engaging with government regarding the priorities of the Saskatchewan Association of Optometrists including scope of practice and the implementation of The Regulated Health Professions Act.",
-     "apres": true,
-     "sanction": "2025-05-13"
-    }
-   ]
   },
   {
    "id": "f9b1c672-d7b5-f111-aad1-000d3af328df",
@@ -22537,78 +22833,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "7d6c63ad-8f78-f111-9b48-000d3a84cd84",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=7d6c63ad-8f78-f111-9b48-000d3a84cd84",
-   "organisation": "Triton Uranium Corp.",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-07-05",
-   "version": "3 of 3",
-   "detail": {
-    "numero": "2235-3404-3",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-07-06",
-    "effetLe": "2026-07-05",
-    "finPrevue": "2026-12-31",
-    "cabinet": "Prairie Sky Strategy",
-    "activites": [
-     {
-      "description": "Triton is in the exploration phase of Uranium deposits in northern Saskatchewan and wants to keep the Government of Saskatchewan apprised of their findings and access any government programs that may exist to assist a mining operation.",
-      "sujets": [
-       "Economic Development",
-       "Energy",
-       "Environment",
-       "International Trade",
-       "Land Use",
-       "Taxes"
-      ],
-      "categories": [
-       "Grant or Financial Benefit",
-       "Program or Policy",
-       "Regulation"
-      ]
-     }
-    ],
-    "institutions": [
-     "Crown Investments Corporation",
-     "Energy and Resources",
-     "Environment",
-     "Executive Council",
-     "Finance",
-     "Trade and Export Development"
-    ],
-    "ministres": [
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Crown Investments Corporation"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     }
-    ],
-    "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "6557cfec-fb76-f111-8f77-bbcfb74d2e2b",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=6557cfec-fb76-f111-8f77-bbcfb74d2e2b",
    "organisation": "Canadian Centre to End Human Trafficking",
@@ -27820,181 +28044,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "27c83ce4-e447-f111-9a90-70a8a50cfd63",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=27c83ce4-e447-f111-9a90-70a8a50cfd63",
-   "organisation": "Nature Conservancy of Canada",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2026-05-05",
-   "version": "1 of 1",
-   "detail": {
-    "numero": "4950-3431-1",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-05-06",
-    "effetLe": "2026-05-05",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "NCC will engage with the Government of Saskatchewan to provide advice, input and feedback regarding regulations relating to the conservation of Canada’s natural spaces, eco-systems and species. We will advocate for policies that increase opportunities for protected areas and nature based solutions, and maximize biodiversity outcomes. We may seek government funding towards the same ends.",
-      "sujets": [
-       "Forestry",
-       "Agriculture",
-       "Economic Development",
-       "Environment",
-       "Land Use",
-       "Municipal Affairs"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Grant or Financial Benefit",
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy",
-       "Regulation"
-      ]
-     }
-    ],
-    "institutions": [
-     "Agriculture",
-     "Energy and Resources",
-     "Environment",
-     "Executive Council",
-     "Finance",
-     "First Nations, Metis and Northern Affairs",
-     "Legislative Assembly",
-     "Parks, Culture and Sport",
-     "Saskatchewan Crop Insurance Corporation",
-     "Saskatchewan Water Security Agency",
-     "Crown Investments Corporation",
-     "Trade and Export Development",
-     "Government Relations"
-    ],
-    "ministres": [
-     {
-      "nom": "Jim Reiter",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Crown Investments Corporation"
-     },
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Saskatchewan Water Corporation"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Alana Ross",
-      "institution": "Parks, Culture and Sport"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Government Relations"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "First Nations, Metis and Northern Affairs"
-     },
-     {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Dave Marit",
-      "institution": "Saskatchewan Water Security Agency"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     },
-     {
-      "nom": "Dave Marit",
-      "institution": "Agriculture"
-     },
-     {
-      "nom": "Dave Marit",
-      "institution": "Saskatchewan Crop Insurance Corporation"
-     }
-    ],
-    "deputes": [
-     "Leroy Laliberte",
-     "Darlene Rowden",
-     "Sean Wilson",
-     "Terri Bromm",
-     "Jordan McPhail",
-     "James Thorsteinson",
-     "Barret Kropf",
-     "Racquel Hilbert",
-     "Chris Beaudry",
-     "Kim Gartner",
-     "Jamie Martens",
-     "Kevin Kasun",
-     "Jacqueline Roy",
-     "Bhajan Brar",
-     "Joan Pratchler",
-     "Sally Housser",
-     "Brent Blakley",
-     "Eric Schmalz",
-     "Don McBean",
-     "Keith Jorgenson",
-     "Kim Breckner",
-     "Hugh Gordon",
-     "Brittney Senger",
-     "Darcy Warrington",
-     "Tajinder Grewal",
-     "Michael Weger",
-     "Brad Crassweller",
-     "David Chan",
-     "Megan Patterson",
-     "Kevin Weedmark",
-     "April ChiefCalf",
-     "Everett Hindley",
-     "Todd Goudy",
-     "Jeremy Cockrill",
-     "Meara Conway",
-     "Daryl Harrison",
-     "Terry Jenson",
-     "Travis Keisig",
-     "Matt Love",
-     "Tim McLeod",
-     "Betty Nippi-Albright",
-     "Erika Ritchie",
-     "Alana Ross",
-     "Aleana Young",
-     "Blaine McLeod",
-     "Noor Burki",
-     "Jared Clarke",
-     "Nathaniel Teed",
-     "Vicki Mowat",
-     "Carla Beck",
-     "Lori Carr",
-     "Ken Cheveldayoff",
-     "Jeremy Harrison",
-     "Warren Kaeding",
-     "David Marit",
-     "Scott Moe",
-     "Jim Reiter",
-     "Nicole Sarauer",
-     "Doug Steele",
-     "Trent Wotherspoon",
-     "Colleen Young"
-    ]
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "bc49a056-c653-f111-89e7-6045bd5d144b",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=bc49a056-c653-f111-89e7-6045bd5d144b",
    "organisation": "Labatt",
@@ -31322,6 +31371,116 @@
    "lu": "2026-10-06"
   },
   {
+   "id": "645dd6f5-22f3-f111-a877-c30b4e7d31ec",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=645dd6f5-22f3-f111-a877-c30b4e7d31ec",
+   "organisation": "Colliers Project Leaders Inc.",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-01-16",
+   "version": "1 of 1",
+   "detail": {
+    "numero": "5169-3542-1",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-12-10",
+    "effetLe": "2026-01-16",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Discussions concerning potential infrastructure investments and capital projects, with a focus on relevant projects, planning initiatives, development opportunities, procurement approaches, and the organization's related services, expertise, and capabilities.",
+      "sujets": [
+       "Infrastructure"
+      ],
+      "categories": [
+       "Contract"
+      ]
+     },
+     {
+      "description": "Communications regarding potential healthcare infrastructure, facility planning, redevelopment, modernization, procurement strategies, and related project opportunities, including sharing information about the organization's services, expertise, and capabilities to support future project needs and opportunities for collaboration.",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Contract"
+      ]
+     }
+    ],
+    "institutions": [
+     "SaskBuilds and Procurement",
+     "Saskatchewan Power Corporation",
+     "Health",
+     "Saskatchewan Public Safety Agency",
+     "Saskatchewan Telecommunication",
+     "Trade and Export Development",
+     "Rural and Remote Health",
+     "Highways",
+     "Crown Investments Corporation",
+     "Parks, Culture and Sport",
+     "Social Services",
+     "Legislative Assembly"
+    ],
+    "ministres": [
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Crown Investments Corporation"
+     },
+     {
+      "nom": "Lori Carr",
+      "institution": "Rural and Remote Health"
+     },
+     {
+      "nom": "Jeremy Cockrill",
+      "institution": "Health"
+     },
+     {
+      "nom": "Terry Jenson",
+      "institution": "Social Services"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Alana Ross",
+      "institution": "Parks, Culture and Sport"
+     },
+     {
+      "nom": "Mike Weger",
+      "institution": "Saskatchewan Public Safety Agency"
+     },
+     {
+      "nom": "Kim Gartner",
+      "institution": "Highways"
+     },
+     {
+      "nom": "Sean Wilson",
+      "institution": "SaskBuilds and Procurement"
+     }
+    ],
+    "deputes": [
+     "Sean Wilson",
+     "Barret Kropf",
+     "Chris Beaudry",
+     "Kim Gartner",
+     "Kevin Kasun",
+     "Michael Weger",
+     "Brad Crassweller",
+     "Kevin Weedmark",
+     "Todd Goudy",
+     "Jeremy Cockrill",
+     "Daryl Harrison",
+     "Terry Jenson",
+     "Travis Keisig",
+     "Alana Ross",
+     "Lori Carr",
+     "Jeremy Harrison",
+     "Warren Kaeding"
+    ]
+   },
+   "lu": "2026-12-15"
+  },
+  {
    "id": "97a7259c-eaf2-f011-8f9c-cd7e4fd43bba",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=97a7259c-eaf2-f011-8f9c-cd7e4fd43bba",
    "organisation": "Saskatchewan Union of Nurses",
@@ -32134,42 +32293,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "5e2334dd-eabb-f011-aa44-6045bd5ba0f1",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=5e2334dd-eabb-f011-aa44-6045bd5ba0f1",
-   "organisation": "Trudell Healthcare Solutions Inc./Trudell Solutions Sante Inc.",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2025-11-07",
-   "version": "2 of 2",
-   "detail": {
-    "numero": "4577-3255-2",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2025-11-07",
-    "effetLe": "2025-11-07",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "To provide access to valved holding chambers for patients using metered dose inhalers.",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Contract",
-       "Program or Policy"
-      ]
-     }
-    ],
-    "institutions": [
-     "Health"
-    ],
-    "ministres": [],
-    "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "401c015c-48d9-f111-87f3-972e1bf5b9d0",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=401c015c-48d9-f111-87f3-972e1bf5b9d0",
    "organisation": "Canadian Scholarship Trust Foundation",
@@ -32220,7 +32343,7 @@
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=bf096efc-4da5-f011-aa44-6045bd5ba0f1",
    "organisation": "Elmwood Residences Inc.",
    "type": "Consultant",
-   "statut": "Active",
+   "statut": "Active Non-Compliant",
    "effetLe": "2025-10-09",
    "version": "4 of 4",
    "detail": {
