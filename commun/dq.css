@@ -2201,3 +2201,9 @@ body:not(.lang-en) .en-txt, body.lang-en .fr-txt{display:none;}
 
 /* La boîte d'inscription en couleur, comme celles des villes (Martin, 22 nov. 2026). */
 #band-alertes-accueil.promo-alertes.promo-accueil{border-top:6px solid var(--gold) !important;background:color-mix(in srgb,var(--gold) 20%,var(--card,#fff)) !important}
+
+/* Le lien LinkedIn, à la fin du mot de Martin (17 déc. 2026). La couleur n'est pas fixée :
+   le lien prend celle du site, qui n'est pas la même d'un Dossier à l'autre. */
+.createur-lien{margin:18px 0 0;}
+.createur-lien a{color:inherit; font-weight:600; font-size:14px; letter-spacing:.04em; text-decoration:underline; text-underline-offset:3px; text-decoration-color:currentColor; opacity:.9;}
+.createur-lien a:hover{text-decoration-thickness:2px;}
