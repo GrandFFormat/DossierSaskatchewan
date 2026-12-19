@@ -179,6 +179,10 @@ function extraireDonnees() {
     challengeBills: valeurs.bills.map((b) => ({
       id: b.id, num: b.num, title: b.title, titleEn: b.titleEn,
       status: b.status, step: b.step, lastActivity: b.lastActivity,
+      // « En bref » : cette liste allégée nourrit la bande des plus consultés. Sans ce champ,
+      // la bande montrerait le titre officiel pendant que les cartes montrent la phrase. Le
+      // booléen dit laquelle des deux langues porte le titre officiel français.
+      enBref: b.enBref ?? null, titreFrOfficiel: b.titreFrOfficiel ?? false,
     })),
   };
   for (const [nom, valeur] of Object.entries(derives)) {
@@ -374,7 +378,14 @@ const bloc = (jeu, etiquette, items, note, filtres = false) =>
   `<div class="prerendu" data-prerendu="${jeu}">\n      <ul aria-label="${esc(etiquette)}">\n${items.map((i) => `        <li>${i}</li>`).join('\n')}\n      </ul>\n      <p class="pr-note">${note}${filtres ? SANS_JS : ''}</p>\n    </div>`;
 const MOIS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const dateEn = (iso) => { const [a, m, j] = String(iso).split('-').map(Number); return a && m && j ? `${MOIS[m - 1]} ${j}, ${a}` : ht(iso); };
-const projet = (b) => `<b>Bill ${ht(b.num)}</b> — ${ht(b.title)}${b.note ? ` <span class="pr-meta">· ${ht(b.note)}</span>` : ''}`;
+// « En bref » (19 déc. 2026) : la phrase claire prend la place du titre, ici comme sur la carte.
+// C’est le HTML SERVI, celui que les robots de recherche lisent. Ces listes sont en anglais, comme
+// le reste des pages prérendues du site.
+const projet = (b) => {
+  const court = b.enBref && b.enBref.en;
+  const tete = court ? `<span class="enbref-tag">In short · </span>${ht(court)}` : ht(b.title);
+  return `<b>Bill ${ht(b.num)}</b> — ${tete}${b.note ? ` <span class="pr-meta">· ${ht(b.note)}</span>` : ''}`;
+};
 // Même normalisation que norm() dans commun/dq.js : c'est elle qui sépare les ministres du reste
 // de l'Assemblée.
 const normNom = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[-–—']/g, ' ').replace(/\s+/g, ' ').trim();

@@ -60,6 +60,10 @@ function archiverLegislature(bills) {
 export function construirePagesProjets() {
   const modele = readFileSync(`${DOSSIER}.html`, 'utf8');
   const enDirect = JSON.parse(readFileSync('data/bills.json', 'utf8')).bills;
+  // « En bref » dans le HTML SERVI (19 déc. 2026). commun/dq.js dessine déjà la phrase claire sur
+  // ces pages, mais seulement après le chargement : le HTML que Google lit portait le titre
+  // officiel seul. Ces fiches sont en anglais, comme le reste des pages prérendues.
+  const enbref = lire('data/bills-enbref.json', {});
   const archive = archiverLegislature(enDirect);
   const resumesDe = (chemin) => { const R = lire(chemin, {}); return R.resumes || R; };
   // Les projets en direct d'abord, puis ceux des législatures archivées, chacun avec ses résumés.
@@ -112,8 +116,13 @@ export function construirePagesProjets() {
     remplacer(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">\n${ld}\n</script>`);
     // Le projet, écrit dans la page : commun/dq.js remplace le contenu de #billsList au
     // chargement, puis ouvre la carte de ce projet (openBillFromQuery lit le chemin).
+    const court = enbref[b.id] && enbref[b.id].en;
+    const tete = court
+      ? `<h2>Bill ${echapper(b.num)} — <span class="enbref-tag">In short · </span>${echapper(court)}</h2>\n`
+        + `<p class="titre-officiel-court"><b>Official title:</b> ${echapper(titre)}</p>`
+      : `<h2>Bill ${echapper(b.num)} — ${echapper(titre)}</h2>`;
     const fiche = `<article class="bill-prerendu">
-<h2>Bill ${echapper(b.num)} — ${echapper(titre)}</h2>
+${tete}
 <p>${echapper(b.noteEn || b.note || '')}${b.sponsor ? ` · Sponsor: ${echapper(b.sponsor)}` : ''}</p>
 ${executif ? `<p>${echapper(executif)}</p>` : ''}
 ${puces.length ? `<ul>${puces.map((p) => `<li>${echapper(p)}</li>`).join('')}</ul>` : ''}

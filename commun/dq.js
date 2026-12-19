@@ -2904,11 +2904,29 @@ function billCard(b, ctx){
       <div class="head">
         <a class="num" href="${adresseProjet(b, true)}" onclick="event.stopPropagation()" title="${isEn ? 'Link to this bill' : 'Lien vers ce projet'}">${billLabel}</a>
         <div class="bill-head-main">
-          <h3>${title}</h3>
+          ${(() => {
+            // « En bref » (19 déc. 2026, repris de DossierAlberta) : la phrase claire prend la
+            // place du titre sur la carte, le titre officiel passe dessous, en petit. Un projet
+            // sans phrase garde sa carte d’avant.
+            const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
+            if (!court) return `<h3>${title}</h3>`;
+            // L’Assemblée législative de la Saskatchewan publie en anglais, mais 22 lois ont
+            // aussi un titre français officiel : l’étiquette se décide projet par projet.
+            // build-frontend-data.js a déjà mis le français officiel dans b.title quand il existe,
+            // et dit lequel des deux c’est par le booléen b.titreFrOfficiel.
+            const frOff = !isEn && b.titreFrOfficiel;
+            const etiq = frOff ? 'Titre officiel :' : (isEn ? 'Official title:' : 'Titre officiel, en anglais :');
+            const off = frOff ? b.title : (b.titleEn || b.title);
+            return `<h3 class="bill-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</h3>`
+              + `<p class="titre-officiel-court"><b>${etiq}</b> ${off}</p>`;
+          })()}
           <div class="meta">${sponsorLabel} : ${b.sponsor || noSponsorLabel} · ${presentedOnLabel} ${presentedOnValue}</div>
           ${(() => {
             // Le RÉSUMÉ EXÉCUTIF (Martin, 30 sept. 2026) : ce que fait le projet, en une phrase,
             // visible sans déplier la carte. Rédigé par IA (scrapers/resumes.js), comme les puces.
+            // Avec le « En bref » en tête, ce cadre répéterait la même chose en d’autres mots.
+            // Il ne paraît donc que sur les cartes qui n’ont pas de phrase.
+            if (b.enBref && (isEn ? b.enBref.en : b.enBref.fr)) return '';
             const r = isEn ? b.resumeExecutifEn : b.resumeExecutif;
             return r ? `<p class="bill-resume-executif">${String(r).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))}</p>` : '';
           })()}
@@ -3773,7 +3791,15 @@ async function renderChallenged(){
           <span class="ch-num">${numLabel}</span>
           <span class="ch-badge">${flames} ${fmt(cnt)}</span>
         </div>
-        <div class="ch-title">${title}</div>
+        ${(() => {
+          // « En bref » dans la bande : même phrase, carte plus étroite. Trois lignes au plus.
+          const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
+          if (!court) return `<div class="ch-title">${title}</div>`;
+          const frOff = !isEn && b.titreFrOfficiel;
+          const etiq = frOff ? 'Titre officiel :' : (isEn ? 'Official title:' : 'Titre officiel, en anglais :');
+          return `<div class="ch-title ch-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</div>`
+            + `<div class="titre-officiel-court"><b>${etiq}</b> ${frOff ? b.title : (b.titleEn || b.title)}</div>`;
+        })()}
         ${petition}
         <div class="ch-stage">${stageLabel}</div>
         ${demandBtn}

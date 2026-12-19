@@ -53,6 +53,10 @@ const SCRAPERS = [
   // (data/resumes.json) évite de repayer. « soft » : sans clé ou si l'API est en panne, le reste
   // du site se met à jour quand même, et la carte dit simplement « résumé non disponible ».
   ['Résumés IA des projets de loi (Claude Sonnet 5)', ['scrapers/resumes.js'], { soft: true }],
+  // « En bref » (19 déc. 2026) : la phrase claire qui remplace le titre officiel sur la carte.
+  // Après les résumés, puisqu’elle en est le récap, et en doux : une panne du modèle ne doit pas
+  // empêcher la publication du reste. Un projet qui a déjà sa phrase n’est pas refait.
+  ['« En bref » des projets qui n’en ont pas', ['scrapers/sk-enbref.js'], { soft: true }],
   // Le registre des lobbyistes (accord écrit du registraire, 6 oct. 2026) : la liste active, puis
   // SEULEMENT les fiches nouvelles ou changées, à 10 secondes d'intervalle (son robots.txt). Au
   // plus 60 fiches par passage (10 minutes) : le workflow en a 30. « soft » : si le registre ne

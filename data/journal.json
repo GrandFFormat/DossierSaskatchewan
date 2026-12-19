@@ -1,314 +1,326 @@
-[{"date":"2026-12-17","volet":"site","fr":{"titre":"Le profil LinkedIn de Martin, à la fin de son mot","texte":"Le mot de Martin, sur cette page, se termine maintenant par un lien vers son profil LinkedIn. Son âge sort de sa bulle de présentation : il vieillissait tout seul chaque année."},"en":{"titre":"Martin's LinkedIn, at the end of his note","texte":"Martin's note on this page now ends with a link to his LinkedIn profile. His age is gone from the introduction: it aged on its own every year."}},
-  {
-    "date": "2026-12-14",
-    "volet": "assemblee",
-    "fr": {
-      "titre": "Loi + : les nouvelles lois de 2026, mois par mois",
-      "texte": "Un nouvel onglet, Loi +, résume en quelques phrases chaque loi sanctionnée depuis janvier 2026, mois par mois. Chaque boîte dit ce qui s’applique déjà et ce qui reste à venir, avec un lien vers le texte officiel. Pour commencer : 38 lois."
-    },
-    "en": {
-      "titre": "Law +: 2026’s new laws, month by month",
-      "texte": "A new tab, Law +, sums up in a few sentences every law given Royal Assent since January 2026, month by month. Each box says what already applies and what is still to come, with a link to the official text. To start: 38 laws."
-    }
-  },
-  {
-    "date": "2026-11-20",
-    "volet": "assemblee",
-    "fr": {
-      "titre": "Dernières motions",
-      "texte": "À l’accueil, « Dernières motions » remplace « Quoi de neuf » : les motions mises aux voix, avec leur texte, le résultat publié par l’Assemblée et le décompte. Cinq à la fois, puis « 5 de plus »."
-    },
-    "en": {
-      "titre": "Latest motions",
-      "texte": "On the home page, “Latest motions” replaces “What’s new”: motions put to a recorded vote, with their text, the result published by the Assembly and the count. Five at a time, then “5 more”."
-    }
-  },
-  {
-    "date": "2026-11-13",
-    "volet": "site",
-    "fr": {
-      "titre": "Image de partage",
-      "texte": "Un lien vers le site partagé sur Facebook montre l’image de partage en entier, refaite au format de 1200 × 630 pixels, sans rien de rogné sur les côtés."
-    },
-    "en": {
-      "titre": "Sharing image",
-      "texte": "A link to the site shared on Facebook now shows the full sharing image, redone at 1200 × 630 pixels, with nothing cropped on the sides."
-    }
-  },
-  {
-    "date": "2026-11-12",
-    "volet": "assemblee",
-    "fr": {
-      "titre": "Fiche de la cheffe de l’opposition",
-      "texte": "Carla Beck a sa fiche, avec ses réseaux sociaux officiels, et passe en tête de son parti dans la liste des député·e·s. La fiche de Scott Moe mentionne qu’il dirige le Saskatchewan Party."
-    },
-    "en": {
-      "titre": "Opposition leader’s page",
-      "texte": "Carla Beck now has her own page, with her official social media, and comes first in her party in the list of MLAs. Scott Moe’s page notes that he leads the Saskatchewan Party."
-    }
-  },
-  {
-    "date": "2026-11-11",
-    "volet": "assemblee",
-    "fr": {
-      "titre": "Réseaux sociaux des ministres",
-      "texte": "Les fiches de 13 ministres sur 18 affichent leurs comptes Facebook, X, Instagram ou YouTube, relevés sur les pages du caucus du Saskatchewan Party ou sur leur site de circonscription."
-    },
-    "en": {
-      "titre": "Ministers on social media",
-      "texte": "The pages of 13 of the 18 ministers now show their Facebook, X, Instagram or YouTube accounts, taken from the Saskatchewan Party caucus pages or their constituency website."
-    }
-  },
-  {
-    "date": "2026-11-11",
-    "volet": "assemblee",
-    "fr": {
-      "titre": "Une fiche par ministre",
-      "texte": "Chacun des 18 membres du Conseil exécutif a sa page : fonctions, parti, circonscription, projets de loi parrainés et présence aux votes. Le nom sur la page Ministres y mène."
-    },
-    "en": {
-      "titre": "A page for each minister",
-      "texte": "Each of the 18 Executive Council members has a page: roles, party, riding, bills sponsored and voting attendance. The name on the Ministers page leads to it."
-    }
-  },
-  {
-    "date": "2026-11-10",
-    "volet": "site",
-    "fr": {
-      "titre": "Bouton de don retiré",
-      "texte": "Le bouton « Offre-moi un café » ne paraît plus sous les projets de loi ni au pied des pages."
-    },
-    "en": {
-      "titre": "Donation button removed",
-      "texte": "The “Buy me a coffee” button no longer appears under bills or in the page footer."
-    }
-  },
-  {
-    "date": "2026-11-07",
-    "volet": "site",
-    "fr": {
-      "titre": "Les lois touchées par chaque projet",
-      "texte": "Sous le résumé d’un projet qui modifie ou abroge au moins deux lois ou règlements, une case dépliable « Lois et règlements touchés » en donne la liste, lue dans le texte déposé en première lecture. Les titres restent en anglais : la Saskatchewan ne publie pas ses lois en français."
-    },
-    "en": {
-      "titre": "Laws affected by each bill",
-      "texte": "Under the summary of a bill that amends or repeals at least two laws or regulations, a fold-out “Laws and regulations affected” box lists them, as read in the bill introduced at first reading."
-    }
-  },
-  {
-    "date": "2026-11-07",
-    "volet": "site",
-    "fr": {
-      "titre": "Les lois adoptées sans vote nominal l’expliquent",
-      "texte": "Sous une loi sanctionnée sans vote nom par nom, la case « Qui a voté pour ou contre » explique maintenant l’adoption de vive voix et mène au projet sur le site de l’Assemblée. Huit projets ont leurs votes nominaux, nom par nom."
-    },
-    "en": {
-      "titre": "Laws passed without a recorded division now say so",
-      "texte": "Under a law that received Royal Assent without a recorded division, the “Who voted for or against” box now explains the voice vote and links to the bill on the Assembly’s website. Eight bills have their recorded divisions, name by name."
-    }
-  },
-  {
-    "date": "2026-11-03",
-    "volet": "site",
-    "fr": {
-      "titre": "Partage aux couleurs des réseaux sous chaque projet de loi",
-      "texte": "Sous un projet de loi ouvert, des boutons partagent le lien sur X, Facebook, LinkedIn, Reddit, Threads ou Bluesky, ou le copient. Un bouton café permet d’appuyer le site. À l’ouverture, la page amène le titre du projet en haut de l’écran."
-    },
-    "en": {
-      "titre": "Share buttons in each network’s colours under every bill",
-      "texte": "Under an open bill, buttons share its link on X, Facebook, LinkedIn, Reddit, Threads or Bluesky, or copy it. A coffee button lets you support the site. When a bill opens, the page brings its title to the top of the screen."
-    }
-  },
-  {
-    "date": "2026-10-30",
-    "volet": "site",
-    "fr": {
-      "titre": "L’onglet Votes quitte la barre du haut",
-      "texte": "Les votes se lisent maintenant dans la carte de chaque projet de loi. La liste complète des votes nominaux, motions comprises, reste accessible depuis le pied de page et la page des projets de loi."
-    },
-    "en": {
-      "titre": "The Votes tab leaves the top bar",
-      "texte": "Votes are now read in each bill’s card. The full list of recorded votes, motions included, is still linked from the footer and the bills page."
-    }
-  },
-  {
-    "date": "2026-10-30",
-    "volet": "site",
-    "fr": {
-      "titre": "Les votes dans la carte de chaque projet de loi",
-      "texte": "Sous le résumé d’un projet de loi, la case « Qui a voté pour ou contre » montre chaque vote nominal sur ce projet, du plus ancien au plus récent, avec le décompte du dernier vote dans son titre. Les noms s’affichent à l’ouverture, avec ✉ pour écrire à chaque député·e."
-    },
-    "en": {
-      "titre": "Votes inside each bill’s card",
-      "texte": "Under a bill’s summary, the “Who voted for or against” box shows every recorded division on that bill, oldest first, with the latest tally in its title. Names appear when you open it, with ✉ to write to each MLA."
-    }
-  },
-  {
-    "date": "2026-10-30",
-    "volet": "site",
-    "fr": {
-      "titre": "Nouvel onglet Archives",
-      "texte": "Les projets de loi, leurs résumés et les votes nominatifs de chaque législature sont gardés tels quels. À l’ouverture de la 31e législature, la 30e aura sa carte dans l’onglet Archives, avec ses projets de loi et ses votes. Les projets parrainés d’une législature terminée mènent à leur liste."
-    },
-    "en": {
-      "titre": "New Archives tab",
-      "texte": "Each legislature’s bills, summaries and recorded votes are kept as they stand. When the 31st Legislature opens, the 30th will get its own card in the Archives tab, with its bills and its votes. Bills sponsored in a past legislature link to their list."
-    }
-  },
-  {
-    "date": "2026-10-30",
-    "volet": "site",
-    "fr": {
-      "titre": "Élu·e·s : présence et projets de loi par législature",
-      "texte": "Les fiches des ministres et des député·e·s montrent la 30e législature à part : présence aux votes nominatifs, projets de loi parrainés. Le nombre de projets mène à la liste de ces projets. La présence de chaque législature est désormais gardée ; les prochaines s’afficheront à côté, en gris."
-    },
-    "en": {
-      "titre": "MLAs: attendance and bills by legislature",
-      "texte": "Minister and MLA cards now show the 30th Legislature on its own: recorded-vote attendance and bills sponsored. The bill count links to the list of those bills. Attendance is now kept for each legislature; later ones will appear alongside, in grey."
-    }
-  },
-  {
-    "date": "2026-10-30",
-    "volet": "site",
-    "fr": {
-      "titre": "Élu·e·s : partager une fiche, voir sa page Wikipédia",
-      "texte": "Chaque fiche de député·e et de ministre porte deux boutons. Le premier copie d’un clic un court résumé (rôle, circonscription, parti, présence aux votes nominatifs, projets de loi parrainés) avec un lien qui rouvre la fiche. Le « W » mène à la page Wikipédia de la personne quand une page sûre existe."
-    },
-    "en": {
-      "titre": "MLAs: share a profile, open its Wikipedia page",
-      "texte": "Every MLA and minister card has two buttons. The first copies in one click a short summary (role, riding, party, recorded-vote attendance, bills sponsored) with a link that reopens the profile. The “W” opens the person’s Wikipedia page when a reliable one exists."
-    }
-  },
-  {
-    "date": "2026-10-10",
-    "volet": "site",
-    "fr": {
-      "titre": "Le site cherche un repreneur",
-      "texte": "Ce site pourrait fermer : l’achalandage est faible et son auteur se concentre sur le Québec. Il est offert à qui veut le reprendre ; il resterait relié aux autres sites provinciaux par dossiercanada.ca. Coût : environ 30 $ par mois pour un abonnement Claude. Écrire à info@dossierquebec.ca."
-    },
-    "en": {
-      "titre": "The site is looking for someone to take it over",
-      "texte": "This site may shut down: traffic is low and its author is focusing on Québec. It is offered to anyone who wants to take it over; it would stay linked to the other provincial sites through dossiercanada.ca. Cost: about $30 a month for a Claude subscription. Email info@dossierquebec.ca."
-    }
-  },
-  {
-    "date": "2026-10-06",
-    "volet": "site",
-    "fr": {
-      "titre": "Le site expliqué aux assistants IA",
-      "texte": "Nouveau fichier dossiersaskatchewan.ca/llms.txt : il présente le site aux assistants comme ChatGPT, Claude ou Perplexity, avec nos mots. Il leur dit que le site est non officiel, d’où viennent les données, que rien n’est inventé ni tiré des médias, et qu’il faut citer la source officielle avec DossierSaskatchewan. Rien ne garantit qu’un assistant le lise."
-    },
-    "en": {
-      "titre": "The site explained to AI assistants",
-      "texte": "New file dossiersaskatchewan.ca/llms.txt: it introduces the site to assistants such as ChatGPT, Claude or Perplexity, in our own words. It tells them the site is unofficial, where the data comes from, that nothing is invented or taken from the news media, and that the official source should be cited together with DossierSaskatchewan. Nothing guarantees an assistant will read it."
-    }
-  },
-  {
-    "date": "2026-10-06",
-    "volet": "assemblee",
-    "fr": {
-      "titre": "Le registre des lobbyistes, lisible",
-      "texte": "Nouvelle page Lobbying : les 326 inscriptions actives du registre des lobbyistes de la Saskatchewan, avec ce que chaque organisation demande, sur quels sujets, et auprès de quels ministères et ministres. Lu avec l’accord du bureau du registraire, qui n’appuie pas ce site pour autant. Chaque carte donne la date de lecture et le lien vers la fiche officielle ; le texte du registre est montré tel quel."
-    },
-    "en": {
-      "titre": "The Lobbyist Registry, made readable",
-      "texte": "New Lobbying page: the 326 active registrations in the Saskatchewan Lobbyist Registry, with what each organization is lobbying about, on which subjects, and which ministries and ministers it targets. Read with the agreement of the Office of the Registrar, which does not endorse this site. Every card shows the retrieval date and a link to the official entry; registry text is shown exactly as published."
-    }
-  },
-  {
-    "date": "2026-10-05",
-    "volet": "site",
-    "fr": {
-      "titre": "Les règles du site, sur une page",
-      "texte": "Les règles de sources de DossierSaskatchewan sont maintenant réunies sur une page, dossiersaskatchewan.ca/regles : jamais de donnée inventée, sources primaires seulement, aucun média, promesses citées mot pour mot, aucun verdict. Le lien « Les règles » est au bas de chaque page, à côté de Facebook."
-    },
-    "en": {
-      "titre": "The site’s rules, on one page",
-      "texte": "DossierSaskatchewan’s sourcing rules are now gathered on one page, dossiersaskatchewan.ca/regles: no invented data, primary sources only, no news media, promises quoted word for word, no verdict. The “The rules” link is at the bottom of every page, next to Facebook."
-    }
-  },
-  {
-    "date": "2026-10-02",
-    "volet": "assemblee",
-    "fr": {
-      "titre": "Une page par projet de loi",
-      "texte": "Chaque projet de loi a maintenant sa propre adresse, par exemple dossiersaskatchewan.ca/projets-de-loi/24-30 (projet 24, 30e législature). C’est l’adresse à partager : elle ouvre directement le projet, avec son résumé. Le numéro sur chaque carte y mène, et les moteurs de recherche peuvent maintenant trouver chaque projet."
-    },
-    "en": {
-      "titre": "One page per bill",
-      "texte": "Every bill now has its own address, for example dossiersaskatchewan.ca/projets-de-loi/24-30 (Bill 24, 30th Legislature). It is the address to share: it opens the bill directly, with its summary. The number on each card leads there, and search engines can now find every bill."
-    }
-  },
-  {
-    "date": "2026-10-01",
-    "volet": "site",
-    "fr": {
-      "titre": "Statistiques de visite, avec votre accord",
-      "texte": "Le site compte ses visites avec Google Analytics, mais seulement si vous l’acceptez : une bannière vous le demande à la première visite, et « Refuser » ne change rien d’autre. Vous pouvez changer d’avis avec le lien « Témoins » au bas de chaque page."
-    },
-    "en": {
-      "titre": "Visit statistics, with your consent",
-      "texte": "The site counts its visits with Google Analytics, but only if you agree: a banner asks you on your first visit, and “Decline” changes nothing else. You can change your mind with the “Cookies” link at the bottom of every page."
-    }
-  },
-  {
-    "date": "2026-10-01",
-    "volet": "site",
-    "fr": {
-      "titre": "DossierSaskatchewan sur Facebook",
-      "texte": "Le site a maintenant sa page Facebook, facebook.com/dossiersaskatchewan, pour suivre les nouveaux projets de loi et les votes. Le lien est au bas de chaque page."
-    },
-    "en": {
-      "titre": "DossierSaskatchewan on Facebook",
-      "texte": "The site now has its own Facebook page, facebook.com/dossiersaskatchewan, to follow new bills and votes. The link is at the bottom of every page."
-    }
-  },
-  {
-    "date": "2026-10-01",
-    "volet": "site",
-    "fr": {
-      "titre": "DossierSaskatchewan est en ligne",
-      "texte": "Le site ouvre sur dossiersaskatchewan.ca. Il suit l'Assemblée législative de la Saskatchewan : les 61 député·e·s, les 18 ministres, les 88 projets de loi de la 30e législature et les 34 votes nominatifs, lus dans les documents officiels de l'Assemblée et mis à jour automatiquement deux fois par jour."
-    },
-    "en": {
-      "titre": "DossierSaskatchewan is live",
-      "texte": "The site opens at dossiersaskatchewan.ca. It follows Saskatchewan's Legislative Assembly: the 61 MLAs, the 18 ministers, the 88 bills of the 30th Legislature and the 34 recorded divisions, read from the Assembly's official documents and updated automatically twice a day."
-    }
-  },
-  {
-    "date": "2026-10-01",
-    "volet": "assemblee",
-    "fr": {
-      "titre": "Promesses : ce que l’Assemblée en a fait",
-      "texte": "Les 12 engagements de la plateforme 2024 du Saskatchewan Party, au pouvoir avec la majorité, sont cités mot pour mot. Chacun est placé à côté des projets de loi qui le mettent en œuvre, avec la phrase des notes explicatives officielles qui le montre : 8 sont dans une loi sanctionnée, 1 en partie, 3 sans projet de loi."
-    },
-    "en": {
-      "titre": "Promises: what the Assembly did with them",
-      "texte": "The 12 commitments of the Saskatchewan Party's 2024 platform, the majority government, are quoted word for word. Each sits next to the bills that carry it out, with the sentence from the official explanatory notes that shows it: 8 are in an assented law, 1 partly, 3 have no bill."
-    }
-  },
-  {
-    "date": "2026-10-01",
-    "volet": "assemblee",
-    "fr": {
-      "titre": "Un résumé en clair pour chaque projet de loi",
-      "texte": "Chaque projet de loi a son résumé en une phrase et ses points clés, en français et en anglais, écrits par l'IA à partir du texte officiel. Le texte complet reste à un clic sur legassembly.sk.ca."
-    },
-    "en": {
-      "titre": "A plain-language summary for every bill",
-      "texte": "Every bill has a one-sentence summary and its key points, in English and French, written by AI from the official text. The full text is always one click away on legassembly.sk.ca."
-    }
-  },
-  {
-    "date": "2026-10-01",
-    "volet": "site",
-    "fr": {
-      "titre": "Thème sombre",
-      "texte": "Le bouton lune de l'en-tête fait passer tout le site en thème sombre. Toutes les pages ont été vérifiées pour qu'aucun texte ne devienne illisible."
-    },
-    "en": {
-      "titre": "Dark theme",
-      "texte": "The moon button in the header switches the whole site to a dark theme. Every page was checked so that no text becomes unreadable."
-    }
-  }
-]
+[
+  {
+    "date": "2026-12-17",
+    "volet": "site",
+    "fr": {
+      "titre": "Le profil LinkedIn de Martin, à la fin de son mot",
+      "texte": "Le mot de Martin, sur cette page, se termine maintenant par un lien vers son profil LinkedIn. Son âge sort de sa bulle de présentation : il vieillissait tout seul chaque année."
+    },
+    "en": {
+      "titre": "Martin's LinkedIn, at the end of his note",
+      "texte": "Martin's note on this page now ends with a link to his LinkedIn profile. His age is gone from the introduction: it aged on its own every year."
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "volet": "assemblee",
+    "fr": {
+      "titre": "Loi + : les nouvelles lois de 2026, mois par mois",
+      "texte": "Un nouvel onglet, Loi +, résume en quelques phrases chaque loi sanctionnée depuis janvier 2026, mois par mois. Chaque boîte dit ce qui s’applique déjà et ce qui reste à venir, avec un lien vers le texte officiel. Pour commencer : 38 lois."
+    },
+    "en": {
+      "titre": "Law +: 2026’s new laws, month by month",
+      "texte": "A new tab, Law +, sums up in a few sentences every law given Royal Assent since January 2026, month by month. Each box says what already applies and what is still to come, with a link to the official text. To start: 38 laws."
+    }
+  },
+  {
+    "date": "2026-11-20",
+    "volet": "assemblee",
+    "fr": {
+      "titre": "Dernières motions",
+      "texte": "À l’accueil, « Dernières motions » remplace « Quoi de neuf » : les motions mises aux voix, avec leur texte, le résultat publié par l’Assemblée et le décompte. Cinq à la fois, puis « 5 de plus »."
+    },
+    "en": {
+      "titre": "Latest motions",
+      "texte": "On the home page, “Latest motions” replaces “What’s new”: motions put to a recorded vote, with their text, the result published by the Assembly and the count. Five at a time, then “5 more”."
+    }
+  },
+  {
+    "date": "2026-11-13",
+    "volet": "site",
+    "fr": {
+      "titre": "Image de partage",
+      "texte": "Un lien vers le site partagé sur Facebook montre l’image de partage en entier, refaite au format de 1200 × 630 pixels, sans rien de rogné sur les côtés."
+    },
+    "en": {
+      "titre": "Sharing image",
+      "texte": "A link to the site shared on Facebook now shows the full sharing image, redone at 1200 × 630 pixels, with nothing cropped on the sides."
+    }
+  },
+  {
+    "date": "2026-11-12",
+    "volet": "assemblee",
+    "fr": {
+      "titre": "Fiche de la cheffe de l’opposition",
+      "texte": "Carla Beck a sa fiche, avec ses réseaux sociaux officiels, et passe en tête de son parti dans la liste des député·e·s. La fiche de Scott Moe mentionne qu’il dirige le Saskatchewan Party."
+    },
+    "en": {
+      "titre": "Opposition leader’s page",
+      "texte": "Carla Beck now has her own page, with her official social media, and comes first in her party in the list of MLAs. Scott Moe’s page notes that he leads the Saskatchewan Party."
+    }
+  },
+  {
+    "date": "2026-11-11",
+    "volet": "assemblee",
+    "fr": {
+      "titre": "Réseaux sociaux des ministres",
+      "texte": "Les fiches de 13 ministres sur 18 affichent leurs comptes Facebook, X, Instagram ou YouTube, relevés sur les pages du caucus du Saskatchewan Party ou sur leur site de circonscription."
+    },
+    "en": {
+      "titre": "Ministers on social media",
+      "texte": "The pages of 13 of the 18 ministers now show their Facebook, X, Instagram or YouTube accounts, taken from the Saskatchewan Party caucus pages or their constituency website."
+    }
+  },
+  {
+    "date": "2026-11-11",
+    "volet": "assemblee",
+    "fr": {
+      "titre": "Une fiche par ministre",
+      "texte": "Chacun des 18 membres du Conseil exécutif a sa page : fonctions, parti, circonscription, projets de loi parrainés et présence aux votes. Le nom sur la page Ministres y mène."
+    },
+    "en": {
+      "titre": "A page for each minister",
+      "texte": "Each of the 18 Executive Council members has a page: roles, party, riding, bills sponsored and voting attendance. The name on the Ministers page leads to it."
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "volet": "site",
+    "fr": {
+      "titre": "Bouton de don retiré",
+      "texte": "Le bouton « Offre-moi un café » ne paraît plus sous les projets de loi ni au pied des pages."
+    },
+    "en": {
+      "titre": "Donation button removed",
+      "texte": "The “Buy me a coffee” button no longer appears under bills or in the page footer."
+    }
+  },
+  {
+    "date": "2026-11-07",
+    "volet": "site",
+    "fr": {
+      "titre": "Les lois touchées par chaque projet",
+      "texte": "Sous le résumé d’un projet qui modifie ou abroge au moins deux lois ou règlements, une case dépliable « Lois et règlements touchés » en donne la liste, lue dans le texte déposé en première lecture. Les titres restent en anglais : la Saskatchewan ne publie pas ses lois en français."
+    },
+    "en": {
+      "titre": "Laws affected by each bill",
+      "texte": "Under the summary of a bill that amends or repeals at least two laws or regulations, a fold-out “Laws and regulations affected” box lists them, as read in the bill introduced at first reading."
+    }
+  },
+  {
+    "date": "2026-11-07",
+    "volet": "site",
+    "fr": {
+      "titre": "Les lois adoptées sans vote nominal l’expliquent",
+      "texte": "Sous une loi sanctionnée sans vote nom par nom, la case « Qui a voté pour ou contre » explique maintenant l’adoption de vive voix et mène au projet sur le site de l’Assemblée. Huit projets ont leurs votes nominaux, nom par nom."
+    },
+    "en": {
+      "titre": "Laws passed without a recorded division now say so",
+      "texte": "Under a law that received Royal Assent without a recorded division, the “Who voted for or against” box now explains the voice vote and links to the bill on the Assembly’s website. Eight bills have their recorded divisions, name by name."
+    }
+  },
+  {
+    "date": "2026-11-03",
+    "volet": "site",
+    "fr": {
+      "titre": "Partage aux couleurs des réseaux sous chaque projet de loi",
+      "texte": "Sous un projet de loi ouvert, des boutons partagent le lien sur X, Facebook, LinkedIn, Reddit, Threads ou Bluesky, ou le copient. Un bouton café permet d’appuyer le site. À l’ouverture, la page amène le titre du projet en haut de l’écran."
+    },
+    "en": {
+      "titre": "Share buttons in each network’s colours under every bill",
+      "texte": "Under an open bill, buttons share its link on X, Facebook, LinkedIn, Reddit, Threads or Bluesky, or copy it. A coffee button lets you support the site. When a bill opens, the page brings its title to the top of the screen."
+    }
+  },
+  {
+    "date": "2026-10-30",
+    "volet": "site",
+    "fr": {
+      "titre": "L’onglet Votes quitte la barre du haut",
+      "texte": "Les votes se lisent maintenant dans la carte de chaque projet de loi. La liste complète des votes nominaux, motions comprises, reste accessible depuis le pied de page et la page des projets de loi."
+    },
+    "en": {
+      "titre": "The Votes tab leaves the top bar",
+      "texte": "Votes are now read in each bill’s card. The full list of recorded votes, motions included, is still linked from the footer and the bills page."
+    }
+  },
+  {
+    "date": "2026-10-30",
+    "volet": "site",
+    "fr": {
+      "titre": "Les votes dans la carte de chaque projet de loi",
+      "texte": "Sous le résumé d’un projet de loi, la case « Qui a voté pour ou contre » montre chaque vote nominal sur ce projet, du plus ancien au plus récent, avec le décompte du dernier vote dans son titre. Les noms s’affichent à l’ouverture, avec ✉ pour écrire à chaque député·e."
+    },
+    "en": {
+      "titre": "Votes inside each bill’s card",
+      "texte": "Under a bill’s summary, the “Who voted for or against” box shows every recorded division on that bill, oldest first, with the latest tally in its title. Names appear when you open it, with ✉ to write to each MLA."
+    }
+  },
+  {
+    "date": "2026-10-30",
+    "volet": "site",
+    "fr": {
+      "titre": "Nouvel onglet Archives",
+      "texte": "Les projets de loi, leurs résumés et les votes nominatifs de chaque législature sont gardés tels quels. À l’ouverture de la 31e législature, la 30e aura sa carte dans l’onglet Archives, avec ses projets de loi et ses votes. Les projets parrainés d’une législature terminée mènent à leur liste."
+    },
+    "en": {
+      "titre": "New Archives tab",
+      "texte": "Each legislature’s bills, summaries and recorded votes are kept as they stand. When the 31st Legislature opens, the 30th will get its own card in the Archives tab, with its bills and its votes. Bills sponsored in a past legislature link to their list."
+    }
+  },
+  {
+    "date": "2026-10-30",
+    "volet": "site",
+    "fr": {
+      "titre": "Élu·e·s : présence et projets de loi par législature",
+      "texte": "Les fiches des ministres et des député·e·s montrent la 30e législature à part : présence aux votes nominatifs, projets de loi parrainés. Le nombre de projets mène à la liste de ces projets. La présence de chaque législature est désormais gardée ; les prochaines s’afficheront à côté, en gris."
+    },
+    "en": {
+      "titre": "MLAs: attendance and bills by legislature",
+      "texte": "Minister and MLA cards now show the 30th Legislature on its own: recorded-vote attendance and bills sponsored. The bill count links to the list of those bills. Attendance is now kept for each legislature; later ones will appear alongside, in grey."
+    }
+  },
+  {
+    "date": "2026-10-30",
+    "volet": "site",
+    "fr": {
+      "titre": "Élu·e·s : partager une fiche, voir sa page Wikipédia",
+      "texte": "Chaque fiche de député·e et de ministre porte deux boutons. Le premier copie d’un clic un court résumé (rôle, circonscription, parti, présence aux votes nominatifs, projets de loi parrainés) avec un lien qui rouvre la fiche. Le « W » mène à la page Wikipédia de la personne quand une page sûre existe."
+    },
+    "en": {
+      "titre": "MLAs: share a profile, open its Wikipedia page",
+      "texte": "Every MLA and minister card has two buttons. The first copies in one click a short summary (role, riding, party, recorded-vote attendance, bills sponsored) with a link that reopens the profile. The “W” opens the person’s Wikipedia page when a reliable one exists."
+    }
+  },
+  {
+    "date": "2026-10-10",
+    "volet": "site",
+    "fr": {
+      "titre": "Le site cherche un repreneur",
+      "texte": "Ce site pourrait fermer : l’achalandage est faible et son auteur se concentre sur le Québec. Il est offert à qui veut le reprendre ; il resterait relié aux autres sites provinciaux par dossiercanada.ca. Coût : environ 30 $ par mois pour un abonnement Claude. Écrire à info@dossierquebec.ca."
+    },
+    "en": {
+      "titre": "The site is looking for someone to take it over",
+      "texte": "This site may shut down: traffic is low and its author is focusing on Québec. It is offered to anyone who wants to take it over; it would stay linked to the other provincial sites through dossiercanada.ca. Cost: about $30 a month for a Claude subscription. Email info@dossierquebec.ca."
+    }
+  },
+  {
+    "date": "2026-10-06",
+    "volet": "site",
+    "fr": {
+      "titre": "Le site expliqué aux assistants IA",
+      "texte": "Nouveau fichier dossiersaskatchewan.ca/llms.txt : il présente le site aux assistants comme ChatGPT, Claude ou Perplexity, avec nos mots. Il leur dit que le site est non officiel, d’où viennent les données, que rien n’est inventé ni tiré des médias, et qu’il faut citer la source officielle avec DossierSaskatchewan. Rien ne garantit qu’un assistant le lise."
+    },
+    "en": {
+      "titre": "The site explained to AI assistants",
+      "texte": "New file dossiersaskatchewan.ca/llms.txt: it introduces the site to assistants such as ChatGPT, Claude or Perplexity, in our own words. It tells them the site is unofficial, where the data comes from, that nothing is invented or taken from the news media, and that the official source should be cited together with DossierSaskatchewan. Nothing guarantees an assistant will read it."
+    }
+  },
+  {
+    "date": "2026-10-06",
+    "volet": "assemblee",
+    "fr": {
+      "titre": "Le registre des lobbyistes, lisible",
+      "texte": "Nouvelle page Lobbying : les 326 inscriptions actives du registre des lobbyistes de la Saskatchewan, avec ce que chaque organisation demande, sur quels sujets, et auprès de quels ministères et ministres. Lu avec l’accord du bureau du registraire, qui n’appuie pas ce site pour autant. Chaque carte donne la date de lecture et le lien vers la fiche officielle ; le texte du registre est montré tel quel."
+    },
+    "en": {
+      "titre": "The Lobbyist Registry, made readable",
+      "texte": "New Lobbying page: the 326 active registrations in the Saskatchewan Lobbyist Registry, with what each organization is lobbying about, on which subjects, and which ministries and ministers it targets. Read with the agreement of the Office of the Registrar, which does not endorse this site. Every card shows the retrieval date and a link to the official entry; registry text is shown exactly as published."
+    }
+  },
+  {
+    "date": "2026-10-05",
+    "volet": "site",
+    "fr": {
+      "titre": "Les règles du site, sur une page",
+      "texte": "Les règles de sources de DossierSaskatchewan sont maintenant réunies sur une page, dossiersaskatchewan.ca/regles : jamais de donnée inventée, sources primaires seulement, aucun média, promesses citées mot pour mot, aucun verdict. Le lien « Les règles » est au bas de chaque page, à côté de Facebook."
+    },
+    "en": {
+      "titre": "The site’s rules, on one page",
+      "texte": "DossierSaskatchewan’s sourcing rules are now gathered on one page, dossiersaskatchewan.ca/regles: no invented data, primary sources only, no news media, promises quoted word for word, no verdict. The “The rules” link is at the bottom of every page, next to Facebook."
+    }
+  },
+  {
+    "date": "2026-10-02",
+    "volet": "assemblee",
+    "fr": {
+      "titre": "Une page par projet de loi",
+      "texte": "Chaque projet de loi a maintenant sa propre adresse, par exemple dossiersaskatchewan.ca/projets-de-loi/24-30 (projet 24, 30e législature). C’est l’adresse à partager : elle ouvre directement le projet, avec son résumé. Le numéro sur chaque carte y mène, et les moteurs de recherche peuvent maintenant trouver chaque projet."
+    },
+    "en": {
+      "titre": "One page per bill",
+      "texte": "Every bill now has its own address, for example dossiersaskatchewan.ca/projets-de-loi/24-30 (Bill 24, 30th Legislature). It is the address to share: it opens the bill directly, with its summary. The number on each card leads there, and search engines can now find every bill."
+    }
+  },
+  {
+    "date": "2026-10-01",
+    "volet": "site",
+    "fr": {
+      "titre": "Statistiques de visite, avec votre accord",
+      "texte": "Le site compte ses visites avec Google Analytics, mais seulement si vous l’acceptez : une bannière vous le demande à la première visite, et « Refuser » ne change rien d’autre. Vous pouvez changer d’avis avec le lien « Témoins » au bas de chaque page."
+    },
+    "en": {
+      "titre": "Visit statistics, with your consent",
+      "texte": "The site counts its visits with Google Analytics, but only if you agree: a banner asks you on your first visit, and “Decline” changes nothing else. You can change your mind with the “Cookies” link at the bottom of every page."
+    }
+  },
+  {
+    "date": "2026-10-01",
+    "volet": "site",
+    "fr": {
+      "titre": "DossierSaskatchewan sur Facebook",
+      "texte": "Le site a maintenant sa page Facebook, facebook.com/dossiersaskatchewan, pour suivre les nouveaux projets de loi et les votes. Le lien est au bas de chaque page."
+    },
+    "en": {
+      "titre": "DossierSaskatchewan on Facebook",
+      "texte": "The site now has its own Facebook page, facebook.com/dossiersaskatchewan, to follow new bills and votes. The link is at the bottom of every page."
+    }
+  },
+  {
+    "date": "2026-10-01",
+    "volet": "site",
+    "fr": {
+      "titre": "DossierSaskatchewan est en ligne",
+      "texte": "Le site ouvre sur dossiersaskatchewan.ca. Il suit l'Assemblée législative de la Saskatchewan : les 61 député·e·s, les 18 ministres, les 88 projets de loi de la 30e législature et les 34 votes nominatifs, lus dans les documents officiels de l'Assemblée et mis à jour automatiquement deux fois par jour."
+    },
+    "en": {
+      "titre": "DossierSaskatchewan is live",
+      "texte": "The site opens at dossiersaskatchewan.ca. It follows Saskatchewan's Legislative Assembly: the 61 MLAs, the 18 ministers, the 88 bills of the 30th Legislature and the 34 recorded divisions, read from the Assembly's official documents and updated automatically twice a day."
+    }
+  },
+  {
+    "date": "2026-10-01",
+    "volet": "assemblee",
+    "fr": {
+      "titre": "Promesses : ce que l’Assemblée en a fait",
+      "texte": "Les 12 engagements de la plateforme 2024 du Saskatchewan Party, au pouvoir avec la majorité, sont cités mot pour mot. Chacun est placé à côté des projets de loi qui le mettent en œuvre, avec la phrase des notes explicatives officielles qui le montre : 8 sont dans une loi sanctionnée, 1 en partie, 3 sans projet de loi."
+    },
+    "en": {
+      "titre": "Promises: what the Assembly did with them",
+      "texte": "The 12 commitments of the Saskatchewan Party's 2024 platform, the majority government, are quoted word for word. Each sits next to the bills that carry it out, with the sentence from the official explanatory notes that shows it: 8 are in an assented law, 1 partly, 3 have no bill."
+    }
+  },
+  {
+    "date": "2026-10-01",
+    "volet": "assemblee",
+    "fr": {
+      "titre": "Un résumé en clair pour chaque projet de loi",
+      "texte": "Chaque projet de loi a son résumé en une phrase et ses points clés, en français et en anglais, écrits par l'IA à partir du texte officiel. Le texte complet reste à un clic sur legassembly.sk.ca."
+    },
+    "en": {
+      "titre": "A plain-language summary for every bill",
+      "texte": "Every bill has a one-sentence summary and its key points, in English and French, written by AI from the official text. The full text is always one click away on legassembly.sk.ca."
+    }
+  },
+  {
+    "date": "2026-10-01",
+    "volet": "site",
+    "fr": {
+      "titre": "Thème sombre",
+      "texte": "Le bouton lune de l'en-tête fait passer tout le site en thème sombre. Toutes les pages ont été vérifiées pour qu'aucun texte ne devienne illisible."
+    },
+    "en": {
+      "titre": "Dark theme",
+      "texte": "The moon button in the header switches the whole site to a dark theme. Every page was checked so that no text becomes unreadable."
+    }
+  }
+]
