@@ -6,7 +6,84 @@
     <atom:link href="https://dossiersaskatchewan.ca/api/feed-data.xml" rel="self" type="application/rss+xml"/>
     <description>Bills introduced and assented to, and days of recorded divisions in Saskatchewan's Legislative Assembly. Independent citizen site, official public data.</description>
     <language>en-CA</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:29:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:58:40 GMT</lastBuildDate>
+    <item>
+      <title>Bill 641 introduced — The Power Corporation (Protection from Data Centre Rate Increases) Amendment Act</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/641-30</link>
+      <guid isPermaLink="false">depot-641-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 641 introduced — The Power Corporation (Protection from Data Centre Rate Increases) Amendment Act</description>
+    </item>
+    <item>
+      <title>Bill 62 assented to — The Statute Law Amendment Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/62-30</link>
+      <guid isPermaLink="false">sanction-62-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 62 assented to — The Statute Law Amendment Act, 2026</description>
+    </item>
+    <item>
+      <title>Bill 65 assented to — The Protection From Human Trafficking Amendment Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/65-30</link>
+      <guid isPermaLink="false">sanction-65-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 65 assented to — The Protection From Human Trafficking Amendment Act, 2026</description>
+    </item>
+    <item>
+      <title>Bill 66 assented to — The Pooled Registered Pension Plans (Saskatchewan) Amendment Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/66-30</link>
+      <guid isPermaLink="false">sanction-66-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 66 assented to — The Pooled Registered Pension Plans (Saskatchewan) Amendment Act, 2026</description>
+    </item>
+    <item>
+      <title>Bill 68 assented to — The Enforcement of Maintenance Orders Amendment Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/68-30</link>
+      <guid isPermaLink="false">sanction-68-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 68 assented to — The Enforcement of Maintenance Orders Amendment Act, 2026</description>
+    </item>
+    <item>
+      <title>Bill 69 assented to — The Legal Profession Amendment Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/69-30</link>
+      <guid isPermaLink="false">sanction-69-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 69 assented to — The Legal Profession Amendment Act, 2026</description>
+    </item>
+    <item>
+      <title>Bill 70 assented to — The Legal Profession Consequential Amendment Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/70-30</link>
+      <guid isPermaLink="false">sanction-70-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 70 assented to — The Legal Profession Consequential Amendment Act, 2026</description>
+    </item>
+    <item>
+      <title>Bill 87 assented to — The Appropriation Act, 2026 (No. 2)</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/87-30</link>
+      <guid isPermaLink="false">sanction-87-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 87 assented to — The Appropriation Act, 2026 (No. 2)</description>
+    </item>
+    <item>
+      <title>Bill 86 introduced — The Election Amendment Act, 2026</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/86-30</link>
+      <guid isPermaLink="false">depot-86-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 86 introduced — The Election Amendment Act, 2026</description>
+    </item>
+    <item>
+      <title>Bill 87 introduced — The Appropriation Act, 2026 (No. 2)</title>
+      <link>https://dossiersaskatchewan.ca/projets-de-loi/87-30</link>
+      <guid isPermaLink="false">depot-87-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bill 87 introduced — The Appropriation Act, 2026 (No. 2)</description>
+    </item>
+    <item>
+      <title>1 recorded division held in the Assembly.</title>
+      <link>https://dossiersaskatchewan.ca/votes</link>
+      <guid isPermaLink="false">votes-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1 recorded division held in the Assembly.</description>
+    </item>
     <item>
       <title>Bill 85 introduced — The Miscellaneous Statutes (Scope of Practice Expansion) Amendment Act, 2026</title>
       <link>https://dossiersaskatchewan.ca/projets-de-loi/85-30</link>
@@ -489,83 +566,6 @@
       <guid isPermaLink="false">depot-630-2026-05-13</guid>
       <pubDate>Wed, 13 May 2026 16:00:00 GMT</pubDate>
       <description>Bill 630 introduced — The Public Health Care Transparency and Accountability Act</description>
-    </item>
-    <item>
-      <title>2 recorded divisions held in the Assembly.</title>
-      <link>https://dossiersaskatchewan.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-05-12</guid>
-      <pubDate>Tue, 12 May 2026 16:00:00 GMT</pubDate>
-      <description>2 recorded divisions held in the Assembly.</description>
-    </item>
-    <item>
-      <title>Bill 60 introduced — The Appropriation Act, 2026 (No. 1)</title>
-      <link>https://dossiersaskatchewan.ca/projets-de-loi/60-30</link>
-      <guid isPermaLink="false">depot-60-2026-05-11</guid>
-      <pubDate>Mon, 11 May 2026 16:00:00 GMT</pubDate>
-      <description>Bill 60 introduced — The Appropriation Act, 2026 (No. 1)</description>
-    </item>
-    <item>
-      <title>1 recorded division held in the Assembly.</title>
-      <link>https://dossiersaskatchewan.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-05-11</guid>
-      <pubDate>Mon, 11 May 2026 16:00:00 GMT</pubDate>
-      <description>1 recorded division held in the Assembly.</description>
-    </item>
-    <item>
-      <title>Bill 624 introduced — The Provincial Sales Tax Amendment Act, 2026</title>
-      <link>https://dossiersaskatchewan.ca/projets-de-loi/624-30</link>
-      <guid isPermaLink="false">depot-624-2026-05-07</guid>
-      <pubDate>Thu, 07 May 2026 16:00:00 GMT</pubDate>
-      <description>Bill 624 introduced — The Provincial Sales Tax Amendment Act, 2026</description>
-    </item>
-    <item>
-      <title>1 recorded division held in the Assembly.</title>
-      <link>https://dossiersaskatchewan.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-05-06</guid>
-      <pubDate>Wed, 06 May 2026 16:00:00 GMT</pubDate>
-      <description>1 recorded division held in the Assembly.</description>
-    </item>
-    <item>
-      <title>1 recorded division held in the Assembly.</title>
-      <link>https://dossiersaskatchewan.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-05-05</guid>
-      <pubDate>Tue, 05 May 2026 16:00:00 GMT</pubDate>
-      <description>1 recorded division held in the Assembly.</description>
-    </item>
-    <item>
-      <title>Bill 58 introduced — The Time Act, 2026</title>
-      <link>https://dossiersaskatchewan.ca/projets-de-loi/58-30</link>
-      <guid isPermaLink="false">depot-58-2026-04-30</guid>
-      <pubDate>Thu, 30 Apr 2026 16:00:00 GMT</pubDate>
-      <description>Bill 58 introduced — The Time Act, 2026</description>
-    </item>
-    <item>
-      <title>Bill 59 introduced — The Time Consequential Amendments Act, 2026</title>
-      <link>https://dossiersaskatchewan.ca/projets-de-loi/59-30</link>
-      <guid isPermaLink="false">depot-59-2026-04-30</guid>
-      <pubDate>Thu, 30 Apr 2026 16:00:00 GMT</pubDate>
-      <description>Bill 59 introduced — The Time Consequential Amendments Act, 2026</description>
-    </item>
-    <item>
-      <title>Bill 622 introduced — The Provincial Health Authority (Executive Pay Freeze) Amendment Act</title>
-      <link>https://dossiersaskatchewan.ca/projets-de-loi/622-30</link>
-      <guid isPermaLink="false">depot-622-2026-04-30</guid>
-      <pubDate>Thu, 30 Apr 2026 16:00:00 GMT</pubDate>
-      <description>Bill 622 introduced — The Provincial Health Authority (Executive Pay Freeze) Amendment Act</description>
-    </item>
-    <item>
-      <title>1 recorded division held in the Assembly.</title>
-      <link>https://dossiersaskatchewan.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-04-30</guid>
-      <pubDate>Thu, 30 Apr 2026 16:00:00 GMT</pubDate>
-      <description>1 recorded division held in the Assembly.</description>
-    </item>
-    <item>
-      <title>Bill 621 introduced — The Public Works and Services (Prioritizing Local Jobs) Amendment Act</title>
-      <link>https://dossiersaskatchewan.ca/projets-de-loi/621-30</link>
-      <guid isPermaLink="false">depot-621-2026-04-29</guid>
-      <pubDate>Wed, 29 Apr 2026 16:00:00 GMT</pubDate>
-      <description>Bill 621 introduced — The Public Works and Services (Prioritizing Local Jobs) Amendment Act</description>
     </item>
   </channel>
 </rss>

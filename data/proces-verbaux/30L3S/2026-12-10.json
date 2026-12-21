@@ -1,0 +1,19 @@
+{
+ "session": "30L3S",
+ "date": "2026-12-10",
+ "numero": 25,
+ "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261210Minutes-HTML.htm",
+ "urlPdf": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261210Minutes.pdf",
+ "version": "20261217191956",
+ "lecteur": 3,
+ "evenements": [
+  {
+   "type": "premiere",
+   "bill": 641,
+   "titre": "The Power Corporation (Protection from Data Centre Rate Increases) Amendment Act",
+   "titreFr": null,
+   "parrain": "Carla Beck"
+  }
+ ],
+ "divisions": []
+}

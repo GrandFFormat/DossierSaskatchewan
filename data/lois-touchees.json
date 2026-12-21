@@ -995,6 +995,23 @@
       "The Registered Psychiatric Nurses Act"
     ]
   },
+  "300086": {
+    "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-86.pdf",
+    "version": 4,
+    "lu": "2026-12-21",
+    "lois": [
+      "The Election Act, 1996",
+      "The Constituency Boundaries Act, 1993",
+      "The Controverted Elections Act",
+      "The Political Contributions Tax Credit Act"
+    ]
+  },
+  "300087": {
+    "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-87.pdf",
+    "version": 4,
+    "lu": "2026-12-21",
+    "lois": []
+  },
   "300601": {
     "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L1S/Bill30-601.pdf",
     "version": 4,
@@ -1232,5 +1249,13 @@
     "version": 4,
     "lu": "2026-12-08",
     "lois": []
+  },
+  "300641": {
+    "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-641.pdf",
+    "version": 4,
+    "lu": "2026-12-21",
+    "lois": [
+      "The Power Corporation Act"
+    ]
   }
 }

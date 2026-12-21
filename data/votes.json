@@ -1,8 +1,8 @@
 {
  "legislature": 30,
  "source": "Procès-verbaux (Votes and Proceedings) de l'Assemblée législative de la Saskatchewan",
- "scrapedAt": "2026-12-15T12:26:08.197Z",
- "count": 36,
+ "scrapedAt": "2026-12-21T22:49:47.655Z",
+ "count": 37,
  "votes": [
   {
    "legislature": 30,
@@ -14204,6 +14204,387 @@
      "name": "Tajinder Grewal",
      "lastName": "Grewal",
      "riding": "Saskatoon University-Sutherland",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "keith-jorgenson",
+     "name": "Keith Jorgenson",
+     "lastName": "Jorgenson",
+     "riding": "Saskatoon Churchill-Wildwood",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "bhajan-brar",
+     "name": "Bhajan Brar",
+     "lastName": "Brar",
+     "riding": "Regina Pasqua",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "don-mcbean",
+     "name": "Don McBean",
+     "lastName": "McBean",
+     "riding": "Saskatoon Chief Mistawasis",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "darcy-warrington",
+     "name": "Darcy Warrington",
+     "lastName": "Warrington",
+     "riding": "Saskatoon Stonebridge",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "joan-pratchler",
+     "name": "Joan Pratchler",
+     "lastName": "Pratchler",
+     "riding": "Regina Rochdale",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "sally-housser",
+     "name": "Sally Housser",
+     "lastName": "Housser",
+     "riding": "Regina University",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "brittney-senger",
+     "name": "Brittney Senger",
+     "lastName": "Senger",
+     "riding": "Saskatoon Southeast",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "jacqueline-roy",
+     "name": "Jacqueline Roy",
+     "lastName": "Roy",
+     "riding": "Regina Northeast",
+     "party": "NDP"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 30,
+   "session": 3,
+   "num": 3,
+   "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261208Minutes-HTML.htm",
+   "date": "2026-12-08",
+   "title": "Third reading – Bill No. 87 — The Appropriation Act, 2026 (No. 2)",
+   "stage": "Third reading",
+   "stageFr": "Troisième lecture",
+   "subject": "Bill No. 87 — The Appropriation Act, 2026 (No. 2)",
+   "motion": "That Bill No. 87 — The Appropriation Act, 2026 (No. 2) be introduced and read the first time.",
+   "result": "adopte",
+   "billNum": 87,
+   "totals": {
+    "pour": 29,
+    "contre": 22,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": "kim-gartner",
+     "name": "Kim Gartner",
+     "lastName": "Gartner",
+     "riding": "Kindersley-Biggar",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "warren-kaeding",
+     "name": "Warren Kaeding",
+     "lastName": "Kaeding",
+     "riding": "Melville-Saltcoats",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "david-marit",
+     "name": "David Marit",
+     "lastName": "Marit",
+     "riding": "Wood River",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "jeremy-cockrill",
+     "name": "Jeremy Cockrill",
+     "lastName": "Cockrill",
+     "riding": "The Battlefords",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "jim-reiter",
+     "name": "Jim Reiter",
+     "lastName": "Reiter",
+     "riding": "Rosetown-Delisle",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "everett-hindley",
+     "name": "Everett Hindley",
+     "lastName": "Hindley",
+     "riding": "Swift Current",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "jeremy-harrison",
+     "name": "Jeremy Harrison",
+     "lastName": "Harrison",
+     "riding": "Meadow Lake",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "ken-cheveldayoff",
+     "name": "Ken Cheveldayoff",
+     "lastName": "Cheveldayoff",
+     "riding": "Saskatoon Willowgrove",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "eric-schmalz",
+     "name": "Eric Schmalz",
+     "lastName": "Schmalz",
+     "riding": "Saskatchewan Rivers",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "terry-jenson",
+     "name": "Terry Jenson",
+     "lastName": "Jenson",
+     "riding": "Warman",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "michael-weger",
+     "name": "Michael Weger",
+     "lastName": "Weger",
+     "riding": "Weyburn-Bengough",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "travis-keisig",
+     "name": "Travis Keisig",
+     "lastName": "Keisig",
+     "riding": "Last Mountain-Touchwood",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "jamie-martens",
+     "name": "Jamie Martens",
+     "lastName": "Martens",
+     "riding": "Martensville-Blairmore",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "sean-wilson",
+     "name": "Sean Wilson",
+     "lastName": "Wilson",
+     "riding": "Canora-Pelly",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "chris-beaudry",
+     "name": "Chris Beaudry",
+     "lastName": "Beaudry",
+     "riding": "Kelvington-Wadena",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "darlene-rowden",
+     "name": "Darlene Rowden",
+     "lastName": "Rowden",
+     "riding": "Batoche",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "alana-ross",
+     "name": "Alana Ross",
+     "lastName": "Ross",
+     "riding": "Prince Albert Northcote",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "tim-mcleod",
+     "name": "Tim McLeod",
+     "lastName": "McLeod",
+     "riding": "Moose Jaw North",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "lori-carr",
+     "name": "Lori Carr",
+     "lastName": "Carr",
+     "riding": "Estevan-Big Muddy",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "brad-crassweller",
+     "name": "Brad Crassweller",
+     "lastName": "Crassweller",
+     "riding": "White City-Qu'Appelle",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "daryl-harrison",
+     "name": "Daryl Harrison",
+     "lastName": "Harrison",
+     "riding": "Cannington",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "barret-kropf",
+     "name": "Barret Kropf",
+     "lastName": "Kropf",
+     "riding": "Dakota-Arm River",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "blaine-mcleod",
+     "name": "Blaine McLeod",
+     "lastName": "McLeod",
+     "riding": "Lumsden-Morse",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "megan-patterson",
+     "name": "Megan Patterson",
+     "lastName": "Patterson",
+     "riding": "Moose Jaw Wakamow",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "terri-bromm",
+     "name": "Terri Bromm",
+     "lastName": "Bromm",
+     "riding": "Carrot River Valley",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "kevin-weedmark",
+     "name": "Kevin Weedmark",
+     "lastName": "Weedmark",
+     "riding": "Moosomin-Montmartre",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "david-chan",
+     "name": "David Chan",
+     "lastName": "Chan",
+     "riding": "Yorkton",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "james-thorsteinson",
+     "name": "James Thorsteinson",
+     "lastName": "Thorsteinson",
+     "riding": "Cut Knife-Turtleford",
+     "party": "SKP"
+    },
+    {
+     "assnatId": "kevin-kasun",
+     "name": "Kevin Kasun",
+     "lastName": "Kasun",
+     "riding": "Prince Albert Carlton",
+     "party": "SKP"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": "carla-beck",
+     "name": "Carla Beck",
+     "lastName": "Beck",
+     "riding": "Regina Lakeview",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "erika-ritchie",
+     "name": "Erika Ritchie",
+     "lastName": "Ritchie",
+     "riding": "Saskatoon Nutana",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "noor-burki",
+     "name": "Noor Burki",
+     "lastName": "Burki",
+     "riding": "Regina Coronation Park",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "trent-wotherspoon",
+     "name": "Trent Wotherspoon",
+     "lastName": "Wotherspoon",
+     "riding": "Regina Mount Royal",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "matt-love",
+     "name": "Matt Love",
+     "lastName": "Love",
+     "riding": "Saskatoon Eastview",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "nathaniel-teed",
+     "name": "Nathaniel Teed",
+     "lastName": "Teed",
+     "riding": "Saskatoon Meewasin",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "aleana-young",
+     "name": "Aleana Young",
+     "lastName": "Young",
+     "riding": "Regina South Albert",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "hugh-gordon",
+     "name": "Hugh Gordon",
+     "lastName": "Gordon",
+     "riding": "Saskatoon Silverspring",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "leroy-laliberte",
+     "name": "Leroy Laliberte",
+     "lastName": "Laliberte",
+     "riding": "Athabasca",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "jordan-mcphail",
+     "name": "Jordan McPhail",
+     "lastName": "McPhail",
+     "riding": "Cumberland",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "nicole-sarauer",
+     "name": "Nicole Sarauer",
+     "lastName": "Sarauer",
+     "riding": "Regina Douglas Park",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "brent-blakley",
+     "name": "Brent Blakley",
+     "lastName": "Blakley",
+     "riding": "Regina Wascana Plains",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "tajinder-grewal",
+     "name": "Tajinder Grewal",
+     "lastName": "Grewal",
+     "riding": "Saskatoon University-Sutherland",
+     "party": "NDP"
+    },
+    {
+     "assnatId": "april-chiefcalf",
+     "name": "April ChiefCalf",
+     "lastName": "ChiefCalf",
+     "riding": "Saskatoon Westview",
      "party": "NDP"
     },
     {

@@ -3813,6 +3813,96 @@
     }
    }
   },
+  "300086": {
+   "en": {
+    "resumeExecutif": "Renames and overhauls The Election Act, 1996 into The Election and Constituency Boundaries Act, modernizing voting procedures, polling periods, electronic poll books and mail-in voting rules.",
+    "puces": [
+     "Repeals The Constituency Boundaries Act, 1993 and folds its rules into the election legislation",
+     "Allows a 7-day combined polling period instead of separate advance polls and a single polling day",
+     "Permits electronic poll books and new ballot box officer positions at polling places",
+     "Increases the maximum voters per polling division from 300 to 1000",
+     "Raises the number of voters needed to nominate a candidate from four to 25",
+     "Renames absentee voting as vote-by-mail and loosens eligibility requirements for mail-in ballots",
+     "Removes bracketed party affiliation labels on ballots and requirement to publish candidate addresses"
+    ],
+    "sansContenu": false,
+    "source": "notes",
+    "tronque": true,
+    "empreinte": "6195023cb5007dd1",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-21T22:51:23.305Z",
+    "jetons": {
+     "entree": 20952,
+     "sortie": 358
+    }
+   },
+   "fr": {
+    "resumeExecutif": "Modernise les règles électorales de la Saskatchewan en renommant la loi, en élargissant le vote par la poste et les carnets de vote électroniques, et en abrogeant la loi sur les limites de circonscriptions.",
+    "puces": [
+     "Renomme The Election Act, 1996 en The Election and Constituency Boundaries Act",
+     "Permet d'étendre le jour de scrutin à une période de vote de 7 jours consécutifs",
+     "Autorise l'usage de carnets de vote électroniques et crée le poste d'agent de boîte de scrutin",
+     "Augmente le nombre maximal de votants par division de scrutin de 300 à 1000",
+     "Fait passer de 4 à 25 le nombre d'électeurs requis pour proposer un candidat",
+     "Remplace le terme « électeur absent » par « électeur par la poste » et simplifie l'admissibilité au vote postal",
+     "Abroge The Constituency Boundaries Act, 1993 et intègre ses dispositions dans la loi électorale"
+    ],
+    "sansContenu": false,
+    "source": "notes",
+    "tronque": true,
+    "empreinte": "6195023cb5007dd1",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-21T22:51:28.998Z",
+    "jetons": {
+     "entree": 21264,
+     "sortie": 417
+    }
+   }
+  },
+  "300087": {
+   "en": {
+    "resumeExecutif": "Authorizes the Government of Saskatchewan to spend $534,761,000 from the general revenue fund for additional public service expenses in the 2026-2027 fiscal year.",
+    "puces": [
+     "Grants $129,761,000 to Community Safety",
+     "Grants $350,000,000 to Health",
+     "Grants $55,000,000 to Social Services",
+     "Covers expenses not otherwise provided for before March 31, 2027",
+     "Requires all spending to be accounted for to the Crown",
+     "Takes effect on assent and expires October 31, 2027"
+    ],
+    "sansContenu": false,
+    "source": "texte",
+    "tronque": false,
+    "empreinte": "fe472d113fda3f8a",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-21T22:51:31.668Z",
+    "jetons": {
+     "entree": 2060,
+     "sortie": 254
+    }
+   },
+   "fr": {
+    "resumeExecutif": "Autorise le gouvernement à dépenser 534 761 000 $ de plus pour les services publics durant l'année financière se terminant le 31 mars 2027.",
+    "puces": [
+     "Accorde 129 761 000 $ supplémentaires pour la Sécurité communautaire (Community Safety)",
+     "Accorde 350 000 000 $ supplémentaires pour la Santé (Health)",
+     "Accorde 55 000 000 $ supplémentaires pour les Services sociaux (Social Services)",
+     "Le total des sommes autorisées est de 534 761 000 $, prélevées sur le fonds général des revenus",
+     "L'utilisation de ces fonds doit être rendue des comptes au Roi",
+     "La loi entre en vigueur dès sa sanction et cesse de s'appliquer le 31 octobre 2027"
+    ],
+    "sansContenu": false,
+    "source": "texte-anglais",
+    "tronque": false,
+    "empreinte": "87d00ba15afe4b62",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-21T22:51:36.755Z",
+    "jetons": {
+     "entree": 2365,
+     "sortie": 347
+    }
+   }
+  },
   "300601": {
    "en": {
     "resumeExecutif": "Declares the month of April as Sikh Heritage Month in Saskatchewan.",
@@ -5484,12 +5574,58 @@
      "sortie": 293
     }
    }
+  },
+  "300641": {
+   "en": {
+    "resumeExecutif": "Requires the Power Corporation to charge data centres power rates that cover the full cost of serving them and are never lower than the top industrial rate.",
+    "puces": [
+     "Bans charging data centre customers less than the highest rate paid by industrial power customers",
+     "Requires full cost recovery from data centres for new power generation or infrastructure built to serve them",
+     "Requires data centres to pay for land, fuel or other resources supplied by the Corporation or the Government",
+     "Obliges the Corporation to try its best to recover unpaid costs if a data centre stops operating in Saskatchewan",
+     "Exempts data centres run by SaskTel, University of Saskatchewan, University of Regina, Saskatchewan Polytechnic, and regional colleges",
+     "Exempts any data centre already operating on December 1, 2026",
+     "Comes into force on the date it receives Assent"
+    ],
+    "sansContenu": false,
+    "source": "texte",
+    "tronque": false,
+    "empreinte": "942a4b72d34452ae",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-21T22:51:40.609Z",
+    "jetons": {
+     "entree": 2095,
+     "sortie": 352
+    }
+   },
+   "fr": {
+    "resumeExecutif": "Oblige SaskPower à facturer aux centres de données un tarif qui couvre tous les coûts liés à leur approvisionnement en électricité.",
+    "puces": [
+     "Interdit à SaskPower de charger aux centres de données un tarif inférieur au tarif industriel le plus élevé",
+     "Exige que SaskPower récupère auprès des centres de données le coût complet des nouvelles infrastructures de production nécessaires pour les servir",
+     "Exige aussi le remboursement des terrains, du carburant ou d'autres ressources fournis par SaskPower ou le gouvernement",
+     "Si un centre de données cesse ses activités avant remboursement complet, SaskPower doit tenter de récupérer les coûts restants",
+     "Les centres de données de SaskTel, de l'Université de Saskatchewan, de l'Université de Regina, de Saskatchewan Polytechnic et des collèges régionaux sont exemptés",
+     "Les centres de données déjà en activité au 1er décembre 2026 sont aussi exemptés",
+     "La loi entre en vigueur dès sa sanction royale"
+    ],
+    "sansContenu": false,
+    "source": "texte-anglais",
+    "tronque": false,
+    "empreinte": "5c45bfefddc02ea6",
+    "modele": "claude-sonnet-5",
+    "genereLe": "2026-12-21T22:51:45.682Z",
+    "jetons": {
+     "entree": 2400,
+     "sortie": 443
+    }
+   }
   }
  },
  "modele": "claude-sonnet-5",
  "avertissementEn": "Written by AI from the bill as introduced (official PDF on legassembly.sk.ca), not from the law as amended since. Not an official document.",
  "avertissementFr": "Rédigé par une IA à partir du projet de loi tel que déposé (PDF officiel sur legassembly.sk.ca), et non de la loi telle qu'amendée depuis. Ce n'est pas un document officiel.",
- "maj": "2026-12-08T04:47:50.466Z",
- "nombre": 123,
- "coutCumule": 2.5608
+ "maj": "2026-12-21T22:51:45.682Z",
+ "nombre": 126,
+ "coutCumule": 2.6848
 }

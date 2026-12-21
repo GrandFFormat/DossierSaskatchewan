@@ -1,8 +1,8 @@
 {
   "source": "Procès-verbaux (Votes and Proceedings) de l'Assemblée législative de la Saskatchewan",
   "legislature": 30,
-  "scrapedAt": "2026-12-15T12:26:08.138Z",
-  "count": 123,
+  "scrapedAt": "2026-12-21T22:49:43.489Z",
+  "count": 126,
   "bills": [
     {
       "id": 300001,
@@ -2599,16 +2599,19 @@
       "title": "The Statute Law Amendment Act, 2026",
       "titleEn": "The Statute Law Amendment Act, 2026",
       "titleFrOfficiel": null,
-      "status": "encours",
-      "step": 3,
-      "note": "Renvoyé en comité le 2026-12-01",
-      "noteEn": "Referred to committee on 2026-12-01",
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-09",
+      "noteEn": "Assented to on 2026-12-09",
       "presentedOn": "2026-10-29",
-      "lastActivity": "2026-12-01",
+      "lastActivity": "2026-12-09",
       "dates": {
         "premiere": "2026-10-29",
         "deuxieme": "2026-12-01",
-        "renvoi": "2026-12-01"
+        "renvoi": "2026-12-01",
+        "rapport": "2026-12-08",
+        "troisieme": "2026-12-08",
+        "sanction": "2026-12-09"
       },
       "comites": [
         "Standing Committee on Intergovernmental Affairs and Justice"
@@ -2621,7 +2624,9 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261029Minutes-HTML.htm",
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261201Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261201Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261208Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261209Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -2703,16 +2708,19 @@
       "title": "The Protection From Human Trafficking Amendment Act, 2026",
       "titleEn": "The Protection From Human Trafficking Amendment Act, 2026",
       "titleFrOfficiel": null,
-      "status": "encours",
-      "step": 3,
-      "note": "Renvoyé en comité le 2026-12-01",
-      "noteEn": "Referred to committee on 2026-12-01",
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-09",
+      "noteEn": "Assented to on 2026-12-09",
       "presentedOn": "2026-11-02",
-      "lastActivity": "2026-12-01",
+      "lastActivity": "2026-12-09",
       "dates": {
         "premiere": "2026-11-02",
         "deuxieme": "2026-12-01",
-        "renvoi": "2026-12-01"
+        "renvoi": "2026-12-01",
+        "rapport": "2026-12-08",
+        "troisieme": "2026-12-08",
+        "sanction": "2026-12-09"
       },
       "comites": [
         "Standing Committee on Intergovernmental Affairs and Justice"
@@ -2725,7 +2733,9 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261102Minutes-HTML.htm",
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261201Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261201Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261208Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261209Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -2741,16 +2751,19 @@
       "title": "The Pooled Registered Pension Plans (Saskatchewan) Amendment Act, 2026",
       "titleEn": "The Pooled Registered Pension Plans (Saskatchewan) Amendment Act, 2026",
       "titleFrOfficiel": null,
-      "status": "encours",
-      "step": 3,
-      "note": "Renvoyé en comité le 2026-12-02",
-      "noteEn": "Referred to committee on 2026-12-02",
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-09",
+      "noteEn": "Assented to on 2026-12-09",
       "presentedOn": "2026-11-03",
-      "lastActivity": "2026-12-02",
+      "lastActivity": "2026-12-09",
       "dates": {
         "premiere": "2026-11-03",
         "deuxieme": "2026-12-02",
-        "renvoi": "2026-12-02"
+        "renvoi": "2026-12-02",
+        "rapport": "2026-12-08",
+        "troisieme": "2026-12-08",
+        "sanction": "2026-12-09"
       },
       "comites": [
         "Standing Committee on Intergovernmental Affairs and Justice"
@@ -2763,7 +2776,9 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261103Minutes-HTML.htm",
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261208Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261209Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -2812,21 +2827,24 @@
       "title": "The Enforcement of Maintenance Orders Amendment Act, 2026",
       "titleEn": "The Enforcement of Maintenance Orders Amendment Act, 2026",
       "titleFrOfficiel": "Loi modificative de 2026 sur l'exécution des ordonnances alimentaires",
-      "status": "encours",
-      "step": 3,
-      "note": "Renvoyé en comité le 2026-12-01",
-      "noteEn": "Referred to committee on 2026-12-01",
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-09",
+      "noteEn": "Assented to on 2026-12-09",
       "presentedOn": "2026-11-04",
-      "lastActivity": "2026-12-01",
+      "lastActivity": "2026-12-09",
       "dates": {
         "premiere": "2026-11-04",
         "deuxieme": "2026-12-01",
-        "renvoi": "2026-12-01"
+        "renvoi": "2026-12-01",
+        "rapport": "2026-12-08",
+        "troisieme": "2026-12-08",
+        "sanction": "2026-12-09"
       },
       "comites": [
         "Standing Committee on Intergovernmental Affairs and Justice"
       ],
-      "amende": false,
+      "amende": true,
       "sponsor": "Tim McLeod",
       "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-68.pdf",
       "urlEn": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-68.pdf",
@@ -2834,7 +2852,9 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261104Minutes-HTML.htm",
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261201Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261201Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261208Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261209Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -2850,16 +2870,19 @@
       "title": "The Legal Profession Amendment Act, 2026",
       "titleEn": "The Legal Profession Amendment Act, 2026",
       "titleFrOfficiel": null,
-      "status": "encours",
-      "step": 3,
-      "note": "Renvoyé en comité le 2026-12-02",
-      "noteEn": "Referred to committee on 2026-12-02",
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-09",
+      "noteEn": "Assented to on 2026-12-09",
       "presentedOn": "2026-11-04",
-      "lastActivity": "2026-12-02",
+      "lastActivity": "2026-12-09",
       "dates": {
         "premiere": "2026-11-04",
         "deuxieme": "2026-12-02",
-        "renvoi": "2026-12-02"
+        "renvoi": "2026-12-02",
+        "rapport": "2026-12-08",
+        "troisieme": "2026-12-08",
+        "sanction": "2026-12-09"
       },
       "comites": [
         "Standing Committee on Intergovernmental Affairs and Justice"
@@ -2872,7 +2895,9 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261104Minutes-HTML.htm",
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261208Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261209Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -2888,16 +2913,19 @@
       "title": "The Legal Profession Consequential Amendment Act, 2026",
       "titleEn": "The Legal Profession Consequential Amendment Act, 2026",
       "titleFrOfficiel": "Loi de 2026 corrélative de la loi intitulée The Legal Profession Amendment Act, 2026",
-      "status": "encours",
-      "step": 3,
-      "note": "Renvoyé en comité le 2026-12-02",
-      "noteEn": "Referred to committee on 2026-12-02",
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-09",
+      "noteEn": "Assented to on 2026-12-09",
       "presentedOn": "2026-11-04",
-      "lastActivity": "2026-12-02",
+      "lastActivity": "2026-12-09",
       "dates": {
         "premiere": "2026-11-04",
         "deuxieme": "2026-12-02",
-        "renvoi": "2026-12-02"
+        "renvoi": "2026-12-02",
+        "rapport": "2026-12-08",
+        "troisieme": "2026-12-08",
+        "sanction": "2026-12-09"
       },
       "comites": [
         "Standing Committee on Intergovernmental Affairs and Justice"
@@ -2910,7 +2938,9 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261104Minutes-HTML.htm",
-        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm"
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261208Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261209Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -3406,6 +3436,76 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261202Minutes-HTML.htm"
+      ],
+      "summary": null,
+      "summaryEn": null
+    },
+    {
+      "id": 300086,
+      "num": 86,
+      "legislature": 30,
+      "introSession": 3,
+      "session": "30L3S",
+      "type": "Government Bill",
+      "typeFr": "Projet de loi du gouvernement",
+      "title": "The Election Amendment Act, 2026",
+      "titleEn": "The Election Amendment Act, 2026",
+      "titleFrOfficiel": null,
+      "status": "encours",
+      "step": 1,
+      "note": "Déposé le 2026-12-08",
+      "noteEn": "Introduced on 2026-12-08",
+      "presentedOn": "2026-12-08",
+      "lastActivity": "2026-12-08",
+      "dates": {
+        "premiere": "2026-12-08"
+      },
+      "comites": [],
+      "amende": false,
+      "sponsor": "Tim McLeod",
+      "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-86.pdf",
+      "urlEn": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-86.pdf",
+      "notesUrl": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L3S/Bill30-86EN.pdf",
+      "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
+      "sources": [
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261208Minutes-HTML.htm"
+      ],
+      "summary": null,
+      "summaryEn": null
+    },
+    {
+      "id": 300087,
+      "num": 87,
+      "legislature": 30,
+      "introSession": 3,
+      "session": "30L3S",
+      "type": "Government Bill",
+      "typeFr": "Projet de loi du gouvernement",
+      "title": "The Appropriation Act, 2026 (No. 2)",
+      "titleEn": "The Appropriation Act, 2026 (No. 2)",
+      "titleFrOfficiel": null,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-09",
+      "noteEn": "Assented to on 2026-12-09",
+      "presentedOn": "2026-12-08",
+      "lastActivity": "2026-12-09",
+      "dates": {
+        "premiere": "2026-12-08",
+        "deuxieme": "2026-12-08",
+        "troisieme": "2026-12-08",
+        "sanction": "2026-12-09"
+      },
+      "comites": [],
+      "amende": false,
+      "sponsor": "Jim Reiter",
+      "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-87.pdf",
+      "urlEn": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-87.pdf",
+      "notesUrl": null,
+      "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
+      "sources": [
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261208Minutes-HTML.htm",
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261209Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null
@@ -4679,6 +4779,39 @@
       "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
       "sources": [
         "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261130Minutes-HTML.htm"
+      ],
+      "summary": null,
+      "summaryEn": null
+    },
+    {
+      "id": 300641,
+      "num": 641,
+      "legislature": 30,
+      "introSession": 3,
+      "session": "30L3S",
+      "type": "Private Members' Public Bill",
+      "typeFr": "Projet de loi d'un·e député·e",
+      "title": "The Power Corporation (Protection from Data Centre Rate Increases) Amendment Act",
+      "titleEn": "The Power Corporation (Protection from Data Centre Rate Increases) Amendment Act",
+      "titleFrOfficiel": null,
+      "status": "encours",
+      "step": 1,
+      "note": "Déposé le 2026-12-10",
+      "noteEn": "Introduced on 2026-12-10",
+      "presentedOn": "2026-12-10",
+      "lastActivity": "2026-12-10",
+      "dates": {
+        "premiere": "2026-12-10"
+      },
+      "comites": [],
+      "amende": false,
+      "sponsor": "Carla Beck",
+      "url": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-641.pdf",
+      "urlEn": "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-641.pdf",
+      "notesUrl": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L3S/Bill30-641EN.pdf",
+      "textSource": "texte tel que déposé en première lecture (PDF) ; l'Assemblée ne réimprime pas un projet amendé",
+      "sources": [
+        "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261210Minutes-HTML.htm"
       ],
       "summary": null,
       "summaryEn": null

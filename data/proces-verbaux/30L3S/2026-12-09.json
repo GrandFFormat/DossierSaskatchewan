@@ -1,0 +1,47 @@
+{
+ "session": "30L3S",
+ "date": "2026-12-09",
+ "numero": 24,
+ "url": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261209Minutes-HTML.htm",
+ "urlPdf": "https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/30L3S/20261209Minutes.pdf",
+ "version": "20261217190517",
+ "lecteur": 3,
+ "evenements": [
+  {
+   "type": "sanction",
+   "bill": 62,
+   "titre": "The Statute Law Amendment Act, 2026"
+  },
+  {
+   "type": "sanction",
+   "bill": 65,
+   "titre": "The Protection From Human Trafficking Amendment Act, 2026"
+  },
+  {
+   "type": "sanction",
+   "bill": 66,
+   "titre": "The Pooled Registered Pension Plans (Saskatchewan) Amendment Act, 2026"
+  },
+  {
+   "type": "sanction",
+   "bill": 68,
+   "titre": "The Enforcement of Maintenance Orders Amendment Act, 2026"
+  },
+  {
+   "type": "sanction",
+   "bill": 69,
+   "titre": "The Legal Profession Amendment Act, 2026"
+  },
+  {
+   "type": "sanction",
+   "bill": 70,
+   "titre": "The Legal Profession Consequential Amendment Act, 2026"
+  },
+  {
+   "type": "sanction",
+   "bill": 87,
+   "titre": "The Appropriation Act, 2026 (No. 2)"
+  }
+ ],
+ "divisions": []
+}
