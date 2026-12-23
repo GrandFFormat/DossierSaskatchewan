@@ -2906,7 +2906,7 @@ function billCard(b, ctx){
         <div class="bill-head-main">
           ${(() => {
             // « En bref » (19 déc. 2026, repris de DossierAlberta) : la phrase claire prend la
-            // place du titre sur la carte, le titre officiel passe dessous, en petit. Un projet
+            // place du titre sur la carte, le titre officiel passe AU-DESSUS, en petit (23 déc. 2026). Un projet
             // sans phrase garde sa carte d’avant.
             const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
             if (!court) return `<h3>${title}</h3>`;
@@ -2917,8 +2917,8 @@ function billCard(b, ctx){
             const frOff = !isEn && b.titreFrOfficiel;
             const etiq = frOff ? 'Titre officiel :' : (isEn ? 'Official title:' : 'Titre officiel, en anglais :');
             const off = frOff ? b.title : (b.titleEn || b.title);
-            return `<h3 class="bill-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</h3>`
-              + `<p class="titre-officiel-court"><b>${etiq}</b> ${off}</p>`;
+            return `<p class="sur-titre-officiel"><b>${isEn ? 'Bill' : 'Projet de loi n°'} ${b.num}</b> — ${off}${etiq.includes('en anglais') ? ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>' : ''}</p>`
+              + `<h3 class="bill-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</h3>`;
           })()}
           <div class="meta">${sponsorLabel} : ${b.sponsor || noSponsorLabel} · ${presentedOnLabel} ${presentedOnValue}</div>
           ${(() => {
@@ -3797,8 +3797,8 @@ async function renderChallenged(){
           if (!court) return `<div class="ch-title">${title}</div>`;
           const frOff = !isEn && b.titreFrOfficiel;
           const etiq = frOff ? 'Titre officiel :' : (isEn ? 'Official title:' : 'Titre officiel, en anglais :');
-          return `<div class="ch-title ch-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</div>`
-            + `<div class="titre-officiel-court"><b>${etiq}</b> ${frOff ? b.title : (b.titleEn || b.title)}</div>`;
+          return `<div class="sur-titre-officiel">${frOff ? b.title : (b.titleEn || b.title)}${etiq.includes('en anglais') ? ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>' : ''}</div>`
+            + `<div class="ch-title ch-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</div>`;
         })()}
         ${petition}
         <div class="ch-stage">${stageLabel}</div>

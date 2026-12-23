@@ -383,8 +383,8 @@ const dateEn = (iso) => { const [a, m, j] = String(iso).split('-').map(Number); 
 // le reste des pages prérendues du site.
 const projet = (b) => {
   const court = b.enBref && b.enBref.en;
-  const tete = court ? `<span class="enbref-tag">In short · </span>${ht(court)}` : ht(b.title);
-  return `<b>Bill ${ht(b.num)}</b> — ${tete}${b.note ? ` <span class="pr-meta">· ${ht(b.note)}</span>` : ''}`;
+  const tete = court ? `${ht(b.titleEn || b.title)}</span> <span class="enbref-tag">In short · </span>${ht(court)}` : ht(b.title);
+  return `${court ? '<span class="sur-titre-officiel">' : ''}<b>Bill ${ht(b.num)}</b> — ${tete}${b.note ? ` <span class="pr-meta">· ${ht(b.note)}</span>` : ''}`;
 };
 // Même normalisation que norm() dans commun/dq.js : c'est elle qui sépare les ministres du reste
 // de l'Assemblée.

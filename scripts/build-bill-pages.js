@@ -118,8 +118,8 @@ export function construirePagesProjets() {
     // chargement, puis ouvre la carte de ce projet (openBillFromQuery lit le chemin).
     const court = enbref[b.id] && enbref[b.id].en;
     const tete = court
-      ? `<h2>Bill ${echapper(b.num)} — <span class="enbref-tag">In short · </span>${echapper(court)}</h2>\n`
-        + `<p class="titre-officiel-court"><b>Official title:</b> ${echapper(titre)}</p>`
+      ? `<p class="sur-titre-officiel"><b>Bill ${echapper(b.num)}</b> — ${echapper(titre)}</p>\n`
+        + `<h2><span class="enbref-tag">In short · </span>${echapper(court)}</h2>`
       : `<h2>Bill ${echapper(b.num)} — ${echapper(titre)}</h2>`;
     const fiche = `<article class="bill-prerendu">
 ${tete}
