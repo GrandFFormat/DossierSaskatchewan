@@ -42,20 +42,20 @@
     /* Son pendant : texte posé sur une surface qui reste SOMBRE dans les deux
        thèmes (blocs bleus, pastilles noires). Ne jamais remplacer par --card. */
     --sur-fonce:#FFFFFF;   /* filets discrets : separateurs, bordures internes */
-    --gold:#046A38; /* accent vert Saskatchewan (variable au nom historique « gold ») */
-    --gold-soft:#D8E9DC;
+    --gold:#0E4FC1; /* accent bleu Québec (variable au nom historique « gold ») */
+    --gold-soft:#D6E4FF;
     /* Le bleu sert à deux choses : la couleur du TEXTE des liens, et le fond des
        BLOCS pleins. En thème sombre ces deux usages divergent — le texte doit
        s'éclaircir pour rester lisible sur fond foncé, le bloc doit rester
        profond pour garder son texte blanc. D'où deux jetons. */
-    --gold-bg:#046A38;
+    --gold-bg:#0E4FC1;
     /* Les teintes dérivées de l'accent. Elles vivent SUR un bloc d'accent (bande bleue, bouton
        principal), qui reste bleu dans les deux thèmes : elles ne basculent donc pas. Un site
        qui change d'accent change ces trois-là avec --gold et --gold-bg, et rien n'est en dur
        ailleurs dans la feuille. */
-    --gold-hover:#034121;   /* l'accent au survol d'un bloc plein */
-    --gold-pale:#A9D5B9;    /* texte secondaire posé sur un bloc d'accent */
-    --gold-paler:#D8E9DC;   /* texte courant posé sur un bloc d'accent */
+    --gold-hover:#08307A;   /* l'accent au survol d'un bloc plein */
+    --gold-pale:#A9C6FF;    /* texte secondaire posé sur un bloc d'accent */
+    --gold-paler:#D6E4FF;   /* texte courant posé sur un bloc d'accent */
     /* Même raisonnement pour le noir : là où il sert de SURFACE sous du texte
        jaune (pastilles actives, onglet courant), il doit rester sombre dans les
        deux thèmes — sinon le jaune se retrouve sur du clair. */
@@ -101,11 +101,11 @@
     --line:#F3F1EA;
     --line-soft:#3D3931;
     --slate:#A9A498;
-    --gold:#81BA92;
-    --gold-bg:#046A38;   /* identique au clair : un bloc vert saturé se tient très bien sur fond sombre, et l'éclaircir faisait passer son texte sous le seuil de lisibilité */
-    --gold-hover:#034121; --gold-pale:#A9D5B9; --gold-paler:#D8E9DC;   /* posées sur le bloc vert, qui ne bascule pas : identiques au clair */
+    --gold:#7BA9FF;
+    --gold-bg:#0E4FC1;   /* identique au clair : un bloc bleu saturé se tient très bien sur fond sombre, et l'éclaircir faisait passer son texte sous le seuil de lisibilité */
+    --gold-hover:#08307A; --gold-pale:#A9C6FF; --gold-paler:#D6E4FF;   /* posées sur le bloc bleu, qui ne bascule pas : identiques au clair */
     --ink-bg:#0E0D0B;
-    --gold-soft:#1D3324;
+    --gold-soft:#1C2C4C;
     --yellow:#FFD24D;
     --green:#5FCB8A;
     --green-soft:#153A22;
@@ -130,15 +130,15 @@
     color:var(--sur-clair);
     --ink:#131313; --ink-2:#131313; --line:#131313; --line-soft:#E5E2DA;
     --slate:#555550; --card:#FFFFFF; --paper:#F2F0EA; --paper-2:#FDFCF9;
-    --gold:#046A38; --gold-soft:#D8E9DC;
+    --gold:#0E4FC1; --gold-soft:#D6E4FF;
     --green:#1E6A3C; --green-soft:#BFE8CD; --red:#C22B1D; --red-soft:#F6C9C2;
   }
-  /* Le symétrique : la bande d'accent reste un bloc SOMBRE dans les deux thèmes,
+  /* Le symétrique : la bande bleue reste un bloc SOMBRE dans les deux thèmes,
      donc tout ce qu'elle contient garde une encre claire. */
   html[data-theme="dark"] .band-blue{
     color:var(--sur-fonce);
     --ink:#FFFFFF; --ink-2:#FFFFFF; --card:#FFFFFF; --line:#FFFFFF;
-    --slate:#C6DDCD; --gold:#A9D5B9;
+    --slate:#C6D6F7; --gold:#A9C6FF;
   }
   /* Petites surfaces jaunes ponctuelles (survols, cellule loupe) : elles ne
      déclarent pas de couleur de texte, elles l'héritent — donc on la force. */
@@ -697,12 +697,12 @@
   /* ================================================================
      REFONTE BRUTALISTE — FONDATION (Phase 1)
      Handoff « design_handoff_dossierquebec » : crème var(--paper), noir
-     var(--ink), vert Saskatchewan #046A38, jaune #FFD24D, Archivo/Archivo
+     var(--ink), bleu Québec #0E4FC1, jaune #FFD24D, Archivo/Archivo
      Narrow, bordures épaisses, ombres dures, AUCUN coin arrondi.
      Couche d'overrides chargée après les styles historiques ; les
      phases suivantes raffinent chaque vue.
      ================================================================ */
-  /* (Saskatchewan, 30 sept. 2026 : plus de « tout est carré » — le design « long lots » a des coins doux, voir commun/sk.css.) */
+  *{border-radius:0 !important;} /* tout est carré — spec du handoff */
 
   /* ---------- TICKER ---------- */
   .ticker{background:var(--ink); color:var(--paper); overflow:hidden; border-bottom:3px solid var(--ink);}
@@ -864,7 +864,7 @@
   nav.tabs a{
     font-family:'Archivo Narrow',sans-serif; font-size:13.5px; font-weight:700;
     text-transform:uppercase; letter-spacing:0.04em; color:var(--ink);
-    padding:6px 10px; border:2px solid transparent; border-bottom:2px solid transparent;
+    padding:6px 8px; border:2px solid transparent; border-bottom:2px solid transparent;   /* 10 → 8 le 30 oct. 2026 : « Archives » remplace « Votes », plus long de 26 px */
     white-space:nowrap;
   }
   nav.tabs a .n{display:none;} /* fini la numérotation 01/02/03 */
@@ -1278,19 +1278,12 @@
     font-family:'Archivo Narrow',sans-serif; font-size:12.5px; font-weight:600;
     color:var(--slate); text-transform:uppercase; letter-spacing:0.04em; margin-top:4px;
   }
-  /* Le RÉSUMÉ EXÉCUTIF sur la carte (Saskatchewan, 30 sept. 2026) : une phrase à lire, donc en
-     casse normale, un filet d'accent à gauche pour la détacher du titre et des métadonnées. */
-  .bill-resume-executif{
-    margin:10px 0 0; padding-left:10px; border-left:3px solid var(--gold);
-    font-size:15.5px; line-height:1.45; font-weight:500; color:var(--ink); max-width:72ch;
-  }
-  .bill-summary .resume-executif{font-weight:700; margin:0 0 8px;}
-  .bill-summary .resume-origine{font-size:11px; color:var(--slate); margin:8px 0 0;}
   .hot-badge{
     background:var(--ink-bg); color:var(--yellow);
     font-family:'Archivo Narrow',sans-serif; font-size:12px; font-weight:700;
     padding:5px 11px; text-transform:uppercase; letter-spacing:0.04em; white-space:nowrap;
   }
+  .hot-badge-icone{padding:4px 7px; font-size:14px; line-height:1; cursor:help;} /* juste l'icône ; le nombre est dans l'infobulle */
   /* Résumé ouvert en 2 colonnes (maquette) : « en clair » + dernier événement */
   .bill-open-grid{display:grid; grid-template-columns:1.5fr 1fr; gap:32px; align-items:start;}
   .open-label{
@@ -1332,8 +1325,9 @@
   }
   .bill-more:hover{background:var(--ink-bg); color:var(--yellow);}
 
+  .bills-astuce{text-align:center; font-family:'Archivo Narrow',sans-serif; font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; color:var(--ink); font-weight:800; margin:-4px 0 14px;}
   /* Explainer jaune */
-  #band-challenge-explainer{margin-top:34px;}
+  #band-challenge-explainer{margin-top:34px; margin-bottom:34px;} /* autant d'air au-dessus qu'au-dessous, entre les cartes (Martin, 29 sept. 2026) */
   #band-challenge-explainer h2{
     font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase;
     letter-spacing:-0.02em; font-size:clamp(26px, 3.2vw, 40px); margin:0 0 14px;
@@ -1896,7 +1890,20 @@
   .md-mot{font-weight:800; padding:2px 10px; border:2px solid var(--ink); background:var(--paper-2);}
   .md-case{display:flex; align-items:flex-start; gap:10px; font-size:15px; line-height:1.45;}
   .md-case input{width:18px; height:18px; margin-top:2px; accent-color:var(--gold);}
+  .md-themes{border:0; margin:12px 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:8px 18px;}
+  .md-themes legend{padding:0; margin-bottom:8px;}
   @media (max-width:640px){ .md-carte{padding:16px 14px;} }
+  /* Vos projets de ville (ancienne page /mes-dossiers, fusionnée le 30 sept. 2026). La section porte
+     .ab-page pour les couleurs des villes (commun/abonnes.css) ; on lui retire le fond et la police
+     de page entière, et son titre prend le style des cartes de Mon dossier. */
+  .md-villes.ab-page{background:transparent; font-family:inherit; margin:34px 0 0; padding-top:24px; border-top:3px solid var(--ink);}
+  .md-villes-titre{font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-0.02em; font-size:clamp(22px,2.6vw,30px); margin:0 0 10px; color:var(--ink);}
+  #villes{scroll-margin-top:120px;}
+  /* Le thème de la section suit celui de DQ (html[data-theme=dark], jamais prefers-color-scheme), pas celui des villes (clair/sombre) :
+     sans ça, un ordinateur en mode sombre la mettait en sombre dans une page claire. L'id bat
+     « :root:not([data-theme=clair]) .ab-page » d'abonnes.css. */
+  #villes.ab-page{--fond:#F7F8FA; --carte:#FFFFFF; --encre:#16191D; --doux:#5B6570; --ligne:#DDE2E7; --ligne-forte:#C2CAD2; --accent:#0B8A4B; --accent-fond:#E6F6EC; --accent-encre:#076338; --fond-2:#EEF1F4;}
+  html[data-theme="dark"] #villes.ab-page{--fond:#0E1116; --carte:#161B22; --encre:#E6EAEE; --doux:#9AA5B1; --ligne:#262D36; --ligne-forte:#36404B; --accent:#3DD68C; --accent-fond:#0F2A1D; --accent-encre:#7BE7B2; --fond-2:#1C232C;}
 
   /* Légende de la présence aux votes (page Ministres, sous la composition). Neutre : ni rouge ni
      vert, le site ne juge pas ; la barre montre l'étendue réelle et la médiane. */
@@ -1998,11 +2005,10 @@
      un contraste de 1,8:1 en thème sombre, où le pied de page est clair. */
   .footer-nav-villes > span:first-child{color:var(--paper); font-weight:400;}
 
-  /* Français choisi : la page reste cachée le temps que commun/dq.js la traduise (script du
-     <head> de gabarit.html, qui la montre de toute façon après 1,5 s). Le site est anglophone
-     et son HTML est écrit en anglais : sans ça, un lecteur francophone voyait chaque page en
-     anglais avant qu'elle ne bascule. */
-  html.dq-fr:not(.dq-pret) body{visibility:hidden;}
+  /* Anglais choisi : la page reste cachée le temps que commun/dq.js la traduise (script du
+     <head> de gabarit.html, qui la montre de toute façon après 1,5 s). Sans ça, un lecteur
+     anglophone voyait chaque page en français avant qu'elle ne bascule. */
+  html.dq-en:not(.dq-pret) body{visibility:hidden;}
 
   /* L'en-tête sur deux rangées, quand logo, onglets et boutons ne tiennent pas côte à côte
      (commun/dq.js, majEnteteDeuxRangees, qui pose la classe) : logo et boutons en haut,
@@ -2030,6 +2036,18 @@
   .bill-lois summary{cursor:pointer; font-family:'Archivo Narrow',sans-serif; font-weight:700; font-size:12.5px; text-transform:uppercase; letter-spacing:0.04em;}
   .bill-lois ul{margin:8px 0 0; padding-left:20px; font-size:14px; line-height:1.45; columns:2 260px; column-gap:24px;}
 
+/* La ligne d'archives des projets de loi (commun/dq.js, renderArchivesNote). */
+.archives-note{margin:18px 0 0; font-size:15px; line-height:1.5; color:var(--ink);}
+.archives-note a{color:var(--ink); font-weight:800; text-decoration:underline; text-underline-offset:3px;}
+
+/* Promesses : une section par parti, celui qui forme le gouvernement en tête (renderPromises). */
+.prom-parti{margin-top:34px;}
+.prom-parti:first-child{margin-top:0;}
+.prom-parti-titre{display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin:0 0 16px; padding-bottom:10px; border-bottom:3px solid var(--ink); font-family:'Archivo',sans-serif; font-size:24px; font-weight:900; text-transform:uppercase; letter-spacing:-0.01em; color:var(--ink);}
+.prom-parti-puce{width:16px; height:16px; border:2px solid var(--ink); flex:none;}
+.prom-parti-n{margin-left:auto; font-size:12px; font-weight:800; letter-spacing:0.06em;}
+.prom-parti-role{font-size:11px; font-weight:800; letter-spacing:0.06em; padding:3px 8px; background:var(--ink); color:var(--card);}
+
 /* La page /regles : les règles de sources du site, une carte par règle. */
 .regles-liste{list-style:none; margin:28px 0 0; padding:0; display:grid; gap:16px;}
 .regle{border:3px solid var(--ink); background:var(--card); box-shadow:var(--shadow); padding:20px 24px;}
@@ -2038,6 +2056,771 @@
 .regle p{margin:0; font-size:15.5px; line-height:1.6; color:var(--ink); max-width:75ch;}
 .regles-suite{margin:26px 0 0; font-size:15px; line-height:1.6; color:var(--ink);}
 .regles-suite a{color:var(--ink); font-weight:800; text-decoration:underline; text-underline-offset:3px;}
+
+/* Promesses : les autres partis, repliés sous celui qui a le plus de sièges (un menu par parti). */
+.prom-parti-repli{margin-top:16px; border:3px solid var(--ink); background:var(--card); box-shadow:var(--shadow);}
+.prom-parti-repli > summary.prom-parti-titre{margin:0; padding:16px 20px; border-bottom:0; cursor:pointer; list-style:none; font-size:20px;}
+.prom-parti-repli > summary::-webkit-details-marker{display:none;}
+.prom-parti-repli > summary .prom-parti-n::after{content:" +"; font-size:18px;}
+.prom-parti-repli[open] > summary .prom-parti-n::after{content:" −";}
+.prom-parti-repli[open] > summary.prom-parti-titre{border-bottom:3px solid var(--ink); margin-bottom:16px;}
+.prom-parti-repli[open]{padding-bottom:4px;}
+.prom-parti-repli > .prom-card{margin-left:16px; margin-right:16px;}
+.prom-parti-repli > summary:focus-visible{outline:3px solid var(--ink); outline-offset:3px;}
+
+/* La page 404 (vue « introuvable ») : le faux vote et les liens. Du jaune, pas de blanc sur noir. */
+.p404-carte{margin:28px 0 0; border:3px solid var(--ink); background:var(--card); box-shadow:var(--shadow); padding:20px 24px;}
+.p404-surtitre{font-size:12px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink);}
+.p404-motion{margin:4px 0 16px; font-family:'Archivo',sans-serif; font-size:22px; font-weight:800; line-height:1.25; color:var(--ink);}
+.p404-decompte{display:flex; flex-wrap:wrap; gap:10px; margin:0; padding:0; list-style:none;}
+.p404-decompte li{flex:1 1 130px; border:3px solid var(--ink); padding:10px 14px; color:var(--ink);}
+.p404-decompte b{display:block; font-family:'Archivo',sans-serif; font-size:38px; font-weight:900; line-height:1;}
+.p404-decompte span{font-size:12px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase;}
+.p404-decompte .p404-contre{background:var(--yellow); border-color:#131313; color:#131313; flex-grow:2;}
+.p404-decompte .p404-contre b{font-size:58px;}
+.p404-verdict{margin:16px 0 0; font-size:15px; font-weight:800; text-transform:uppercase; letter-spacing:0.04em; color:var(--ink);}
+.p404-etapes{display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; padding:0; list-style:none; font-size:12.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.04em; color:var(--ink);}
+.p404-etapes li{border:2px solid var(--ink); padding:4px 9px;}
+.p404-etapes .fait{background:var(--yellow); color:#131313; border-color:#131313;}
+.p404-etapes .rate{opacity:0.55; text-decoration:line-through;}
+.p404-blague{margin:14px 0 0; font-size:13px; line-height:1.5; color:var(--ink);}
+.p404-blague a{color:var(--ink); font-weight:800; text-decoration:underline; text-underline-offset:3px;}
+.p404-liens{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px; margin:28px 0 0; padding:0; list-style:none;}
+.p404-liens a{display:block; border:3px solid var(--ink); background:var(--card); box-shadow:var(--shadow); padding:14px 16px; color:var(--ink); text-decoration:none; font-family:'Archivo',sans-serif; font-weight:900; font-size:17px; text-transform:uppercase;}
+.p404-liens a small{display:block; margin-top:5px; font-weight:500; font-size:13px; line-height:1.4; text-transform:none;}
+.p404-liens a:hover, .p404-liens a:focus-visible{background:var(--yellow); color:#131313;}
+
+/* FINANCES PUBLIQUES : le tableau de la bande bleue (renderFinances) et le bouton $ des fiches. */
+.finances-toolbar{grid-template-columns:minmax(0, 520px);}
+.fin-vide{border:3px dashed var(--card); padding:22px 24px; font-size:15px; line-height:1.5; color:var(--sur-fonce);}
+.fin-tete{margin:0 0 16px; font-family:'Archivo',sans-serif; font-size:22px; font-weight:900; text-transform:uppercase; letter-spacing:-0.01em; color:var(--sur-fonce);}
+.fin-tete b{font-weight:900;}
+.fin-grille{display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:18px; align-items:start;}
+.fin-bloc{background:var(--card); color:var(--ink); border:3px solid var(--ink); box-shadow:var(--shadow); padding:18px 20px;}
+.fin-bloc h3{margin:0 0 10px; font-family:'Archivo',sans-serif; font-size:16px; font-weight:900; text-transform:uppercase; letter-spacing:0.01em; line-height:1.25; color:var(--ink);}
+.fin-tag{display:inline-block; margin-left:6px; padding:2px 7px; background:var(--yellow); color:#131313; border:2px solid #131313; font-size:10.5px; letter-spacing:0.05em; vertical-align:2px;}
+.fin-entite{margin:0 0 8px; font-size:13.5px; font-weight:700; color:var(--ink);}
+.fin-table{width:100%; border-collapse:collapse; font-size:14px;}
+.fin-table td{padding:6px 0; border-bottom:1px solid var(--line-soft, #E5E2DA); vertical-align:top; color:var(--ink);}
+.fin-table td:last-child{text-align:right; white-space:nowrap; padding-left:14px; font-variant-numeric:tabular-nums; font-weight:700;}
+.fin-table .fin-total td{font-weight:900; border-top:2px solid var(--ink); border-bottom:0;}
+.fin-table .fin-n1 td:first-child{padding-left:14px;}
+.fin-table .fin-n2 td:first-child{padding-left:28px; font-size:13px;}
+.fin-table .fin-n2 td:last-child{font-weight:500; font-size:13px;}
+.fin-table .fin-n0 td{font-weight:800;}
+.fin-petit{font-weight:500; font-size:12px;}
+.fin-note{margin:12px 0 0; font-size:12.5px; line-height:1.5; color:var(--ink);}
+.fin-note a{color:var(--ink); font-weight:800; text-decoration:underline; text-underline-offset:2px;}
+.fin-btn{flex:none; width:34px; height:34px; padding:0; border:2px solid var(--ink); background:var(--yellow); color:#131313; font-family:'Archivo',sans-serif; font-size:17px; font-weight:900; line-height:1; cursor:pointer;}
+.fin-btn:hover, .fin-btn:focus-visible{background:var(--ink); color:var(--card);}
+.m-top-row .fin-btn{margin-left:auto; margin-right:8px;}
+.dep-actions{display:flex; align-items:center; gap:8px;}
+.dep-row{grid-template-columns:1fr 280px 156px;}
+@media (max-width:760px){ .dep-row{grid-template-columns:1fr;} }
+#band-finances .section-head .sub{color:var(--sur-fonce); opacity:1;}
+/* La flèche « en haut » à côté du menu des finances publiques. */
+.finances-toolbar{grid-template-columns:minmax(0, 520px) auto; justify-content:start; align-items:stretch; gap:12px;}
+.fin-haut{width:54px; min-height:48px; padding:0; border:3px solid var(--ink); background:var(--card); color:var(--ink); box-shadow:var(--shadow); font-family:'Archivo',sans-serif; font-size:24px; font-weight:900; line-height:1; cursor:pointer;}
+.fin-haut:hover, .fin-haut:focus-visible{background:var(--yellow); color:#131313;}
+@media (max-width:760px){ .finances-toolbar{grid-template-columns:minmax(0, 1fr) auto;} }
+
+/* La capsule « Votes ↑ ↓ » : classe tout le monde par présence aux votes (setMinistresSort). */
+.tri-vote-rang{display:flex; align-items:center; flex-wrap:wrap; gap:14px;}
+.tri-vote-rang h2{margin:0;}
+.tri-vote{display:inline-flex; align-items:stretch; border:3px solid var(--ink); background:var(--card); box-shadow:var(--shadow); vertical-align:middle;}
+.tri-vote-lbl{display:flex; align-items:center; padding:0 12px; font-family:'Archivo',sans-serif; font-size:12px; font-weight:900; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink);}
+.tri-vote-btn{width:38px; height:34px; padding:0; border:0; border-left:3px solid var(--ink); background:var(--card); color:var(--ink); font-family:'Archivo',sans-serif; font-size:19px; font-weight:900; line-height:1; cursor:pointer;}
+.tri-vote-btn:hover, .tri-vote-btn:focus-visible{background:var(--yellow); color:#131313;}
+.tri-vote-btn.on{background:var(--yellow); color:#131313;}
+#combinedTitle{display:flex; align-items:center; flex-wrap:wrap; gap:14px;}
+#ministresTitle, #combinedTitle{scroll-margin-top:90px;}
+.tri-vote-avis{flex:1 1 100%; border-left:6px solid var(--yellow); background:var(--card); padding:10px 14px; font-family:'Archivo',sans-serif; font-size:14px; font-weight:500; line-height:1.5; text-transform:none; letter-spacing:0; color:var(--ink);}
+
+/* Finances publiques : « le cabinet au complet » et « d'une année à l'autre », sous un rapport. */
+.fin-evol{margin-top:16px; padding-top:14px; border-top:3px solid var(--ink);}
+.fin-evol h4{margin:0 0 8px; font-family:'Archivo',sans-serif; font-size:13px; font-weight:900; letter-spacing:0.06em; text-transform:uppercase; color:var(--ink);}
+.fin-evol-defile{overflow-x:auto; -webkit-overflow-scrolling:touch;}
+.fin-table-evol{font-size:13px; min-width:100%;}
+.fin-table-evol th{padding:5px 0 5px 12px; text-align:right; font-size:11.5px; font-weight:900; white-space:nowrap; border-bottom:2px solid var(--ink); color:var(--ink);}
+.fin-table-evol td{padding:5px 0; font-weight:500;}
+.fin-table-evol td:first-child{font-weight:700; min-width:150px;}
+.fin-table-evol td:not(:first-child){text-align:right; white-space:nowrap; padding-left:12px; font-variant-numeric:tabular-nums; font-weight:500;}
+.fin-table-evol .fin-somme{font-weight:900; background:var(--yellow); color:#131313; padding-right:6px;}
+.fin-table-evol .fin-rien{opacity:0.6;}
+.fin-grille:has(.fin-evol){grid-template-columns:repeat(auto-fit, minmax(340px, 1fr));}
+.fin-bloc-large{grid-column:1 / -1; display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.25fr); gap:28px; align-items:start;}
+.fin-col{min-width:0;}
+.fin-col-plus .fin-evol:first-child{margin-top:0; padding-top:0; border-top:0;}
+.fin-grille:has(.fin-evol){grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));}
+.fin-table-evol td:first-child{min-width:120px;}
+@media (max-width:900px){ .fin-bloc-large{grid-template-columns:minmax(0, 1fr); gap:0;} .fin-col-plus .fin-evol:first-child{margin-top:16px; padding-top:14px; border-top:3px solid var(--ink);} }
+
+/* Finances publiques : la légende « Comment lire ce tableau », sous les blocs. */
+.fin-legende{margin-top:18px; background:var(--card); color:var(--ink); border:3px solid var(--ink); box-shadow:var(--shadow); padding:16px 20px;}
+.fin-legende summary{cursor:pointer; font-family:'Archivo',sans-serif; font-size:16px; font-weight:900; text-transform:uppercase; letter-spacing:0.01em; color:var(--ink);}
+.fin-legende dl{margin:12px 0 0; display:grid; grid-template-columns:minmax(150px, 220px) minmax(0, 1fr); gap:10px 20px;}
+.fin-legende dt{font-size:13.5px; font-weight:800; line-height:1.4; color:var(--ink);}
+.fin-legende dd{margin:0; font-size:13.5px; line-height:1.55; color:var(--ink);}
+@media (max-width:700px){ .fin-legende dl{grid-template-columns:minmax(0, 1fr); gap:4px 0;} .fin-legende dd{margin-bottom:10px;} }
+
+/* Le retour de la recherche des ministres et député·e·s, sous la boîte. */
+.search-retour{margin-top:10px; padding:10px 14px; background:var(--card); color:var(--ink); border:3px solid var(--ink); font-size:14px; line-height:1.6;}
+.search-retour a{color:var(--ink); font-weight:700;}
+.search-retour-nom{margin:2px 4px; padding:2px 10px; background:#FFD24D; color:#131313; border:2px solid #131313; font:inherit; font-weight:700; cursor:pointer;}
+.fiche-trouvee{outline:4px solid #FFD24D; outline-offset:2px;}
+.search-retour-source{display:block; margin-top:6px; font-size:12px; opacity:.8;}
+.search-retour-vide{display:inline-block; background:transparent; border-style:dashed; cursor:default;}
+
+/* Sur téléphone, la bande jaune de la dissolution remplissait tout le premier écran de l’accueil :
+   on ne voyait pas à quoi sert le site (Martin, 16 oct. 2026 : « tu peux l’enlever »). */
+@media (max-width:640px){ #band-dissolution{display:none;} }
+
+/* Le bouton café sous « Partager », sur les projets de la 44e législature (boutonCafe, commun/dq.js). Bleu poudre. */
+.bill-cafe-row{display:flex; justify-content:flex-end; margin-top:8px;}
+.bill-cafe-btn{display:inline-block; padding:6px 14px; background:#B0D4E8; color:#131313; border:2px solid #131313; box-shadow:3px 3px 0 #131313; font-family:'Archivo Narrow',sans-serif; font-size:13px; font-weight:700; text-decoration:none;}
+.bill-cafe-btn:hover{background:#FFD24D;}
+
+/* Mon dossier : la carte « Ce qui s'en vient » (outils pour abonné·e·s, annoncés d'avance). */
+.md-avenir-liste{margin:10px 0 0; padding-left:20px; display:grid; gap:8px; line-height:1.5;}
+.md-a-venir{border-style:dashed;}
+/* Page /abonnement (21 oct. 2026) : les outils avec leur état, et les trois forfaits. */
+.ab-outils{list-style:none; margin:12px 0 0; padding:0; display:grid; gap:10px; line-height:1.5;}
+.ab-outils li{display:flex; gap:12px; align-items:flex-start;}
+.ab-etat{flex:none; font-family:'Archivo',sans-serif; font-size:11.5px; font-weight:800; text-transform:uppercase; letter-spacing:.04em; padding:2px 8px; border:2px solid var(--ink); margin-top:2px; min-width:86px; text-align:center;}
+.ab-bientot{background:transparent; border-style:dashed;}
+.ab-dispo{background:var(--yellow); color:var(--sur-clair);}
+.ab-forfaits{list-style:none; margin:12px 0; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:12px;}
+.ab-forfaits li{border:2px solid var(--ink); padding:12px 14px; display:grid; gap:4px;}
+.ab-montant{font-family:'Archivo',sans-serif; font-size:26px; font-weight:900;}
+
+/* Qui a voté quoi, sous une loi sanctionnée (scrapers/build-frontend-data.js, caseVotes). */
+.bill-votes{margin-top:12px;}
+.bill-votes summary{cursor:pointer; font-weight:700;}
+.bill-votes-note{font-size:13px; line-height:1.5; margin:8px 0;}
+.bill-votes-grille{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:12px;}
+.bill-votes-col ul{list-style:none; margin:6px 0 0; padding:0; font-size:13px; line-height:1.6; max-height:320px; overflow:auto;}
+.bill-votes-col span{opacity:.7;}
+.bill-votes-ancien{opacity:.55;}
+/* Mémoires déposés en commission (caseMemoires ; la liste vient du serveur pour les abonné·e·s). */
+.bill-memoires-liste{list-style:none; margin:6px 0 0; padding:0; font-size:13px; line-height:1.6; max-height:320px; overflow:auto;}
+.bill-memoires-liste span{opacity:.7;}
+.md-memoires{margin:8px 0;}
+.md-memoires summary{cursor:pointer;}
+.bill-votes-mail{text-decoration:none; font-weight:700;}
+@media (max-width:640px){ .bill-votes-grille{grid-template-columns:minmax(0, 1fr);} }
+
+/* La case des votes prend l'allure de « Lois et règlements touchés » : un rectangle à part, un + / − (Martin, 18 oct. 2026). */
+.bill-votes{cursor:pointer; margin-top:12px; border:1px solid var(--line-soft); padding:12px 14px; background:var(--paper-2);}
+.bill-votes:hover{border-color:var(--ink);}
+.bill-votes summary{list-style:none; cursor:pointer; font-family:'Archivo Narrow',sans-serif; font-weight:700; font-size:12.5px; text-transform:uppercase; letter-spacing:0.04em;}
+.bill-votes summary::-webkit-details-marker{display:none;}
+.bill-votes summary::before{content:"+"; display:inline-block; width:1.1em; font-size:15px; font-weight:800; color:var(--gold);}
+.bill-votes[open] summary::before{content:"\2212";}
+
+/* Le ⧉ qui copie l'adresse, à côté du ✉ (case des votes). */
+.bill-votes-copie{background:none; border:0; padding:0 2px; margin:0; font:inherit; font-weight:700; cursor:pointer; color:inherit;}
+.bill-votes-copie:hover{color:var(--gold, #b8860b);}
+
+/* Mon dossier : « Ce qui vous préoccupe » (mdPreoccupations, commun/dq.js). */
+.md-preoc-texte{width:100%; box-sizing:border-box; margin:6px 0; padding:10px; border:2px solid var(--ink); font:inherit; background:var(--card); color:var(--ink);}
+.md-preoc-envoi{display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:12px;}
+.md-preoc-table{width:100%; border-collapse:collapse; margin:8px 0;}
+.md-preoc-table td{padding:6px 4px; border-bottom:1px solid var(--line-soft); vertical-align:middle;}
+.md-preoc-barre{width:40%;}
+.md-preoc-barre span{display:block; height:12px; background:#FFD24D; border:1px solid var(--ink);}
+.md-preoc-pc{width:4em; text-align:right; font-weight:700;}
+
+.md-preoc-alerte{color:var(--ink); background:#FFD24D; padding:6px 10px; border:2px solid var(--ink);}
+
+/* Mon dossier : compteur de mots ; Lexique : les messages côté admin (renderAdminPreoccupations). */
+.md-preoc-mots{margin-left:auto;}
+.md-preoc-trop{color:#b00020; font-weight:700;}
+.admin-preoc-defile{max-height:520px; overflow:auto; border:1px solid var(--line-soft);}
+.admin-preoc{width:100%; border-collapse:collapse; font-size:13.5px;}
+.admin-preoc th, .admin-preoc td{padding:6px 8px; border-bottom:1px solid var(--line-soft); text-align:left; vertical-align:top;}
+.admin-preoc td:nth-child(2){white-space:pre-wrap; max-width:520px;}
+.admin-preoc-spam td{opacity:.55;}
+
+.admin-preoc-actions{white-space:nowrap;}
+.admin-preoc-ok{font-weight:700; color:#1d7a3a;}
+
+/* Mon dossier : l'export des données (mdExport). */
+.md-export-boutons{display:grid; grid-template-columns:auto 1fr; gap:8px 12px; align-items:center;}
+
+/* Mon dossier : les alertes sur mesure (mdAlertes). */
+.md-sous-titre{font-size:14px; font-weight:700; margin:16px 0 6px;}
+.md-mots{list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:6px;}
+.md-mot{display:inline-flex; align-items:center; gap:6px; border:1px solid currentColor; padding:2px 4px 2px 10px; font-size:14px;}
+.md-mot .md-bouton-doux{padding:0 8px; min-width:0;}
+
+.md-dispo{display:inline-block; font-size:11px; font-weight:800; text-transform:uppercase; padding:0 6px; background:#FFD24D; color:#131313; border:1px solid #131313;}
+
+/* Flux RSS par ministère : une ligne par ministère, le + en ajoute une (mdFluxAjouterMinistere). */
+.md-flux-min{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:6px;}
+.md-flux-min select{max-width:100%;}
+.md-flux-min input{flex:1 1 220px; min-width:0;}
+.md-flux-plus{font-weight:800; min-width:2em;}
+
+/* Redéploiement du 21 oct. 2026 : les prix Stripe des trois forfaits (variables Vercel). */
+
+/* Les cases des forfaits, cliquables : jaunes au survol et une fois choisies (abChoisirForfait). */
+.ab-forfait{cursor:pointer; transition:background .12s;}
+.ab-forfait:hover, .ab-forfait:focus-visible, .ab-forfait-choisi{background:#FFD24D; color:#131313; outline:none;}
+.ab-forfait-choisi{box-shadow:4px 4px 0 #131313;}
+/* Codes cadeaux (21 oct. 2026) : la case du code et la liste des codes achetés, dans Mon dossier. */
+.ab-code-champ{font-family:monospace; text-transform:uppercase; letter-spacing:1px; min-width:16ch;}
+.ab-mes-codes{margin:4px 0 8px; padding-left:18px;}
+.ab-mes-codes code{font-weight:bold; letter-spacing:1px;}
+
+/* « Offrir un abonnement » discret mais visuel, sous « Votre compte » de Mon dossier (abonné·e·s). */
+.md-cadeau-discret{margin-top:10px; padding:10px 14px; border:2px dashed var(--ink); background:var(--card); font-size:13.5px; display:block;}
+.md-cadeau-ligne{margin-top:6px; padding-top:6px; border-top:1px dashed var(--ink);}
+.md-cadeau-titre{font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:.02em; margin-right:8px;}
+.md-cadeau-puce{background:var(--card); border:2px solid var(--ink); box-shadow:2px 2px 0 var(--ink); padding:3px 10px; margin:4px 6px 4px 0; font:inherit; font-size:13px; font-weight:700; cursor:pointer; color:var(--ink);}
+.md-cadeau-puce:hover, .md-cadeau-puce.ab-forfait-choisi{background:#FFD24D; color:#131313;}
+
+/* Les deux lignes alignées en colonnes : titre | les 3 boîtes | le texte. Sur téléphone, l'une sous l'autre. */
+.md-cadeau-discret > div[data-i18n]{display:grid; grid-template-columns:minmax(220px, 280px) auto 1fr; align-items:center; gap:4px 14px;}
+.md-cadeau-puces{display:grid; grid-template-columns:repeat(3, 120px); gap:8px;}
+.md-cadeau-puces .md-cadeau-puce{margin:0; text-align:center;}
+@media (max-width:760px){ .md-cadeau-discret > div[data-i18n]{grid-template-columns:1fr;} .md-cadeau-puces{grid-template-columns:repeat(3, minmax(0, 1fr));} }
+
+/* Combien de codes d'un coup, après « 1 an » (Martin, 21 oct. 2026). */
+.md-cadeau-puces{grid-template-columns:repeat(3, 120px) auto;}
+.md-cadeau-qte{font:inherit; font-size:13px; border:1px solid var(--ink); background:var(--bg, #fff); color:inherit; padding:2px 4px; cursor:pointer;}
+@media (max-width:760px){ .md-cadeau-puces{grid-template-columns:repeat(3, minmax(0, 1fr)) auto;} }
+
+.md-cadeau-discret > div[data-i18n]{grid-template-columns:minmax(220px, 360px) auto 1fr;}
+
+.md-cadeau-qte{width:64px; text-align:center;}
+
+/* Pas connecté : « Identifiez-vous d'abord » dans chaque case de forfait. */
+.ab-sans-compte .ab-forfait::after{content:attr(data-avis); display:block; margin-top:6px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--muted, #5B6570);}
+
+/* « Vous avez reçu un code? » surligné en jaune. */
+.md-lien-surligne{background:#FFD24D; color:#131313; padding:1px 5px; text-decoration:none;}
+.md-lien-surligne:hover{background:#131313; color:#FFD24D;}
+
+/* Lisibilité : les paragraphes des cartes respirent, sur téléphone surtout. */
+.md-carte p{line-height:1.5;}
+.md-lien-surligne{display:inline-block; margin-top:4px;}
+
+/* Téléphone : la pastille au-dessus du texte, le texte sur toute la largeur. */
+@media (max-width:600px){ .ab-outils li{flex-direction:column; gap:4px;} .ab-outils .ab-etat{min-width:0;} }
+
+/* « Selon les abonnements » : la pastille pointillée, un peu plus large que « Bientôt ». */
+.ab-selon{min-width:0; white-space:nowrap;}
+
+/* Partager la fiche d'un·e élu·e (22 oct. 2026), à gauche du bouton $. */
+.part-elu{position:relative; display:inline-flex; flex:none;}
+.part-btn{width:34px; height:34px; padding:0; border:2px solid var(--ink); background:var(--card); color:var(--ink); cursor:pointer; display:inline-flex; align-items:center; justify-content:center;}
+.part-btn:hover, .part-btn:focus-visible, .part-btn[aria-expanded="true"]{background:var(--ink); color:var(--card);}
+.part-menu{position:absolute; top:calc(100% + 4px); right:0; z-index:30; display:flex; flex-direction:column; min-width:140px; background:var(--card); border:2px solid var(--ink); box-shadow:3px 3px 0 var(--ink);}
+.part-menu a, .part-menu button{display:block; padding:8px 12px; font:inherit; font-size:13.5px; font-weight:700; color:var(--ink); text-decoration:none; background:none; border:0; text-align:left; cursor:pointer;}
+.part-menu a:hover, .part-menu button:hover{background:var(--yellow); color:#131313;}
+
+/* Ministres d'un parti disparu : le sprite d'arcade remplace la pastille (22 oct. 2026). */
+.parti-arcade{background:#131313 !important; color:inherit !important; border:2px solid #131313 !important; padding:1px 3px !important; display:inline-flex; align-items:center; cursor:help;}
+.parti-arcade svg{display:block;}
+
+/* Le ✕ qui efface une boîte de recherche (22 oct. 2026), visible seulement quand il y a du texte. */
+.bs-effacer{flex:none; width:48px; border:0; border-left:3px solid var(--ink); background:var(--card); color:var(--ink); font-size:20px; font-weight:900; line-height:1; cursor:pointer;}
+.bs-effacer:hover, .bs-effacer:focus-visible{background:var(--yellow); color:#131313;}
+.bs-effacer[hidden]{display:none;}
+
+/* Le « W » vers la page Wikipédia, à côté du $ (23 oct. 2026). */
+.wiki-btn{flex:none; width:34px; height:34px; display:inline-flex; align-items:center; justify-content:center; border:2px solid var(--ink); background:var(--card); color:var(--ink); font-family:Georgia,'Times New Roman',serif; font-size:18px; font-weight:700; line-height:1; text-decoration:none;}
+.wiki-btn:hover, .wiki-btn:focus-visible{background:var(--ink); color:var(--card);}
+/* Quatre petits boutons dans l'en-tête de la carte : plus serrés, « + Suivre » sur une ligne. */
+.m-top-row{gap:5px;}
+.m-top-row .part-btn, .m-top-row .wiki-btn, .m-top-row .fin-btn{width:30px; height:30px;}
+.m-top-row .follow-btn{white-space:nowrap;}
+/* Rangées des élu·e·s : quatre boutons (partage, W, $, Suivre) tiennent sur une ligne (23 oct. 2026). */
+.dep-row, .dep-table-head{grid-template-columns:1fr 280px 224px;}
+.dep-actions{gap:5px; justify-content:flex-end;}
+.dep-actions .part-btn, .dep-actions .wiki-btn, .dep-actions .fin-btn{width:30px; height:30px;}
+.dep-actions .follow-btn{white-space:nowrap;}
+@media (max-width:760px){ .dep-row{grid-template-columns:1fr;} .dep-actions{justify-content:flex-start;} }
+
+/* Une pastille par législature sur les cartes de ministres et d'élu·e·s (30 oct. 2026). */
+.leg-ruban{display:flex; gap:8px; align-items:stretch;}
+.leg-bloc{flex:1; min-width:0; border:2px solid var(--ink); padding:6px 9px; font-size:12.5px; line-height:1.45; font-weight:600;}
+.leg-bloc.leg-passe{border-color:var(--line-soft); color:var(--slate);}
+.leg-bloc.leg-cache{display:none;}
+.leg-num{font-family:'Archivo',sans-serif; font-weight:900; font-size:14px;}
+.leg-fleche{flex:none; border:2px solid var(--ink); background:var(--paper); font-weight:900; padding:0 7px; cursor:pointer;}
+.leg-fleche:hover{background:var(--yellow);}
+.leg-titre{font-size:12px; margin-bottom:4px;}
+.leg-pres{white-space:nowrap; margin:2px 0;}
+/* Sans rectangle (Martin, 30 oct. 2026) : un simple filet sépare les législatures. */
+.leg-bloc, .leg-bloc.leg-passe{border:0; padding:0 0 0 10px; border-left:2px solid var(--ink);}
+.leg-bloc.leg-passe{border-left-color:var(--line-soft);}
+.leg-num{font-size:13px;}
+/* Liste des député·e·s : une législature par segment, sur une ligne. */
+.leg-ligne-passe{color:var(--slate);}
+.leg-ligne-sep{color:var(--line-soft); font-weight:400;}
+.leg-seg.leg-cache{display:none;}
+.leg-seg.leg-premier > .leg-ligne-sep{display:none;}
+.leg-fleche-ligne{padding:0 5px; font-size:11px; line-height:1.3; margin-left:4px;}
+.leg-ruban.leg-ruban-ligne{display:inline; gap:0;}
+
+/* Les votes nominaux dans la carte d'un projet de loi (caseVotes, 30 oct. 2026) : les cartes de /votes, déjà ouvertes. */
+.bill-votes .bill-vote-card{margin:12px 0 0; cursor:default;}
+.bill-votes .bill-vote-card .vc-head{cursor:default;}
+.bill-votes .bill-vote-card .vc-nrow .bill-votes-mail, .bill-votes .bill-vote-card .vc-nrow .bill-votes-copie{margin-left:4px;}
+/* Les étapes de la légende des projets mènent à leur terme du Lexique. */
+a.bstep-lien{color:inherit; text-decoration:none;}
+a.bstep-lien:hover{background:var(--yellow); color:var(--sur-clair);}
+/* La page /archives : les liens d'une législature. */
+.archives-liens{line-height:1.9;}
+.archives-liens a, #archivesListe a, .regle-titre a{color:var(--ink); font-weight:800; text-decoration:underline; text-underline-offset:3px;}
+/* Les ancres du Lexique (/lexique#etapes) : sous l'en-tête collant, pas dessous. */
+.lexique-item[id]{scroll-margin-top:120px;}
+.leg-lien{color:inherit; text-decoration:underline; text-underline-offset:2px;}
+.leg-lien:hover{color:var(--gold);}
+/* « Réservé aux abonné·e·s » en jaune sur la case des mémoires (Martin, 30 oct. 2026). */
+.pastille-abonnes{background:#FFD24D; color:#131313; padding:1px 6px; font-weight:700; white-space:nowrap;}
+/* Pas de bouton café pour les abonné·e·s (Martin, 2 nov. 2026). */
+body.abonne .bill-cafe-row{display:none;}
+/* Bouton café animé (Martin, 3 nov. 2026) : icône croissant + tasse brune, bulle de 5 points. */
+.bill-cafe-btn{display:inline-flex; align-items:center; gap:8px; padding:5px 10px 5px 8px; --duree:8s;}
+.bill-cafe-btn .icone{flex:none; mix-blend-mode:multiply;}
+.bill-cafe-btn .bulle{position:relative; width:118px; height:22px; background:#fff; border:2px solid #131313; border-radius:11px; overflow:hidden;}
+.bill-cafe-btn .pt{position:absolute; top:7px; width:7px; height:7px; border-radius:50%; background:#F2B705;
+    animation:var(--a) var(--duree) linear 1 both;}
+.bill-cafe-btn .pt:nth-child(1){left:12px; --a:mange1} .bill-cafe-btn .pt:nth-child(2){left:33px; --a:mange2} .bill-cafe-btn .pt:nth-child(3){left:54px; --a:mange3}
+.bill-cafe-btn .pt:nth-child(4){left:75px; --a:mange4} .bill-cafe-btn .pt:nth-child(5){left:96px; --a:mange5}
+.bill-cafe-btn .passant{position:absolute; top:2px; left:0; transform:translateX(-26px); animation:traverse var(--duree) linear 1 both; animation-delay:calc(var(--suite, 0) * .75s);}
+
+/* Couvercle qui s'ouvre et se ferme en mangeant */
+.bill-cafe-btn .couvercle{transform-origin:3px 6px; animation:croque .22s steps(2) infinite;}
+@keyframes croque{50%{transform:rotate(-28deg);}}
+
+/* Cycle : la tasse traverse pendant les premiers 18 %, puis les points reviennent un à un. */
+@keyframes traverse{0%{transform:translateX(-26px)} 36%,100%{transform:translateX(124px)}}
+@keyframes mange1{0%,9.1%{background:#F2B705; transform:scale(1)} 10.6%{transform:scale(.6)} 12.1%,70%{background:#6B4A3A; transform:scale(1)} 73%,100%{background:#F2B705}}
+@keyframes mange2{0%,14.2%{background:#F2B705; transform:scale(1)} 15.7%{transform:scale(.6)} 17.2%,74%{background:#6B4A3A; transform:scale(1)} 77%,100%{background:#F2B705}}
+@keyframes mange3{0%,19.2%{background:#F2B705; transform:scale(1)} 20.7%{transform:scale(.6)} 22.2%,78%{background:#6B4A3A; transform:scale(1)} 81%,100%{background:#F2B705}}
+@keyframes mange4{0%,24.2%{background:#F2B705; transform:scale(1)} 25.7%{transform:scale(.6)} 27.2%,82%{background:#6B4A3A; transform:scale(1)} 85%,100%{background:#F2B705}}
+@keyframes mange5{0%,29.3%{background:#F2B705; transform:scale(1)} 30.8%{transform:scale(.6)} 32.3%,86%{background:#6B4A3A; transform:scale(1)} 89%,100%{background:#F2B705}}
+
+@media (prefers-reduced-motion: reduce){ .bill-cafe-btn .pt, .bill-cafe-btn .passant, .bill-cafe-btn .couvercle{animation:none;} .bill-cafe-btn .passant{display:none;} }
+/* Bouton café de la même grosseur que la case « Dernière activité » (Martin, 3 nov. 2026). */
+.bill-cafe-btn{padding:12px 16px; font-size:14px; gap:12px; width:100%; box-sizing:border-box;}
+.bill-cafe-btn .bulle{margin-left:auto;}
+/* « Partager » centré dans la colonne (Martin, 3 nov. 2026). */
+.bill-share-row{justify-content:center;}
+/* Pas de mot « Partager » : les icônes parlent d'elles-mêmes (Martin, 3 nov. 2026). */
+.bill-share-row .bill-share-label{display:none;}
+/* Boutons de partage aux couleurs des réseaux (Martin, 3 nov. 2026). */
+.bill-share-btn[data-reseau]{color:#fff; display:inline-flex; align-items:center; justify-content:center;}
+.bill-share-btn[data-reseau="x"]{background:#000;}
+.bill-share-btn[data-reseau="fb"]{background:#1877F2;}
+.bill-share-btn[data-reseau="li"]{background:#0A66C2;}
+.bill-share-btn[data-reseau="reddit"]{background:#FF4500;}
+.bill-share-btn[data-reseau]:hover{filter:brightness(1.15); color:#fff;}
+.bill-share-btn[data-reseau="threads"]{background:#000;}
+.bill-share-btn[data-reseau="bsky"]{background:#1185FE;}
+/* L'icône du bouton café flippe toutes les 5 s (Martin, 3 nov. 2026). */
+.bill-cafe-btn .icone{transition:transform .3s ease-in; object-fit:contain;}
+.bill-cafe-btn .icone.tourne{transform:rotateY(90deg);}
+/* Icône du bouton café un peu plus grosse (Martin, 3 nov. 2026), bouton toujours à 52 px de haut. */
+.bill-cafe-btn .icone{width:34px; height:34px;}
+.bill-cafe-btn{padding-top:7px; padding-bottom:7px;}
+/* Bouton café souple (Martin, 3 nov. 2026) : sur téléphone ou avec le zoom A+, le texte passe à la ligne
+   et la bulle descend sous le texte au lieu de pousser la colonne hors de la carte. */
+.bill-cafe-btn{flex-wrap:wrap; row-gap:6px; min-width:0;}
+.bill-cafe-row{min-width:0;}
+.bill-open-side, .bill-open-grid > *{min-width:0;}
+/* Très étroit (téléphone + zoom A+) : les boutons de l'en-tête et le logo passent à la ligne plutôt que de déborder. */
+html.etroit .header-ctrls{flex-wrap:wrap; justify-content:flex-end; row-gap:6px; max-width:100%;}
+html.etroit .brand{flex-wrap:wrap; row-gap:6px; max-width:100%;}
+/* Sur téléphone, icône, texte et bulle du bouton café centrés (Martin, 3 nov. 2026). */
+@media (max-width:760px){ .bill-cafe-btn{justify-content:center; text-align:center;} .bill-cafe-btn .bulle{margin-left:0;} }
+html.etroit .bill-cafe-btn{justify-content:center; text-align:center;}
+html.etroit .bill-cafe-btn .bulle{margin-left:0;}
+/* La pastille jaune peut passer à la ligne au lieu de déborder de sa case (téléphone + zoom A+). */
+.pastille-abonnes{white-space:normal; display:inline-block; max-width:100%; box-sizing:border-box;}
+
+/* Page d'un ministre (/ministres/<slug>, scripts/build-minister-pages.js). Texte FR et EN dans la
+   page, basculé par body.lang-en. */
+body:not(.lang-en) .en-txt, body.lang-en .fr-txt{display:none;}
+.min-hero{display:flex; gap:24px; align-items:flex-start; flex-wrap:wrap;}
+.min-tete{flex:1 1 280px; min-width:0;}
+.min-tete .follow-btn{margin-top:12px;}
+.min-photo{margin:0; flex:0 0 200px; max-width:100%;}
+.min-photo img{display:block; width:200px; max-width:100%; height:auto; border:3px solid var(--ink);}
+.min-photo figcaption{font-size:11.5px; color:var(--slate); margin-top:6px; line-height:1.35; overflow-wrap:anywhere;}
+.min-fiche{max-width:820px; overflow-wrap:break-word;}
+.min-fiche h2{margin:28px 0 10px; font-weight:800; text-transform:uppercase; font-size:18px;}
+.min-fiche h2:first-child{margin-top:0;}
+.min-liste{margin:0; padding-left:20px; line-height:1.5;}
+.min-liste li{margin-bottom:6px;}
+.min-faits{margin-top:14px; display:flex; flex-direction:column; gap:6px;}
+.min-faits .m-row{display:flex; justify-content:flex-start; gap:12px; flex-wrap:wrap;}
+.min-faits .m-label{min-width:150px;}
+.min-source{margin-top:30px; font-size:12px; color:var(--slate);}
+.min-source a{color:inherit;}
+.m-name a{color:inherit; text-decoration:none;}
+.m-name a:hover{text-decoration:none;}
+/* Promesses sur les fiches de ministres : la citation, puis la source en petit dessous. */
+.min-liste .min-promesse{margin-bottom:14px;}
+.min-promesse q{quotes:"« " " »";}
+.min-prom-source{display:block; margin-top:2px; font-size:13.5px; color:var(--slate);}
+.min-prom-source a{color:inherit; padding:0 2px; text-decoration:underline;}
+.min-prom-source a:hover{color:#131313; background:#FFE88A; text-decoration:none;}
+/* Réseaux sociaux sur les fiches de ministres (relevés sur le site du parti). */
+.min-colphoto{flex:0 0 200px; max-width:100%;}
+.min-reseaux{display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 0;}
+.min-reseaux a{display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; border:2px solid var(--ink); color:var(--ink); background:var(--card); text-decoration:none;}
+.min-reseaux a:hover{background:#FFE88A; color:#131313;}
+/* Nom du ministre sur les cartes : souligné jaune comme le fil d'Ariane, il mène à sa fiche (Martin, 4 nov. 2026). */
+.m-name a{color:inherit; text-decoration:none; border-bottom:4px solid #FFD24D;}
+.m-name a:hover{color:var(--gold); text-decoration:none; border-bottom-color:var(--gold);}
+.dep-name a{color:inherit; text-decoration:none; border-bottom:4px solid #FFD24D;}
+.dep-name a:hover{color:var(--gold); text-decoration:none; border-bottom-color:var(--gold);}
+/* Fiche sans vote encore : pastille bleue « À venir » (ni vert ni jaune, qui jugeraient). */
+.presence-avenir{background:var(--gold); color:#FFFFFF; border-color:var(--ink); text-transform:uppercase; font-size:13px;}
+/* Fiches de ministres : barre jaune devant chaque titre de section, pour donner du relief (Martin, 4 nov. 2026). */
+.min-fiche h2{border-left:8px solid #FFD24D; padding-left:10px; margin-top:28px;}
+/* Idées de mots-clés cliquables dans Mon dossier. */
+.md-exemples{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:8px 0 0; font-size:13.5px;}
+.md-exemples span{color:var(--slate); margin-right:2px;}
+.md-exemple{border:2px solid var(--ink); background:var(--card); color:var(--ink); padding:2px 9px; font:inherit; font-weight:700; cursor:pointer;}
+.md-exemple:hover{background:#FFE88A; color:#131313;}
+
+/* REFONTE de /mon-dossier (prototype, 3 nov. 2026) : en-tête + connexion compacte, compteurs,
+   « Pour commencer », tuiles des outils, bande « Nous écrire ». Même grammaire : bordures noires,
+   ombres décalées, jaune, bleu var(--gold). */
+#view-mondossier .mdr-tete{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px 32px; padding:28px 0 22px;}
+#view-mondossier .mdr-titre{margin:0; flex:1 1 420px; min-width:0;}
+.mdr-compte{flex:0 1 420px; min-width:0; width:100%;}
+.mdr-compte .md-carte{padding:14px 16px;}
+.mdr-connexion{border:3px solid var(--ink); background:var(--card); box-shadow:var(--shadow-sm); padding:14px 16px;}
+.mdr-connexion-lib{font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; font-size:13px; letter-spacing:.05em;}
+.mdr-connexion .md-ligne{margin-top:8px;}
+.mdr-connexion .md-ligne input{flex:1 1 180px; min-width:0; font:inherit; font-size:15px; padding:9px 10px; border:2px solid var(--ink); background:var(--card); color:var(--ink);}
+.mdr-connexion .md-note{margin:8px 0 0;}
+.mdr-btn-jaune{font-family:'Archivo',sans-serif; font-size:15px; font-weight:900; padding:9px 16px; background:var(--yellow); color:var(--sur-clair, #131313); border:2px solid var(--ink); box-shadow:3px 3px 0 var(--ink); cursor:pointer;}
+.mdr-btn-jaune:hover{transform:translate(-1px,-1px); box-shadow:4px 4px 0 var(--ink);}
+.mdr-btn-jaune:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink);}
+.mdr-btn-jaune:disabled{opacity:.6; cursor:default; transform:none;}
+
+.mdr-compteurs{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px;}
+.mdr-compteur{border:3px solid var(--ink); box-shadow:var(--shadow-sm); padding:14px 16px; display:flex; flex-direction:column; gap:2px; color:var(--ink);}
+.mdr-bleu{background:color-mix(in srgb, #0E4FC1 16%, var(--card));}
+.mdr-ocre{background:color-mix(in srgb, #D99A1E 22%, var(--card));}
+.mdr-vert{background:color-mix(in srgb, #0B8A4B 18%, var(--card));}
+.mdr-nb{font-family:'Archivo',sans-serif; font-weight:900; font-size:clamp(34px,5vw,48px); line-height:1;}
+.mdr-lib{font-family:'Archivo',sans-serif; font-weight:800; font-size:13px; text-transform:uppercase; letter-spacing:.04em;}
+.mdr-gratuit{margin:14px 0 28px; font-size:14.5px; color:var(--slate);}
+.mdr-gratuit b{color:var(--ink);}
+
+.mdr-h2{font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-0.01em; font-size:clamp(18px,2.2vw,24px); margin:0 0 12px;}
+.mdr-cartes{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px;}
+.mdr-carte{position:relative; border:3px solid var(--ink); background:var(--card); box-shadow:var(--shadow-sm); padding:16px; display:flex; flex-direction:column; gap:4px; transition:transform .1s, box-shadow .1s;}
+.mdr-carte:hover{transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--ink);}
+.mdr-num{font-family:'Archivo',sans-serif; font-weight:900; font-size:22px; color:var(--gold);}
+.mdr-carte-titre{font-size:17px;}
+.mdr-carte-sous{font-size:14px; color:var(--slate);}
+.mdr-carte-action{margin-top:8px; font-weight:800;}
+.mdr-carte-action a{color:var(--gold); text-decoration:underline; position:relative; z-index:1;}
+.mdr-carte-action a:first-child::after{content:''; position:absolute; inset:0;}
+.mdr-carte-action a:first-child{position:static;}
+.mdr-carte-action a + a{position:relative; z-index:2;}
+
+.mdr-plus{margin:34px 0 0; padding-top:24px; border-top:3px solid var(--ink);}
+.mdr-plus-tete{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:6px 16px; margin-bottom:4px;}
+.mdr-tuiles{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px;}
+.mdr-tuile{font:inherit; text-align:left; text-decoration:none; color:var(--ink); border:3px solid var(--ink); background:var(--card); box-shadow:var(--shadow-sm); padding:14px; display:grid; grid-template-columns:auto 1fr; grid-template-rows:auto auto; column-gap:12px; align-items:center; cursor:pointer;}
+.mdr-tuile .mdr-icone{grid-row:1 / span 2; color:var(--gold);}
+.mdr-tuile b{font-size:15.5px;}
+.mdr-tuile span{font-size:13.5px; color:var(--slate);}
+.mdr-tuile:hover, .mdr-tuile[aria-expanded="true"]{background:var(--yellow); color:var(--sur-clair, #131313);}
+.mdr-tuile:hover span, .mdr-tuile[aria-expanded="true"] span, .mdr-tuile:hover .mdr-icone, .mdr-tuile[aria-expanded="true"] .mdr-icone{color:var(--sur-clair, #131313);}
+.mdr-outils{margin-top:16px;}
+
+.mdr-bande{margin:34px 0 0; border:3px solid var(--ink); background:var(--ink); color:var(--card); padding:16px 18px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 20px;}
+.mdr-bande p{margin:0; font-size:16px;}
+#mdEcrirePli.ab-page{background:transparent; color:var(--ink); font-family:inherit; margin-top:16px; padding:0; min-height:0;}
+.mdr-pli #ecrire{margin-bottom:20px;}
+
+@media (max-width:760px){
+  .mdr-cartes, .mdr-tuiles{grid-template-columns:1fr;}
+  .mdr-compteurs{gap:8px;}
+  .mdr-compteur{padding:10px 8px;}
+  .mdr-lib{font-size:11px; letter-spacing:0;}
+  .mdr-compte{flex-basis:100%;}
+}
+
+/* Thème clair choisi sur le site mais système en sombre : abonnes.css attend data-theme="clair", le site écrit "light". */
+:root[data-theme="light"] #mdEcrirePli.ab-page, :root[data-theme="light"] #villes.ab-page{--fond:#F7F8FA; --carte:#FFFFFF; --encre:#16191D; --doux:#5B6570; --ligne:#DDE2E7; --ligne-forte:#C2CAD2; --fond-2:#EEF1F4;}
+
+/* VOS COURRIELS (Mon dossier, 3 nov. 2026) : une carte par provenance, interrupteurs DQ.
+   Rendu par boiteInfolettre (commun/infolettre.js). Hors de .ab-page : seulement les variables de DQ,
+   qui suivent déjà le thème clair/sombre du site. --mdc-accent vient de la carte (Assemblée, ville). */
+.mdc-section{margin:34px 0 0; padding-top:24px; border-top:3px solid var(--ink);}
+.mdc-chapeau{margin:-4px 0 16px; font-size:15px; color:var(--slate);}
+.mdc-cartes{display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px; align-items:start;}
+.mdc-carte{min-width:0; border:3px solid var(--ink); background:var(--card); box-shadow:var(--shadow-sm); border-top:10px solid var(--mdc-accent, var(--gold)); padding:14px 16px 12px; color:var(--ink);}
+.mdc-carte.ab-mtl-blocs{display:block; margin:0;}
+.mdc-tete{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:8px;}
+.mdc-tete h3{margin:0; font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-0.01em; font-size:18px; line-height:1.15;}
+.mdc-note, .mdc-aide{margin:0 0 8px; font-size:13px; line-height:1.45; color:var(--slate);}
+.mdc-lignes{display:flex; flex-direction:column;}
+.mdc-ligne{position:relative; display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px; align-items:start; padding:11px 0; border-top:2px solid var(--line-soft); cursor:pointer;}
+.mdc-ligne-arr{cursor:default;}
+.mdc-lignes > .mdc-ligne:first-child{border-top:0;}
+.mdc-texte{display:block; min-width:0;}
+.mdc-titre{font-weight:800; font-size:15px; line-height:1.3;}
+.mdc-freq{display:inline-block; margin:2px 0 0; padding:1px 7px; border:2px solid var(--ink); font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.03em; line-height:1.4; vertical-align:1px; max-width:100%;}
+.mdc-quoi{display:block; margin-top:4px; font-size:13.5px; line-height:1.45; color:var(--slate);}
+/* L'interrupteur : la case native reste dans le DOM (mêmes événements), cachée à l'œil. */
+.mdc-inter{position:absolute; opacity:0; width:1px; height:1px; margin:0; pointer-events:none;}
+.mdc-switch{position:relative; width:46px; height:26px; margin-top:1px; border:3px solid var(--ink); background:var(--paper); box-sizing:border-box; transition:background .12s;}
+.mdc-switch::after{content:''; position:absolute; top:3px; left:3px; width:14px; height:14px; background:var(--ink); transition:transform .12s;}
+.mdc-inter:checked + .mdc-switch{background:var(--mdc-accent, var(--gold));}
+.mdc-inter:checked + .mdc-switch::after{transform:translateX(20px); background:#FFFFFF; box-shadow:0 0 0 2px #131313;}
+.mdc-inter:focus-visible + .mdc-switch{outline:3px solid var(--yellow); outline-offset:2px;}
+.mdc-inter:disabled + .mdc-switch{opacity:.55;}
+.mdc-icone{display:flex; align-items:center; justify-content:center; width:46px; height:26px; color:var(--mdc-accent, var(--gold));}
+/* Arrondissements : puces carrées et menu DQ. */
+.mdc-puces{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px;}
+.mdc .mdc-puce{border-radius:0; display:inline-flex; align-items:center; gap:6px; padding:3px 4px 3px 9px; border:2px solid var(--ink); background:var(--yellow); color:#131313; font-size:13px; font-weight:800; max-width:100%;}
+.mdc .mdc-puce-x{display:inline-flex; align-items:center; justify-content:center; width:20px; height:20px; padding:0; border:0; background:transparent; color:#131313; cursor:pointer;}
+.mdc .mdc-puce-x:hover{background:#131313; color:#FFD24D;}
+.mdc-select{position:relative; display:block; margin-top:8px; max-width:100%;}
+.mdc-select::after{content:''; position:absolute; right:13px; top:50%; width:7px; height:7px; border-right:3px solid var(--ink); border-bottom:3px solid var(--ink); transform:translateY(-70%) rotate(45deg); pointer-events:none;}
+.mdc .mdc-select select{margin:0; max-width:none; appearance:none; -webkit-appearance:none; width:100%; font:inherit; font-size:14px; font-weight:700; padding:7px 36px 7px 10px; border:2px solid var(--ink); border-radius:0; background:var(--card); color:var(--ink); box-shadow:3px 3px 0 var(--ink); cursor:pointer;}
+.mdc-select select:focus-visible{outline:3px solid var(--yellow); outline-offset:2px;}
+/* Langues de Montréal : deux pastilles à bascule. */
+.mdc-langues{display:inline-flex; flex:none;}
+.mdc-langue{position:relative; cursor:pointer;}
+.mdc-langue input{position:absolute; opacity:0; width:1px; height:1px; margin:0;}
+.mdc-langue span{display:block; padding:3px 9px; border:2px solid var(--ink); font-family:'Archivo',sans-serif; font-weight:900; font-size:13px; background:var(--card); color:var(--ink);}
+.mdc-langue + .mdc-langue span{border-left:0;}
+.mdc-langue input:checked + span{background:var(--ink); color:var(--paper);}
+.mdc-langue input:focus-visible + span{outline:3px solid var(--yellow); outline-offset:1px;}
+.mdc-pied{margin:8px 0 0; padding-top:8px; border-top:2px solid var(--line-soft); font-size:12px; color:var(--slate);}
+.mdc-etat{margin:12px 0 0; font-size:13px; color:var(--slate);}
+#courriels{scroll-margin-top:120px;}
+
+/* Offrir un abonnement (3 nov. 2026) : une carte DQ repliée, ouverte par le bouton de l'en-tête. */
+.mdr-lien-btn{font:inherit; font-weight:800; padding:0; border:0; background:none; color:var(--gold); text-decoration:underline; cursor:pointer;}
+.mdr-offrir{margin:16px 0 0;}
+.mdr-offrir .md-cadeau-discret.mdr-offrir-carte{margin:0; padding:16px; border:3px solid var(--ink); box-shadow:var(--shadow-sm); background:var(--card); font-size:14px;}
+.mdr-offrir-carte[hidden]{display:none !important;}
+.mdr-offrir-titre{margin:0 0 10px; font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; font-size:17px;}
+.mdr-offrir .md-cadeau-ligne{border-top:2px solid var(--line-soft); margin-top:10px; padding-top:10px;}
+.mdr-offrir .md-cadeau-titre{font-size:14px;}
+.mdr-offrir .md-cadeau-discret > div[data-i18n]{display:grid; grid-template-columns:110px minmax(0,1fr); align-items:center; gap:6px 14px;}
+.mdr-offrir .md-cadeau-discret > div[data-i18n] > .md-note{grid-column:2;}
+.mdr-offrir .md-cadeau-puces{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)) 64px; gap:8px; min-width:0;}
+.mdr-offrir .md-cadeau-puce{margin:0; min-width:0; padding:5px 6px; text-align:center; white-space:normal;}
+@media (max-width:640px){ .mdr-offrir .md-cadeau-discret > div[data-i18n]{grid-template-columns:minmax(0,1fr);} .mdr-offrir .md-cadeau-discret > div[data-i18n] > .md-note{grid-column:1;} .mdr-offrir .md-cadeau-puces{grid-template-columns:repeat(3, minmax(0,1fr));} }
+.mdr-offrir .md-cadeau-qte{border:2px solid var(--ink); border-radius:0; background:var(--card); color:var(--ink); font:inherit; font-weight:700; width:64px; padding:3px 6px;}
+
+/* Nous écrire (3 nov. 2026) : le formulaire au style DQ, plus de vert. */
+#mdEcrirePli .mdr-ecrire{border:3px solid var(--ink); border-radius:0; background:var(--card); box-shadow:var(--shadow-sm); color:var(--ink);}
+#mdEcrirePli .mdr-ecrire h2{font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; color:var(--ink);}
+#mdEcrirePli .mdr-ecrire .ab-chapeau, #mdEcrirePli .mdr-ecrire .ab-note{color:var(--slate);}
+#mdEcrirePli .ab-message select, #mdEcrirePli .ab-message textarea{border:2px solid var(--ink); border-radius:0; background:var(--card); color:var(--ink); font:inherit; padding:8px 10px;}
+#mdEcrirePli .ab-message select:focus-visible, #mdEcrirePli .ab-message textarea:focus-visible{outline:3px solid var(--yellow); outline-offset:2px;}
+#mdEcrirePli .ab-message .ab-bouton{font-family:'Archivo',sans-serif; font-weight:900; font-size:15px; padding:9px 18px; border-radius:0; background:#131313; color:#FFD24D; border:2px solid var(--ink); box-shadow:3px 3px 0 var(--gold); cursor:pointer;}
+#mdEcrirePli .ab-message .ab-bouton:hover{background:var(--yellow); color:#131313;}
+#mdEcrirePli .ab-merci{border:3px solid var(--ink); background:var(--yellow); color:#131313; padding:12px 14px; border-radius:0; font-weight:700;}
+@media (max-width:640px){ .mdc-cartes{grid-template-columns:minmax(0,1fr);} .mdc-carte{padding:12px 12px 10px;} }
+/* Compteur de suivis à côté du bouton Suivre (4 nov. 2026). */
+.nb-suivis{font-weight:inherit;}
+/* Un espace entre les cartes des ministres et la bande Finances publiques (Martin, 4 nov. 2026). */
+#ministresGrid{margin-bottom:48px;}
+/* Vos projets de ville, refonte (4 nov. 2026) : en-tête avec compte et « + Ajouter un projet »,
+   projets suivis en grille de cartes groupées par ville (bandeau --ville), catalogue en cartes.
+   Préfixe #villes pour passer devant commun/abonnes.css (.ab-page details.ab-dossier…). */
+#villes{position:relative;}
+#villes .vp-entete{display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:0 0 14px; padding-right:250px; min-height:48px;}
+#villes .vp-entete .md-villes-titre{margin:0;}
+#villes .vp-compte{display:inline-block; min-width:34px; padding:3px 9px; text-align:center; font-family:'Archivo',sans-serif; font-weight:900; font-size:16px; background:#FFD24D; color:#131313; border:3px solid #131313; box-shadow:3px 3px 0 #131313;}
+#villes .vp-compte[hidden]{display:none;}
+#villes details.ab-suggestions{border:0; background:transparent; box-shadow:none; padding:0; margin:0;}
+#villes details.ab-suggestions > summary.vp-ajouter{position:absolute; top:24px; right:0; list-style:none; cursor:pointer; display:inline-flex; align-items:center; min-height:44px; padding:8px 16px; font-family:'Archivo',sans-serif; font-weight:800; font-size:15px; text-transform:uppercase; letter-spacing:.01em; background:var(--card); color:var(--ink); border:3px solid var(--ink); box-shadow:4px 4px 0 var(--ink); transition:transform .08s, box-shadow .08s;}
+#villes details.ab-suggestions > summary.vp-ajouter::after{content:none; display:none;}
+#villes details.ab-suggestions > summary.vp-ajouter::-webkit-details-marker{display:none;}
+#villes details.ab-suggestions > summary.vp-ajouter:hover{transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--ink);}
+#villes details.ab-suggestions > summary.vp-ajouter:focus-visible{outline:3px solid var(--gold); outline-offset:3px;}
+#villes .vp-ajouter-ouvert, #villes details[open] > summary .vp-ajouter-ferme{display:none;}
+#villes details[open] > summary .vp-ajouter-ouvert{display:inline;}
+#villes details.ab-suggestions > .ab-pliable-corps{margin:0 0 28px; padding:18px; background:var(--paper); border:3px solid var(--ink); box-shadow:var(--shadow);}
+#villes .vp-cat-titre{margin:0 0 6px; display:flex; align-items:center; gap:10px; font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; font-size:20px; color:var(--ink);}
+#villes .vp-cat-titre .vp-compte{font-size:14px; padding:1px 7px; box-shadow:none;}
+#villes .vp-ville{--ville:var(--gold); margin:0 0 26px;}
+#villes .vp-ville-titre{display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin:0 0 12px; padding:6px 12px; background:var(--ville); color:#fff; border:3px solid #131313; font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; font-size:17px; letter-spacing:.01em;}
+#villes .vp-ville-titre span{font-size:13px; font-weight:700; text-transform:none; letter-spacing:0;}
+#villes .vp-grille{display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:18px; align-items:stretch;}
+#villes details.ab-dossier{margin:0; padding:0; background:var(--card); color:var(--ink); border:3px solid var(--ink); border-top:8px solid var(--ville); border-radius:0; box-shadow:5px 5px 0 var(--ink); min-width:0;}
+#villes details.ab-dossier[open]{grid-column:1/-1;}
+#villes details.ab-dossier > summary{display:flex; flex-direction:column; gap:12px; padding:16px 18px; border-radius:0; height:100%; box-sizing:border-box;}
+#villes details.ab-dossier[open] > summary{height:auto; border-bottom:3px solid var(--ink); border-radius:0;}
+#villes details.ab-dossier > summary::after{content:none; display:none;}
+#villes details.ab-dossier > summary:hover{background:transparent;}
+#villes details.ab-dossier > summary:focus-visible{outline:3px solid var(--gold); outline-offset:-6px;}
+#villes .vp-titre{margin:0; font-family:'Archivo',sans-serif; font-weight:900; font-size:22px; line-height:1.15; letter-spacing:-0.01em; color:var(--ink); overflow-wrap:anywhere;}
+#villes .vp-chiffres{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:4px; font-size:14.5px; color:var(--slate, var(--ink));}
+#villes .vp-chiffres li:first-child{font-weight:800; color:var(--ink); font-size:16px;}
+#villes .vp-chiffres strong{color:var(--ink);}
+#villes .vp-actions{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:auto; padding-top:4px;}
+#villes .vp-voir{display:inline-flex; align-items:center; min-height:40px; padding:6px 14px; background:#FFD24D; color:#131313; border:3px solid #131313; box-shadow:3px 3px 0 #131313; font-family:'Archivo',sans-serif; font-weight:800; font-size:14px; text-transform:uppercase;}
+#villes details.ab-dossier > summary:hover .vp-voir{transform:translate(-1px,-1px); box-shadow:4px 4px 0 #131313;}
+#villes .vp-voir-ouvert, #villes details[open] .vp-voir-ferme{display:none;}
+#villes details[open] .vp-voir-ouvert{display:inline;}
+#villes .vp-retirer{font-size:13px; color:var(--slate, var(--ink)); text-decoration:underline; background:none; border:0; padding:4px 0; cursor:pointer;}
+#villes .ab-dossier-corps{padding:16px 18px 18px;}
+#villes .vp-sugg{display:flex; flex-direction:column; gap:8px; margin:0; padding:14px 16px; background:var(--card); color:var(--ink); border:3px solid var(--ink); border-top:6px solid var(--ville); border-radius:0; box-shadow:4px 4px 0 var(--ink); min-width:0;}
+#villes .vp-sugg h3{margin:0; font-family:'Archivo',sans-serif; font-weight:900; font-size:19px; line-height:1.15; color:var(--ink);}
+#villes .vp-sugg .ab-meta{font-size:13.5px;}
+#villes .vp-sugg .ab-bouton{background:var(--ville); border:3px solid #131313; color:#fff; border-radius:0; box-shadow:3px 3px 0 #131313; font-weight:800; text-transform:uppercase; min-height:40px;}
+#villes .vp-sugg .ab-bouton:disabled{opacity:.6;}
+@media (max-width:640px){
+  #villes .vp-entete{padding-right:0;}
+  #villes details.ab-suggestions > summary.vp-ajouter{position:static; display:flex; justify-content:center; width:100%; margin:0 0 16px; box-sizing:border-box;}
+  #villes details.ab-suggestions > .ab-pliable-corps{padding:14px 12px;}
+  #villes .vp-grille{grid-template-columns:minmax(0,1fr);}
+  #villes .vp-titre{font-size:20px;}
+}
+/* Sous le bouton café d'un projet de loi : suivre en se connectant, puis Devenez DossierQuébec (4 nov. 2026). */
+.bill-abo{margin:14px 0 0; padding:14px 16px; border:3px solid var(--ink); background:var(--card); box-shadow:4px 4px 0 var(--ink);}
+.bill-abo-titre{display:block; font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; font-size:14.5px; margin-bottom:8px;}
+.bill-abo-ligne{display:flex; gap:8px; flex-wrap:wrap;}
+.bill-abo-ligne input{flex:1 1 180px; min-width:0; padding:8px 10px; border:2px solid var(--ink); background:var(--card); color:var(--ink); font:inherit;}
+.bill-abo-btn{padding:8px 14px; border:3px solid var(--ink); background:#FFD24D; color:#131313; font:inherit; font-weight:800; cursor:pointer; white-space:nowrap;}
+.bill-abo-btn:hover{background:var(--gold); color:#FFFFFF;}
+.bill-abo-note{margin:6px 0 0; font-size:12.5px; color:var(--slate);}
+body.connecte .bill-abo-suivre{display:none;}
+body.abonne .bill-abo, body.abonne .bill-abo-devenir{display:none;}
+.bill-abo-devenir{margin-top:14px;}
+
+/* REPRÉSENTE TA VILLE (6 nov. 2026) : formulaire d'intérêt, /represente-ta-ville. */
+.rtv{max-width:760px; margin:0 auto; padding:28px 0 48px;}
+.rtv-etapes{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:28px;}
+.rtv-etape{border:3px solid var(--ink); background:var(--card); box-shadow:4px 4px 0 var(--ink); padding:14px 16px;}
+.rtv-etape b{display:inline-block; background:#FFD24D; border:2px solid var(--ink); padding:0 8px; font-family:'Archivo',sans-serif; font-weight:900; margin-bottom:6px;}
+.rtv-etape p{margin:0; font-size:15px; line-height:1.45;}
+.rtv-form{display:grid; gap:14px; border:3px solid var(--ink); background:var(--card); box-shadow:4px 4px 0 var(--ink); padding:20px 22px;}
+.rtv-form label{display:grid; gap:6px; font-weight:700; font-size:14px;}
+.rtv-form input:not([type=radio]), .rtv-form textarea{font:inherit; font-weight:400; padding:10px 12px; border:2px solid var(--ink); background:#fff; color:#131313;}
+.rtv-form fieldset{border:0; margin:0; padding:0; display:grid; gap:6px;}
+.rtv-form legend{font-weight:700; font-size:14px; margin-bottom:6px;}
+.rtv-form .rtv-choix{display:flex; align-items:center; gap:8px; font-weight:400;}
+.rtv-form .bill-more{justify-self:start; cursor:pointer;}
+.rtv-pot{position:absolute; left:-9999px; width:1px; height:1px; opacity:0;}
+.rtv-note{margin:0; font-size:13px; color:var(--muted, #5B6570);}
+.rtv-merci{margin:0; font-size:16px;}
+@media (max-width:760px){ .rtv-etapes{grid-template-columns:1fr;} }
+.rtv-h1{font-size:clamp(40px, 7vw, 88px) !important; line-height:1 !important; overflow-wrap:anywhere;}
+.rtv-lien{color:inherit; font-weight:700; text-decoration:underline; text-decoration-color:#FFD24D; text-decoration-thickness:4px; text-underline-offset:3px;}
+.rtv-lien:hover{text-decoration-color:#0E4FC1;}
+
+/* « Une réalisation de DAFR Solution » : signature sans surlignage (6 nov. 2026). */
+#footerDafr{ color:inherit; }
+
+/* Représentez votre ville : les prix (7 nov. 2026). */
+.rtv-prix{border:3px solid var(--ink); background:var(--card); box-shadow:4px 4px 0 var(--ink); padding:16px 18px; margin-bottom:28px;}
+.rtv-prix p{margin:0 0 10px; font-size:15px; line-height:1.45;}
+.rtv-prix-h{font-family:'Archivo',sans-serif; font-weight:900; font-size:20px; margin:0 0 12px;}
+.rtv-grille{border-collapse:collapse; margin:0 0 12px; font-size:15px;}
+.rtv-grille td{padding:5px 18px 5px 0; border-bottom:1px solid var(--line, #ddd);}
+.rtv-grille td:last-child{font-weight:800; text-align:right; padding-right:0;}
+.rtv-fondateur{background:#FFF3C4; color:#131313; border-left:4px solid #FFD24D; padding:8px 10px;}
+
+/* Le lien LinkedIn, à la fin du mot de Martin (17 déc. 2026). La couleur n'est pas fixée :
+   le lien prend celle du site, qui n'est pas la même d'un Dossier à l'autre. */
+.createur-lien{margin:18px 0 0;}
+.createur-lien a{color:inherit; font-weight:600; font-size:14px; letter-spacing:.04em; text-decoration:underline; text-underline-offset:3px; text-decoration-color:currentColor; opacity:.9;}
+.createur-lien a:hover{text-decoration-thickness:2px;}
+
+/* « En bref » (19 déc. 2026, repris de DossierNewfoundland) : la phrase claire prend la place
+   du titre sur la carte, le titre officiel passe AU-DESSUS, en petit (23 déc. 2026). Les deux jetons ci-dessous
+   ne sont PAS limités à .bill : la phrase paraît aussi dans la bande des plus consultés
+   (.ch-card), dans les rangées de l’accueil (.nb-ligne) et dans le HTML servi avant le script.
+   Un sélecteur scopé les y laisserait sans style. */
+.bill h3.bill-enbref{font-size:20px; line-height:1.35; font-weight:700;}
+/* Les deux jetons ci-dessous ne sont PLUS limités à .bill : la phrase paraît aussi dans la bande
+   des plus consultés (.ch-card), dans les rangées de l'accueil (.nb-ligne) et dans le HTML servi
+   avant le script (scripts/build-section-pages.js). Un sélecteur scopé les y laissait sans style. */
+.enbref-tag{color:var(--gold); font-size:13px; text-transform:uppercase; letter-spacing:.04em; font-weight:800;}
+.sur-titre-officiel b{font-weight:800; color:var(--ink);}
+.sur-titre-officiel{margin:0 0 5px; font-weight:400; font-size:12.5px; line-height:1.4; color:var(--slate);
+  display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden;}
+/* Carte compacte de la bande : la phrase fait jusqu'à 180 signes dans une colonne au tiers de la
+   largeur. Trois lignes au plus. Le poids du titre retombe à 600 pour qu'elle reste lisible. */
+.ch-card .ch-title.ch-enbref{font-weight:600; line-height:1.4;
+  display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;}
+.ch-card .enbref-tag{font-size:11px;}
+.ch-card .sur-titre-officiel{margin:0 0 4px; font-size:11.5px; -webkit-line-clamp:3;}
+/* Rangée de l'accueil : l'étiquette est en ligne dans le <summary>, pas en bloc. */
+.nb-ligne .enbref-tag{font-size:11px;}
+.nb-ligne .sur-titre-officiel{margin:0 0 3px; font-size:12px;}
+/* Le corps de la rangée est une grille à deux colonnes. Le titre officiel y entre en troisième
+   enfant : sans cette règle il se serre dans la première colonne et pousse les métadonnées sous
+   le résumé. Il tient toute la largeur, comme la ligne de titre qu’il remplace. */
+
+/* ===== Propre à DossierSaskatchewan (gardé de l'ancienne feuille, 28 déc. 2026) ===== */
+  /* Le RÉSUMÉ EXÉCUTIF sur la carte (Saskatchewan, 30 sept. 2026) : une phrase à lire, donc en
+     casse normale, un filet d'accent à gauche pour la détacher du titre et des métadonnées. */
+  .bill-resume-executif{
+    margin:10px 0 0; padding-left:10px; border-left:3px solid var(--gold);
+    font-size:15.5px; line-height:1.45; font-weight:500; color:var(--ink); max-width:72ch;
+  }
+  .bill-summary .resume-executif{font-weight:700; margin:0 0 8px;}
+  .bill-summary .resume-origine{font-size:11px; color:var(--slate); margin:8px 0 0;}
+  .hot-badge{
+    background:var(--ink-bg); color:var(--yellow);
+    font-family:'Archivo Narrow',sans-serif; font-size:12px; font-weight:700;
+    padding:5px 11px; text-transform:uppercase; letter-spacing:0.04em; white-space:nowrap;
+  }
+  /* Résumé ouvert en 2 colonnes (maquette) : « en clair » + dernier événement */
+  .bill-open-grid{display:grid; grid-template-columns:1.5fr 1fr; gap:32px; align-items:start;}
+  .open-label{
+    font-family:'Archivo Narrow',sans-serif; font-size:12.5px; font-weight:700;
+    text-transform:uppercase; letter-spacing:0.06em; color:var(--gold); margin-bottom:12px;
+  }
+  .open-label.side{color:var(--slate); margin-bottom:0;}
+  .bill-open-side{display:flex; flex-direction:column; gap:10px;}
+  .last-event-box{
+    border:2px solid var(--ink); background:var(--paper);
+    padding:14px 16px; font-size:14px; font-weight:600; line-height:1.4;
+  }
+  .bill-open-side .bill-more{display:block; text-align:center;}
+  .bill-summary p{font-size:14px;}
+  @media (max-width:760px){ .bill-open-grid{grid-template-columns:1fr;} }
+
+  /* Pastilles de statut bordées */
+  .status-pill{border:2px solid var(--ink); font-weight:700; font-size:11.5px;}
+  .status-sanctionne{background:var(--green-soft); color:#14532D;}
+  .status-encours{background:var(--gold-soft); color:var(--gold);}
+  .status-glace{background:var(--line-soft); color:var(--ink);}
+  .status-mort{background:var(--ink); color:var(--card); border:2px solid var(--ink);}
+
+  /* Boutons Demander une explication / Suivre / partage */
+  .follow-btn{
+    border:3px solid var(--ink); background:var(--card); color:var(--ink);
+    font-family:'Archivo',sans-serif; font-weight:800; text-transform:uppercase;
+    letter-spacing:0.03em; cursor:pointer;
+  }
+  .follow-btn:hover{background:var(--yellow); color:var(--sur-clair);}
+  .follow-btn.on{background:var(--ink-bg); color:var(--yellow);}
+  .follow-btn:disabled{background:var(--ink-bg); color:var(--yellow); opacity:1;}
+
+  /* CTA texte intégral (jaune, ombre dure) */
+  .bill-more{
+    border:3px solid var(--ink); background:var(--yellow); color:var(--sur-clair);
+    font-weight:800; text-transform:uppercase; letter-spacing:0.03em;
+    box-shadow:var(--shadow-sm); padding:12px 18px;
+  }
+  .bill-more:hover{background:var(--ink-bg); color:var(--yellow);}
+
+  /* Explainer jaune */
+  html.dq-fr:not(.dq-pret) body{visibility:hidden;}
 
 /* Partager et Wikipédia sur les fiches d'élu·e·s (30 oct. 2026, comme DQ) */
 .part-btn{flex:none; width:30px; height:30px; padding:0; border:2px solid var(--ink); background:var(--card); color:var(--ink); cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-weight:900;}
@@ -2099,114 +2882,6 @@
 .bill-votes .bill-vote-card .vc-head{cursor:default;}
 .bill-votes .bill-vote-card .vc-nrow .bill-votes-mail, .bill-votes .bill-vote-card .vc-nrow .bill-votes-copie{margin-left:4px;}
 
-/* ===== Bouton café, partage aux couleurs des réseaux, zoom A+ (portés de DossierQuébec, 3 nov. 2026) ===== */
-/* Le bouton café sous « Partager » (boutonCafe, commun/dq.js). Bleu poudre. */
-.bill-cafe-row{display:flex; justify-content:flex-end; margin-top:8px;}
-.bill-cafe-btn{display:inline-block; padding:6px 14px; background:#B0D4E8; color:#131313; border:2px solid #131313; box-shadow:3px 3px 0 #131313; font-family:'Archivo Narrow',sans-serif; font-size:13px; font-weight:700; text-decoration:none;}
-.bill-cafe-btn:hover{background:#FFD24D;}
-
-/* Bouton café animé (Martin, 3 nov. 2026) : icône croissant + tasse brune, bulle de 5 points. */
-.bill-cafe-btn{display:inline-flex; align-items:center; gap:8px; padding:5px 10px 5px 8px; --duree:8s;}
-.bill-cafe-btn .icone{flex:none; mix-blend-mode:multiply;}
-.bill-cafe-btn .bulle{position:relative; width:118px; height:22px; background:#fff; border:2px solid #131313; border-radius:11px; overflow:hidden;}
-.bill-cafe-btn .pt{position:absolute; top:7px; width:7px; height:7px; border-radius:50%; background:#F2B705;
-    animation:var(--a) var(--duree) linear 1 both;}
-.bill-cafe-btn .pt:nth-child(1){left:12px; --a:mange1} .bill-cafe-btn .pt:nth-child(2){left:33px; --a:mange2} .bill-cafe-btn .pt:nth-child(3){left:54px; --a:mange3}
-.bill-cafe-btn .pt:nth-child(4){left:75px; --a:mange4} .bill-cafe-btn .pt:nth-child(5){left:96px; --a:mange5}
-.bill-cafe-btn .passant{position:absolute; top:2px; left:0; transform:translateX(-26px); animation:traverse var(--duree) linear 1 both; animation-delay:calc(var(--suite, 0) * .75s);}
-
-/* Couvercle qui s'ouvre et se ferme en mangeant */
-.bill-cafe-btn .couvercle{transform-origin:3px 6px; animation:croque .22s steps(2) infinite;}
-@keyframes croque{50%{transform:rotate(-28deg);}}
-
-/* Cycle : la tasse traverse pendant les premiers 18 %, puis les points reviennent un à un. */
-@keyframes traverse{0%{transform:translateX(-26px)} 36%,100%{transform:translateX(124px)}}
-@keyframes mange1{0%,9.1%{background:#F2B705; transform:scale(1)} 10.6%{transform:scale(.6)} 12.1%,70%{background:#6B4A3A; transform:scale(1)} 73%,100%{background:#F2B705}}
-@keyframes mange2{0%,14.2%{background:#F2B705; transform:scale(1)} 15.7%{transform:scale(.6)} 17.2%,74%{background:#6B4A3A; transform:scale(1)} 77%,100%{background:#F2B705}}
-@keyframes mange3{0%,19.2%{background:#F2B705; transform:scale(1)} 20.7%{transform:scale(.6)} 22.2%,78%{background:#6B4A3A; transform:scale(1)} 81%,100%{background:#F2B705}}
-@keyframes mange4{0%,24.2%{background:#F2B705; transform:scale(1)} 25.7%{transform:scale(.6)} 27.2%,82%{background:#6B4A3A; transform:scale(1)} 85%,100%{background:#F2B705}}
-@keyframes mange5{0%,29.3%{background:#F2B705; transform:scale(1)} 30.8%{transform:scale(.6)} 32.3%,86%{background:#6B4A3A; transform:scale(1)} 89%,100%{background:#F2B705}}
-
-@media (prefers-reduced-motion: reduce){ .bill-cafe-btn .pt, .bill-cafe-btn .passant, .bill-cafe-btn .couvercle{animation:none;} .bill-cafe-btn .passant{display:none;} }
-/* Bouton café de la même grosseur que la case « Dernière activité » (Martin, 3 nov. 2026). */
-.bill-cafe-btn{padding:12px 16px; font-size:14px; gap:12px; width:100%; box-sizing:border-box;}
-.bill-cafe-btn .bulle{margin-left:auto;}
-/* « Partager » centré dans la colonne (Martin, 3 nov. 2026). */
-.bill-share-row{justify-content:center;}
-/* Pas de mot « Partager » : les icônes parlent d'elles-mêmes (Martin, 3 nov. 2026). */
-.bill-share-row .bill-share-label{display:none;}
-/* Boutons de partage aux couleurs des réseaux (Martin, 3 nov. 2026). */
-.bill-share-btn[data-reseau]{color:#fff; display:inline-flex; align-items:center; justify-content:center;}
-.bill-share-btn[data-reseau="x"]{background:#000;}
-.bill-share-btn[data-reseau="fb"]{background:#1877F2;}
-.bill-share-btn[data-reseau="li"]{background:#0A66C2;}
-.bill-share-btn[data-reseau="reddit"]{background:#FF4500;}
-.bill-share-btn[data-reseau]:hover{filter:brightness(1.15); color:#fff;}
-.bill-share-btn[data-reseau="threads"]{background:#000;}
-.bill-share-btn[data-reseau="bsky"]{background:#1185FE;}
-/* L'icône du bouton café flippe toutes les 5 s (Martin, 3 nov. 2026). */
-.bill-cafe-btn .icone{transition:transform .3s ease-in; object-fit:contain;}
-.bill-cafe-btn .icone.tourne{transform:rotateY(90deg);}
-/* Icône du bouton café un peu plus grosse (Martin, 3 nov. 2026), bouton toujours à 52 px de haut. */
-.bill-cafe-btn .icone{width:34px; height:34px;}
-.bill-cafe-btn{padding-top:7px; padding-bottom:7px;}
-/* Bouton café souple (Martin, 3 nov. 2026) : sur téléphone ou avec le zoom A+, le texte passe à la ligne
-   et la bulle descend sous le texte au lieu de pousser la colonne hors de la carte. */
-.bill-cafe-btn{flex-wrap:wrap; row-gap:6px; min-width:0;}
-.bill-cafe-row{min-width:0;}
-.bill-open-side, .bill-open-grid > *{min-width:0;}
-/* Très étroit (téléphone + zoom A+) : les boutons de l'en-tête et le logo passent à la ligne plutôt que de déborder. */
-html.etroit .header-ctrls{flex-wrap:wrap; justify-content:flex-end; row-gap:6px; max-width:100%;}
-html.etroit .brand{flex-wrap:wrap; row-gap:6px; max-width:100%;}
-/* Sur téléphone, icône, texte et bulle du bouton café centrés (Martin, 3 nov. 2026). */
-@media (max-width:760px){ .bill-cafe-btn{justify-content:center; text-align:center;} .bill-cafe-btn .bulle{margin-left:0;} }
-html.etroit .bill-cafe-btn{justify-content:center; text-align:center;}
-html.etroit .bill-cafe-btn .bulle{margin-left:0;}
-
-/* « Une réalisation de DAFR Solution » (6 nov. 2026). */
-#footerDafr{ color:inherit; }
-
-/* Page d'un ministre (/ministres/<slug>, scripts/build-minister-pages.js). Texte FR et EN dans la
-   page, basculé par body.lang-en. */
-body:not(.lang-en) .en-txt, body.lang-en .fr-txt{display:none;}
-.min-hero{display:flex; gap:24px; align-items:flex-start; flex-wrap:wrap;}
-.min-tete{flex:1 1 280px; min-width:0;}
-.min-tete .follow-btn{margin-top:12px;}
-.min-photo{margin:0; flex:0 0 200px; max-width:100%;}
-.min-photo img{display:block; width:200px; max-width:100%; height:auto; border:3px solid var(--ink);}
-.min-photo figcaption{font-size:11.5px; color:var(--slate); margin-top:6px; line-height:1.35; overflow-wrap:anywhere;}
-.min-fiche{max-width:820px; overflow-wrap:break-word;}
-.min-fiche h2{margin:28px 0 10px; font-weight:800; text-transform:uppercase; font-size:18px;}
-.min-fiche h2:first-child{margin-top:0;}
-.min-liste{margin:0; padding-left:20px; line-height:1.5;}
-.min-liste li{margin-bottom:6px;}
-.min-faits{margin-top:14px; display:flex; flex-direction:column; gap:6px;}
-.min-faits .m-row{display:flex; justify-content:flex-start; gap:12px; flex-wrap:wrap;}
-.min-faits .m-label{min-width:150px;}
-.min-source{margin-top:30px; font-size:12px; color:var(--slate);}
-.min-source a{color:inherit;}
-.m-name a{color:inherit; text-decoration:none;}
-.m-name a:hover{text-decoration:none;}
-/* Promesses sur les fiches de ministres : la citation, puis la source en petit dessous. */
-.min-liste .min-promesse{margin-bottom:14px;}
-.min-promesse q{quotes:"« " " »";}
-.min-prom-source{display:block; margin-top:2px; font-size:13.5px; color:var(--slate);}
-.min-prom-source a{color:inherit; padding:0 2px; text-decoration:underline;}
-.min-prom-source a:hover{color:#131313; background:#FFE88A; text-decoration:none;}
-/* Réseaux sociaux sur les fiches de ministres (relevés sur le site du parti). */
-.min-colphoto{flex:0 0 200px; max-width:100%;}
-.min-reseaux{display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 0;}
-.min-reseaux a{display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; border:2px solid var(--ink); color:var(--ink); background:var(--card); text-decoration:none;}
-.min-reseaux a:hover{background:#FFE88A; color:#131313;}
-/* Nom du ministre sur les cartes : souligné jaune comme le fil d'Ariane, il mène à sa fiche (Martin, 4 nov. 2026). */
-.m-name a{color:inherit; text-decoration:none; border-bottom:4px solid #FFD24D;}
-.m-name a:hover{color:var(--gold); text-decoration:none; border-bottom-color:var(--gold);}
-.dep-name a{color:inherit; text-decoration:none; border-bottom:4px solid #FFD24D;}
-.dep-name a:hover{color:var(--gold); text-decoration:none; border-bottom-color:var(--gold);}
-/* Fiche sans vote encore : pastille bleue « À venir » (ni vert ni jaune, qui jugeraient). */
-.presence-avenir{background:var(--gold); color:#FFFFFF; border-color:var(--ink); text-transform:uppercase; font-size:13px;}
-/* Fiches de ministres : barre jaune devant chaque titre de section, pour donner du relief (Martin, 4 nov. 2026). */
-.min-fiche h2{border-left:8px solid #FFD24D; padding-left:10px; margin-top:28px;}
 
 /* Dernières motions à l'accueil (19 nov. 2026), à la place de « Quoi de neuf » : copie de DossierOntario. */
 .motions-liste{list-style:none; margin:0; padding:0;}
@@ -2220,37 +2895,3 @@ body:not(.lang-en) .en-txt, body.lang-en .fr-txt{display:none;}
 .motion-rejetee{background:var(--card); color:var(--ink); border-color:var(--ink);}
 .motion-langue{font-size:12.5px; color:var(--slate); margin:0 0 10px;}
 
-/* La boîte d'inscription en couleur, comme celles des villes (Martin, 22 nov. 2026). */
-#band-alertes-accueil.promo-alertes.promo-accueil{border-top:6px solid var(--gold) !important;background:color-mix(in srgb,var(--gold) 20%,var(--card,#fff)) !important}
-
-/* Le lien LinkedIn, à la fin du mot de Martin (17 déc. 2026). La couleur n'est pas fixée :
-   le lien prend celle du site, qui n'est pas la même d'un Dossier à l'autre. */
-.createur-lien{margin:18px 0 0;}
-.createur-lien a{color:inherit; font-weight:600; font-size:14px; letter-spacing:.04em; text-decoration:underline; text-underline-offset:3px; text-decoration-color:currentColor; opacity:.9;}
-.createur-lien a:hover{text-decoration-thickness:2px;}
-
-/* « En bref » (19 déc. 2026, repris de DossierNewfoundland) : la phrase claire prend la place
-   du titre sur la carte, le titre officiel passe AU-DESSUS, en petit (23 déc. 2026). Les deux jetons ci-dessous
-   ne sont PAS limités à .bill : la phrase paraît aussi dans la bande des plus consultés
-   (.ch-card), dans les rangées de l’accueil (.nb-ligne) et dans le HTML servi avant le script.
-   Un sélecteur scopé les y laisserait sans style. */
-.bill h3.bill-enbref{font-size:20px; line-height:1.35; font-weight:700;}
-/* Les deux jetons ci-dessous ne sont PLUS limités à .bill : la phrase paraît aussi dans la bande
-   des plus consultés (.ch-card), dans les rangées de l'accueil (.nb-ligne) et dans le HTML servi
-   avant le script (scripts/build-section-pages.js). Un sélecteur scopé les y laissait sans style. */
-.enbref-tag{color:var(--gold); font-size:13px; text-transform:uppercase; letter-spacing:.04em; font-weight:800;}
-.sur-titre-officiel b{font-weight:800; color:var(--ink);}
-.sur-titre-officiel{margin:0 0 5px; font-weight:400; font-size:12.5px; line-height:1.4; color:var(--slate);
-  display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden;}
-/* Carte compacte de la bande : la phrase fait jusqu'à 180 signes dans une colonne au tiers de la
-   largeur. Trois lignes au plus. Le poids du titre retombe à 600 pour qu'elle reste lisible. */
-.ch-card .ch-title.ch-enbref{font-weight:600; line-height:1.4;
-  display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;}
-.ch-card .enbref-tag{font-size:11px;}
-.ch-card .sur-titre-officiel{margin:0 0 4px; font-size:11.5px; -webkit-line-clamp:3;}
-/* Rangée de l'accueil : l'étiquette est en ligne dans le <summary>, pas en bloc. */
-.nb-ligne .enbref-tag{font-size:11px;}
-.nb-ligne .sur-titre-officiel{margin:0 0 3px; font-size:12px;}
-/* Le corps de la rangée est une grille à deux colonnes. Le titre officiel y entre en troisième
-   enfant : sans cette règle il se serre dans la première colonne et pousse les métadonnées sous
-   le résumé. Il tient toute la largeur, comme la ligne de titre qu’il remplace. */

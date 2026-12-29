@@ -17,16 +17,16 @@
     } catch (e) { return false; }
   }
 
-  // Couleurs du design « tuiles » ; le thème sombre est lu sur <html data-theme>.
+  // Couleurs du design de DossierNBrunswick ; le thème sombre est lu sur <html data-theme>.
   var STYLE = '#dq-temoins{position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;max-width:620px;margin:0 auto;'
-    + 'background:#fff;color:#0F1F17;border:1.5px solid #E3EAE5;border-radius:20px;box-shadow:0 18px 44px rgba(15,31,23,.18);'
-    + 'padding:16px 18px;font:15px/1.5 Onest,system-ui,-apple-system,"Segoe UI",sans-serif}'
+    + 'background:#fff;color:#0F1F17;border:1.5px solid #E3EAE5;border-radius:0;box-shadow:0 18px 44px rgba(15,31,23,.18);'
+    + 'padding:16px 18px;font:15px/1.5 Barlow,system-ui,-apple-system,"Segoe UI",sans-serif}'
     + 'html[data-theme="dark"] #dq-temoins{background:#132119;color:#E8F0EA;border-color:#24372B}'
     + '#dq-temoins p{margin:0 0 12px}'
     + '#dq-temoins .dq-temoins-boutons{display:flex;gap:10px;flex-wrap:wrap}'
-    + '#dq-temoins button{font:inherit;font-weight:600;padding:9px 20px;border-radius:999px;cursor:pointer;border:1.5px solid #0F1F17;background:transparent;color:inherit}'
+    + '#dq-temoins button{font:inherit;font-weight:600;padding:9px 20px;border-radius:0;cursor:pointer;border:1.5px solid #0F1F17;background:transparent;color:inherit}'
     + 'html[data-theme="dark"] #dq-temoins button{border-color:#E8F0EA}'
-    + '#dq-temoins button[data-choix="oui"]{background:#16A34A;border-color:#16A34A;color:#fff}'
+    + '#dq-temoins button[data-choix="oui"]{background:#046A38;border-color:#046A38;color:#fff}'
     + '#dq-temoins button:hover,#dq-temoins button:focus-visible{filter:brightness(.92)}';
 
   function banniere() {

@@ -131,28 +131,8 @@
  ]
 }
 </script>
-<!-- Les DEUX préconnexions sont nécessaires et ce n'est pas un doublon :
-     googleapis.com sert la feuille CSS, gstatic.com sert les ~258 ko de
-     fichiers de police. Sans la seconde, le navigateur n'ouvre la connexion
-     vers gstatic qu'APRÈS avoir lu le CSS — un DNS + TLS en série, soit 100 à
-     300 ms perdus sur mobile à la première visite. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- ⚠️ « wght@400..900 » (deux points) demande la POLICE VARIABLE : un seul
-     fichier couvrant toutes les graisses, au lieu d'un fichier par graisse.
-     Mesuré : Archivo passe de 6 fichiers / 205 ko à 1 fichier / 34 ko, et
-     Archivo Narrow de 3 fichiers / 55 ko à 1 fichier / 18 ko — 260 ko et
-     9 requêtes ramenés à 52 ko et 2 requêtes, sans perdre aucune graisse.
-     Ne pas revenir à la liste « 400;500;600 » (points-virgules) : c'est la
-     syntaxe des fichiers statiques.
-     IBM Plex Mono a été retirée : utilisée nulle part. Aucun octet économisé
-     pour autant — un navigateur ne télécharge une police que si elle sert au
-     rendu, donc elle ne partait déjà pas. C'était du ménage, pas un gain. -->
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Archivo+Narrow:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/commun/dq.css">
-<!-- Design « tuiles » (30 sept. 2026) : Onest pour le texte, JetBrains Mono pour les étiquettes,
-     et la couche commun/sk.css, chargée APRÈS dq.css, qui l'emporte sur l'ancien style. -->
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Le design de DossierNBrunswick (28 déc. 2026), polices Barlow servies par le site. -->
 <link rel="stylesheet" href="/commun/sk.css">
 </head>
 <body data-page="ministre" data-donnees="ministers,deputesRaw,deputeEmails,presences,historiqueLeg,billsParrains,stats">
@@ -188,6 +168,14 @@
        onclick="goToFederal(event)">
       <svg viewBox="-2015 -2000 4030 4030" aria-hidden="true"><path fill="currentColor" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"/></svg>
     </a>
+    <!-- Les villes, en pastille à côté du nom, comme DossierNBrunswick. -->
+    <details class="villes-menu" id="villesMenu">
+      <summary class="city-flip nav-villes" title="Cities" aria-label="Cities"><span data-i18n="nav.villes">Cities</span></summary>
+      <ul>
+        <li class="villes-rtv"><a class="lienRtv" href="https://dossierquebec.ca/represente-ta-ville?province=sk&lang=en" target="_blank" rel="noopener">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
+      </ul>
+    </details>
+    <script>(function(){var m=document.getElementById('villesMenu');if(!m)return;var a=m.querySelector('a');function maj(){a.href='https://dossierquebec.ca/represente-ta-ville?province=sk'+(/^en/i.test(document.documentElement.lang)?'&lang=en':'');}maj();var ul=m.querySelector('ul'),s=m.querySelector('summary');function placer(){if(window.innerWidth<=640){ul.style.top=ul.style.left='';return;}var r=s.getBoundingClientRect();ul.style.top=(r.bottom+6)+'px';ul.style.left=Math.max(8,Math.min(r.left,window.innerWidth-ul.offsetWidth-8))+'px';}m.addEventListener('toggle',function(){if(m.open){maj();placer();}});window.addEventListener('scroll',function(){if(m.open)m.open=false;},{passive:true});document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus();}});})();</script>
   </div>
   <!-- Nav DANS la ligne du header (maquette : logo | menu | contrôles sur
        UNE seule rangée). Sur mobile, le nav devient le panneau plein écran
@@ -203,14 +191,6 @@
     <a href="/nouvelles-lois" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Law +</span></a>
     <a href="/archives" data-view="archives"><span class="n">05</span><span data-i18n="nav.archives">Archives</span></a>
     <a href="/lexique" data-view="lexique"><span class="n">06</span><span data-i18n="nav.lexique">Glossary</span></a>
-    <!-- Onglet 06 : menu des villes (7 nov. 2026), comme DossierCanada. Un seul lien vers « Représentez votre ville » sur DQ. -->
-    <details class="villes-menu tab-villes" id="villesMenu">
-      <summary><span class="n">07</span><span data-i18n="nav.villes">Cities</span></summary>
-      <ul>
-        <li class="villes-rtv"><a href="https://dossierquebec.ca/represente-ta-ville?province=sk&lang=en" target="_blank" rel="noopener">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
-      </ul>
-    </details>
-    <script>(function(){var m=document.getElementById('villesMenu');if(!m)return;var a=m.querySelector('a');function maj(){a.href='https://dossierquebec.ca/represente-ta-ville?province=sk'+(/^en/i.test(document.documentElement.lang)?'&lang=en':'');}maj();var ul=m.querySelector('ul'),s=m.querySelector('summary');function placer(){if(window.innerWidth<=640){ul.style.top=ul.style.left='';return;}var r=s.getBoundingClientRect();ul.style.top=(r.bottom+6)+'px';ul.style.left=Math.max(8,Math.min(r.left,window.innerWidth-ul.offsetWidth-8))+'px';}m.addEventListener('toggle',function(){if(m.open){maj();placer();}});window.addEventListener('scroll',function(){if(m.open)m.open=false;},{passive:true});document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus();}});})();</script>
     <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">My file</span></a>
   </nav>
   <div class="header-ctrls">
