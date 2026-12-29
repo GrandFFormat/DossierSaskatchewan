@@ -10,9 +10,6 @@
 <title>404 — This page died on the Order Paper — DossierSaskatchewan</title>
 <link rel="icon" href="/favicon.ico">
 <link rel="icon" type="image/svg+xml" href="/commun/sk.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>
   // Même langue et même thème que le reste du site (clés de commun/dq.js).
   (function(){
@@ -25,38 +22,41 @@
   })();
 </script>
 <style>
-  :root{--vert:#16A34A; --vert-fonce:#15803D; --encre:#0F1F17; --gris:#56635B; --fond:#fff; --brume:#F1F5F2; --filet:#E3EAE5; --lime:#BEF264; --lime-fond:#ECFCCB; --nuit:#0F1F17;}
+  @font-face{font-family:'Barlow'; font-weight:400 500; font-display:swap; src:url(/commun/polices/barlow-400.woff2) format('woff2');}
+  @font-face{font-family:'Barlow'; font-weight:600 900; font-display:swap; src:url(/commun/polices/barlow-700.woff2) format('woff2');}
+  @font-face{font-family:'Barlow Condensed'; font-weight:400 900; font-display:swap; src:url(/commun/polices/barlow-condensed-600.woff2) format('woff2');}
+  :root{--vert:#046A38; --vert-fonce:#034D29; --encre:#0F1F17; --gris:#56635B; --fond:#fff; --brume:#F1F5F2; --filet:#E3EAE5; --lime:#FFCD00; --lime-fond:#E2F0E7; --nuit:#0F1F17;}
   html[data-theme="dark"]{--encre:#E8F0EA; --gris:#A3B4A8; --fond:#0E1A13; --brume:#16241B; --filet:#24372B; --lime-fond:#1C3320; --vert-fonce:#4ADE80;}
   *{box-sizing:border-box; margin:0;}
-  body{font-family:'Onest',system-ui,sans-serif; background:var(--fond); color:var(--encre); min-height:100vh; display:flex; flex-direction:column;}
-  .mono{font-family:'JetBrains Mono',ui-monospace,monospace;}
+  body{font-family:Barlow,system-ui,sans-serif; background:var(--fond); color:var(--encre); min-height:100vh; display:flex; flex-direction:column;}
+  .mono{font-family:'Barlow Condensed', sans-serif,ui-monospace,monospace;}
   header{padding:22px clamp(16px,5vw,64px);}
   .marque{font-weight:700; font-size:23px; letter-spacing:-0.02em; color:var(--encre); text-decoration:none;}
   .marque b{color:var(--vert); font-weight:700;}
   main{flex:1; display:grid; grid-template-columns:1.05fr 1fr; gap:clamp(24px,5vw,72px); align-items:center; padding:12px clamp(16px,5vw,64px) 56px; max-width:1280px; width:100%; margin:0 auto;}
-  .pilule{display:inline-flex; align-items:center; gap:10px; background:var(--lime-fond); color:var(--vert-fonce); border-radius:999px; padding:8px 20px; font-size:14px;}
-  .pilule::before{content:""; width:8px; height:8px; border-radius:50%; background:#DC2626;}
+  .pilule{display:inline-flex; align-items:center; gap:10px; background:var(--lime-fond); color:var(--vert-fonce); border-radius:0; padding:8px 20px; font-size:14px;}
+  .pilule::before{content:""; width:8px; height:8px; border-radius:0; background:#DC2626;}
   h1{font-weight:600; font-size:clamp(40px,6vw,88px); line-height:1.03; letter-spacing:-0.035em; margin:26px 0 20px;}
   h1 em{font-style:normal; color:var(--vert);}
   p.texte{font-size:clamp(17px,1.5vw,22px); line-height:1.6; color:var(--gris); max-width:38ch; margin-bottom:14px;}
   .boutons{display:flex; flex-wrap:wrap; gap:14px; margin-top:26px;}
-  .btn{display:inline-flex; align-items:center; border-radius:999px; padding:15px 30px; font-weight:600; font-size:17px; text-decoration:none;}
-  .plein{background:var(--vert); color:#fff;} .plein:hover{background:#15803D;}
+  .btn{display:inline-flex; align-items:center; border-radius:0; padding:15px 30px; font-weight:600; font-size:17px; text-decoration:none;}
+  .plein{background:var(--vert); color:#fff;} .plein:hover{background:#034D29;}
   .creux{border:2px solid var(--encre); color:var(--encre);} .creux:hover{background:var(--brume);}
 
   /* Le « procès-verbal » : un vote nominatif perdu d'avance */
-  .pv{background:var(--brume); border-radius:28px; padding:28px; position:relative; overflow:hidden;}
+  .pv{background:var(--brume); border-radius:0; padding:28px; position:relative; overflow:hidden;}
   .pv-tete{display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:12.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--vert-fonce); margin-bottom:14px;}
-  .pv-etat{background:#FEE4E2; color:#B42318; border-radius:999px; padding:4px 12px; letter-spacing:0.06em;}
+  .pv-etat{background:#FEE4E2; color:#B42318; border-radius:0; padding:4px 12px; letter-spacing:0.06em;}
   html[data-theme="dark"] .pv-etat{background:#3A1916; color:#F97066;}
   .pv h2{font-weight:600; font-size:clamp(20px,2vw,26px); line-height:1.3; letter-spacing:-0.01em; margin-bottom:18px;}
   .compte{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:18px;}
-  .case{background:var(--fond); border-radius:18px; padding:16px 18px;}
+  .case{background:var(--fond); border-radius:0; padding:16px 18px;}
   .case b{display:block; font-weight:600; font-size:clamp(34px,4vw,54px); line-height:1; letter-spacing:-0.03em;}
   .case.pour b{color:var(--vert);} .case.contre b{color:#DC2626;}
   .case span{display:block; margin-top:6px; color:var(--gris); font-size:14px;}
   .tuiles{display:grid; grid-template-columns:repeat(12,1fr); gap:5px; margin-bottom:16px;}
-  .tuiles i{aspect-ratio:1/1; border-radius:4px; background:#DC2626; opacity:.85; transform:rotate(-8deg);}
+  .tuiles i{aspect-ratio:1/1; border-radius:0; background:#DC2626; opacity:.85; transform:rotate(-8deg);}
   .tuiles i:nth-child(7n+3){background:#B42318;} .tuiles i:nth-child(5n+1){opacity:.6;}
   .tuiles i.absent{background:var(--filet); opacity:1;}
   .etapes{font-size:12.5px; letter-spacing:0.04em; text-transform:uppercase; color:var(--gris); line-height:1.8;}

@@ -182,14 +182,25 @@ function renderArchives(){
 /* ---------------- I18N ---------------- */
 const translations = {
   fr: {
+    'hero.session':"30<sup>e</sup> législature · 3<sup>e</sup> session",
+    'commandite.villes':"Saskatoon, Regina, Prince Albert… encore sans couverture",
+    'commandite.cta':"Commanditer →",
+    'commandite.p':"Ouvrez le suivi du conseil municipal de votre ville : ordres du jour, votes et résolutions en langage clair. Une commandite locale finance la couverture d'une ville.",
+    'commandite.h':"Commanditez votre ville",
+    'commandite.sur':"Commandite",
+    'apercu.source':"Source officielle : <a href=\"https://www.legassembly.sk.ca/\" target=\"_blank\" rel=\"noopener\">legassembly.sk.ca</a>",
+    'apercu.voirtout':"Voir tout →",
+    'signales.depute':"écrire à votre député·e",
+    'signales.agir':"Pour agir officiellement :",
+    'hero.cta2n':"Les député·e·s",
     'footer.coffee':"Offre-moi un café",
     'fil.nouvelleslois':"Nouvelles lois",'nav.nouvelleslois':"Loi +",'sujet.nouvelleslois':"Les nouvelles lois de la Saskatchewan",'nlhero.l1':"Ce qui a changé,",'nlhero.l2':"mois par mois.",'nlhero.sub':"<b>Chaque loi de la Saskatchewan sanctionnée depuis janvier 2026, en quelques phrases.</b> Une loi sanctionnée n’est pas toujours en vigueur : chaque boîte dit ce qui s’applique déjà et ce qui reste à venir.",
     'nav.close':"Fermer",'nav.villes':"Villes",'nav.apercu':"Aperçu",'nav.ministres':"Ministres",'nav.projets':"Projets de loi",
     'projets.tousvotes':"Tous les votes nominaux, motions comprises →",
   'nav.votes':"Votes",'nav.archives':"Archives",'nav.quoideneuf':"Quoi de neuf",'nav.compte':"Compte & à propos",'nav.trouve':"Trouvez votre député·e",
     'nav.lexique':"Lexique",'nav.rtv':"Représentez votre ville",'nav.personnes':"Qui gravite autour",'nav.petitions':"Pétitions",'nav.apropos':"D'où viennent ces données",
-    'stat.ministres':"Ministres au Conseil",'stat.projets':"Projets de loi suivis",'stat.votes':"Votes nominatifs",
-    'cal.status':"● L'Assemblée siège depuis le 27 octobre 2026 · 3e session de la 30e législature",
+    'stat.ministres':"Ministres",'stat.projets':"Projets de loi",'stat.votes':"Votes enregistrés",
+    'cal.status':"L'Assemblée siège depuis le 27 octobre 2026 · 3e session de la 30e législature",
     'etape.1':"Dépôt", 'etape.2':"Débat et comité", 'etape.3':"Adoption / Sanction",
     'resume.label':"Résumé", 'resume.h':"L’essentiel en 30 secondes",
     'hero.pill':"Données en direct · 30e législature", 'hero.h1':"Cultiver une démocratie", 'hero.h2':"lisible.",
@@ -237,13 +248,13 @@ const translations = {
     'hero.l1':"Qui siège,",
     'hero.l2':"qui légifère,",
     'hero.l3':"qui vote quoi.",
-    'hero.manifesto':"L'Assemblée législative de la Saskatchewan, réorganisée par personne et traduite en langage clair — sans jugement ni verdict. Site citoyen indépendant, vraies données publiques.",
+    'hero.manifesto':"L'Assemblée législative de la Saskatchewan, réorganisée <b>par personne</b> et traduite <b>en langage clair</b> — <b>sans jugement ni verdict</b>. Site citoyen indépendant, vraies données publiques.",
     'hero.cta':"Explorer →",
     'ch.more':"Voir plus →",
-    'apercu.recent.sub':"↓ Cliquez n'importe où dans le carré blanc pour voir le résumé ↓",
+    'apercu.recent.sub':"Cliquez un projet pour lire son résumé en langage clair et son étape.",
     'promo.sur':"Compte gratuit",
     'promo.h':"Suivez les projets de loi qui vous touchent",
-    'promo.p':"Un compte gratuit, sans mot de passe : suivez jusqu'à 10 projets de loi, et retrouvez-les dans Mon dossier, avec leur étape du moment.",
+    'promo.p':"Sans mot de passe : un lien arrive par courriel. Jusqu'à 10 projets suivis dans Mon dossier.",
     'promo.diss':"Les projets de loi de la 43e législature sont morts à la dissolution du 27 août : le suivi reprendra avec les premiers projets de loi de la nouvelle législature, convoquée le 17 novembre 2026.",
     'promo.compte.h':"Votre compte",
     'promo.mesdossiers':"Mon dossier →",
@@ -469,12 +480,23 @@ const translations = {
     'fil.mondossier':"Mon dossier",
   },
   en: {
+    'hero.session':"30th Legislature · 3rd Session",
+    'commandite.villes':"Saskatoon, Regina, Prince Albert… still without coverage",
+    'commandite.cta':"Sponsor →",
+    'commandite.p':"Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.",
+    'commandite.h':"Sponsor your city",
+    'commandite.sur':"Sponsorship",
+    'apercu.source':"Official source: <a href=\"https://www.legassembly.sk.ca/\" target=\"_blank\" rel=\"noopener\">legassembly.sk.ca</a>",
+    'apercu.voirtout':"See all →",
+    'signales.depute':"write to your MLA",
+    'signales.agir':"To act officially:",
+    'hero.cta2n':"The members",
     'fil.nouvelleslois':"New laws",'nav.nouvelleslois':"Law +",'sujet.nouvelleslois':"Saskatchewan's new laws",'nlhero.l1':"What changed,",'nlhero.l2':"month by month.",'nlhero.sub':"<b>Every Saskatchewan law given Royal Assent since January 2026, in a few sentences.</b> A law that has received Royal Assent is not always in force: each box says what already applies and what is still to come.",
     'nav.close':"Close",'nav.villes':"Cities",'nav.apercu':"Overview",'nav.ministres':"Ministers",'nav.projets':"Bills",
     'projets.tousvotes':"All recorded votes, motions included →",
   'nav.votes':"Votes",'nav.archives':"Archives",'nav.quoideneuf':"What's new",'nav.compte':"Account & about",'nav.trouve':"Find your MLA",
     'nav.lexique':"Glossary",'nav.rtv':"Represent your city",'nav.personnes':"Who's involved",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
-    'stat.ministres':"Ministers in Cabinet",'stat.projets':"Bills tracked",'stat.votes':"Recorded divisions",
+    'stat.ministres':"Ministers",'stat.projets':"Bills",'stat.votes':"Votes recorded",
     'h.composition':"Composition — 61 seats",
     'h.billsrecent':"Recently active bills",
     'h.ministres':"Ministers and MLAs",
@@ -503,7 +525,7 @@ const translations = {
     'hero.l1':"Who sits,",
     'hero.l2':"who legislates,",
     'hero.l3':"who votes what.",
-    'hero.manifesto':"Saskatchewan's Legislative Assembly, reorganized by person and translated into plain language — no judgment, no verdict. Independent citizen site, real public data.",
+    'hero.manifesto':"Saskatchewan's Legislative Assembly, reorganized <b>by person</b> and translated into <b>plain language</b> — <b>no judgment, no verdict</b>. Independent citizen site, real public data.",
     'hero.cta':"Explore →",
     'projhero.l1':"Bills,",
     'projhero.l2':"translated plainly.",
@@ -566,7 +588,7 @@ const translations = {
     'trouve.sub':"61 constituencies — full list, real Legislative Assembly data",
     'trouve.info':"These 61 entries come directly from the official list of sitting MLAs at the Legislative Assembly. Some seats may change between updates (resignation, by-election) — this list is a snapshot taken at the last update.",
     // What's new / calendar
-    'cal.status':"● The Assembly has been sitting since October 27, 2026 · third session of the 30th Legislature",
+    'cal.status':"The Assembly has been sitting since October 27, 2026 · third session of the 30th Legislature",
     'etape.1':"First reading", 'etape.2':"Debate and committee", 'etape.3':"Third reading / Assent",
     'resume.label':"Summary", 'resume.h':"The essentials in 30 seconds",
     'hero.pill':"Live data · 30th Legislature", 'hero.h1':"Growing a democracy", 'hero.h2':"you can read.",
@@ -654,7 +676,7 @@ const translations = {
     'apropos.claude.p':"I can write this backend and help you deploy it when you're ready — this is exactly the kind of project where <b style=\"color:var(--ink)\">Claude Code</b> is especially useful, because it can work directly inside a repository, run sync scripts, and iterate on deployment with you.",
     // Overview page
     'apercu.composition.sub':"30th Legislature · breakdown by caucus",
-    'apercu.recent.sub':"↓ Click anywhere in the white square to see the summary ↓",
+    'apercu.recent.sub':"Click a bill to read its plain-language summary and its stage.",
     'maj.h':"Site updates",
     'sujet.apercu':"Saskatchewan's Legislative Assembly in plain language",
     'sujet.ministres':"Saskatchewan ministers and MLAs",
@@ -686,7 +708,7 @@ const translations = {
     'lp.officiel':"This is not an official measure: a missed vote does not tell why.",
     'promo.sur':"Free account",
     'promo.h':"Follow the bills that matter to you",
-    'promo.p':"A free account, no password: follow up to 10 bills, and find them in My file, with their current stage.",
+    'promo.p':"No password: a link arrives by email. Up to 10 bills followed in My file.",
     'promo.diss':"The bills of the 43rd legislature died when the Assembly was dissolved on August 27: following will resume with the first bills of the new legislature, convened on November 17, 2026.",
     'promo.compte.h':"Your account",
     'promo.mesdossiers':"My file →",
@@ -889,7 +911,7 @@ function traduireTextesFixes(){
     const entry = translations[currentLang] && translations[currentLang][key];
     if(entry !== undefined){ el.placeholder = entry; }
   });
-  { const _e = document.getElementById('langToggle'); if(_e) _e.textContent = currentLang === 'fr' ? 'English' : 'Français'; }
+  { const _e = document.getElementById('langToggle'); if(_e) poserBasculeLangue(_e); }
   document.body.classList.toggle('lang-en', currentLang === 'en');
   document.documentElement.lang = currentLang === 'en' ? 'en' : 'fr';
   { const _e = document.getElementById('footerLeft'); if(_e) _e.textContent = t('footer.left'); }
@@ -918,7 +940,6 @@ function applyLanguage(){
   renderDeputes(document.getElementById('searchMinistres')?.value);
   renderVotes();
   renderApercuBills();
-  renderAccueilSk();
   renderApercuPetitions();
   renderNews();
   renderMotions();
@@ -988,6 +1009,27 @@ function applyAssemblyState(){
   if(box) box.textContent = isEn
     ? 'The Assembly was dissolved on August 27, 2026: these 125 people are no longer members — they are the outgoing members of the 43rd legislature (now candidates, or stepping down). Their voting record below is the record of that legislature.'
     : 'L\'Assemblée a été dissoute le 27 août 2026 : ces 125 personnes ne sont plus députées — ce sont les sortant·e·s de la 43e législature (maintenant candidat·e·s, ou qui se retirent). Leur bilan de votes ci-dessous reste celui de cette législature.';
+}
+
+/* La bascule de langue montre le drapeau de l'AUTRE langue, comme DossierNBrunswick (28 déc. 2026) :
+   EN = drapeau de la Saskatchewan, FR = drapeau fransaskois. Dessins simplifiés, à cette taille. */
+function poserBasculeLangue(b){
+  const sk = '<svg class="lg-drapeau" viewBox="0 0 28 14" width="28" height="14" aria-hidden="true"><rect width="28" height="14" fill="#ffcd00"/><rect width="28" height="7" fill="#046a38"/><path d="M2 1h5v3.2q0 1.6-2.5 2.3Q2 5.800 2 4.200z" fill="#fff"/><path d="M2.500 1.500h4v1.400h-4z" fill="#ffcd00"/><path d="M2.500 3h4v1.200q0 1.200-2 1.800-2-.6-2-1.800z" fill="#046a38"/><path d="M21 6v6" stroke="#046a38" stroke-width="1"/><path d="M21 1.500l1.200 2 2.200-.5-1 2 1 2-2.200-.4L21 8.500l-1.200-1.900-2.200.4 1-2-1-2 2.200.5z" fill="#d52b1e"/></svg>';
+  const fransask = '<svg class="lg-drapeau" viewBox="0 0 28 14" width="28" height="14" aria-hidden="true"><rect width="28" height="14" fill="#ffcd00"/><path d="M7 0h2.400v14H7zM0 3.600h28V6H0z" fill="#046a38"/><path d="M19 6.800q1.500 1.400.5 3.200 1.700-1.500 2.500.2-.3 1.300-1.800 1l-.3 1.800h-1.800l-.3-1.800q-1.500.3-1.800-1 .8-1.700 2.500-.2-1-1.800.5-3.200z" fill="#c8102e"/></svg>';
+  const fr = currentLang !== 'en';
+  b.classList.add('lang-drapeaux');
+  b.innerHTML = fr ? '<span class="lg" lang="en">' + sk + '<b>EN</b></span>' : '<span class="lg" lang="fr">' + fransask + '<b>FR</b></span>';
+  const t = fr ? 'English version' : 'Version française';
+  b.setAttribute('aria-label', t); b.setAttribute('title', t);
+  // Dans l'encadré sous l'affiche, un lien vers le drapeau que l'affiche reprend.
+  const boite = document.querySelector('.calendar-box.nb-etat');
+  if(boite){
+    boite.querySelector('.nb-drapeau-lien')?.remove();
+    boite.insertAdjacentHTML('beforeend', fr
+      ? '<a class="nb-drapeau-lien" href="https://fr.wikipedia.org/wiki/Fransaskois#Le_drapeau_fransaskois" target="_blank" rel="noopener">Le drapeau fransaskois ↗</a>'
+      : '<a class="nb-drapeau-lien" href="https://en.wikipedia.org/wiki/Flag_of_Saskatchewan" target="_blank" rel="noopener">The flag of Saskatchewan ↗</a>');
+  }
+  document.querySelectorAll('.lienRtv').forEach((a) => { a.href = 'https://dossierquebec.ca/represente-ta-ville?province=sk' + (fr ? '' : '&lang=en'); });
 }
 
 document.getElementById('langToggle')?.addEventListener('click', ()=>{
@@ -1387,6 +1429,7 @@ function renderPromoCompte(){
     : (isEn ? 'Get the link' : 'Recevoir le lien');
   const note = promoEnvoi?.etat === 'envoye'
     ? (isEn ? 'Check your inbox for the sign-in link.' : 'Vérifiez vos courriels : le lien de connexion vous attend.')
+    : box.closest('.nb-boite') ? ''   // la boîte de l'accueil le dit déjà
     : (isEn ? 'No password: a sign-in link arrives by email. A free account follows up to 10 bills.' : 'Pas de mot de passe : un lien de connexion arrive par courriel. Le compte gratuit suit jusqu’à 10 projets de loi.');
   box.innerHTML = `<div class="promo-compte-ligne">
       <input type="email" id="promoEmail" placeholder="${isEn ? 'Your email' : 'Votre courriel'}" aria-label="${isEn ? 'Your email' : 'Votre courriel'}"${occupe ? ' readonly' : ''}>
@@ -3429,9 +3472,42 @@ function renderBills(keyword){
   }
 }
 
+function ligneProjetAccueil(b, ouvert){
+  const isEn = currentLang === 'en';
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+  const etapes = isEn ? ['1st reading', '2nd reading · committee', '3rd reading'] : ['1<sup>re</sup> lecture', '2<sup>e</sup> lecture · comité', '3<sup>e</sup> lecture'];
+  const [etiquette, genre] = b.status === 'sanctionne' ? [statusLabel(b.status, b.step), 'sanctionne']
+    : b.status === 'laisse_de_cote' ? [statusLabel(b.status, b.step), 'arret']
+    : [etapes[Math.min(Math.max(displayStep(b.step) || 1, 1), 3) - 1], 'etape'];
+  const jour = (iso) => { const [a, m, j] = String(iso).split('-').map(Number); return new Date(a, m - 1, j).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day:'numeric', month:'short', year:'numeric' }); };
+  const fiche = adresseProjet({ num: b.num, legislature: LEGISLATURE_SK }, true);
+  const resume = (isEn ? b.resumeExecutifEn : null) || b.resumeExecutif;
+  // « En bref » : la phrase claire remplace le titre dans la rangée. Le titre officiel
+  // réapparaît dans le corps, sous le résumé. Un projet sans phrase garde son titre.
+  const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
+  const v = b.dernierVote;
+  return `<details class="nb-ligne"${ouvert ? ' open' : ''}>
+    <summary><span class="nb-ligne-num">${isEn ? 'No.' : 'N°'} ${esc(String(b.num))}</span><span class="nb-ligne-titre">${court ? `<span class="sur-titre-officiel">${esc(isEn ? (b.titleEn || b.title) : b.title)}</span><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${esc(court)}` : esc(isEn ? (b.titleEn || b.title) : b.title)}</span><span class="nb-ligne-etape nb-ligne-${genre}">${etiquette}</span><svg class="nb-ligne-fleche" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+    <div class="nb-ligne-corps">
+      <div><div class="nb-ligne-sur">${isEn ? 'Plain language' : 'En clair'}</div><p>${resume ? esc(resume) : (isEn ? 'No plain-language summary yet: the official text, on legassembly.sk.ca, is the reference.' : 'Pas encore de résumé en langage clair : le texte officiel, sur legassembly.sk.ca, fait foi.')}</p></div>
+      <div class="nb-ligne-meta">${b.presentedOn ? `<div>${isEn ? 'Introduced' : 'Dépôt'} · ${jour(b.presentedOn)}</div>` : ''}${v ? `<div>${isEn ? 'Last vote' : 'Dernier vote'} · <b>${v.pour} ${isEn ? 'yea' : 'pour'} · ${v.contre} ${isEn ? 'nay' : 'contre'}</b></div>` : ''}<a href="${fiche}">${isEn ? 'Open the bill →' : 'Ouvrir la fiche →'}</a></div>
+    </div>
+  </details>`;
+}
+
 function renderApercuBills(){
   if(!document.getElementById('apercuBills')) return;   // vue absente de cette page
-  { const _e = document.getElementById('apercuBills'); if(_e) _e.innerHTML = bills.slice(0,4).map(b=>billCard(b,'apercu')).join(''); }
+  // N.-B. (maquette, 7 nov. 2026) : des rangées compactes — numéro, titre, étape — qui se
+  // déplient ; la première est ouverte. Le détail complet reste sur la fiche du projet.
+  // Une seule ouverte à la fois (Martin) : en ouvrir une referme les autres.
+  { const _e = document.getElementById('apercuBills'); if(_e){
+    _e.innerHTML = bills.slice(0,4).map((b, i) => ligneProjetAccueil(b, i === 0)).join('');
+    for(const d of _e.querySelectorAll('details.nb-ligne')) d.addEventListener('toggle', () => {
+      // isConnected : la liste est redessinée au changement de langue, et l'événement d'une
+      // ancienne rangée arrive après coup ; il ne doit pas refermer la nouvelle.
+      if(d.open && d.isConnected) for(const autre of _e.querySelectorAll('details.nb-ligne[open]')) if(autre !== d) autre.open = false;
+    });
+  } }
 }
 
 /* ---------------- ACCUEIL « LONG LOTS » (Saskatchewan, 30 sept. 2026) ----------------
@@ -3445,79 +3521,13 @@ const dateLisible = (iso, isEn) => {
 };
 
 // 1. « L'essentiel en 30 secondes » : quatre cases, chacune une phrase vraie.
-function renderResumeAccueil(){
-  if(!document.getElementById('resumeP2') || !stats) return;
-  const isEn = currentLang === 'en';
-  const poser = (id, texte) => { const e = document.getElementById(id); if(e) e.textContent = texte; };
-  // La rentrée du 27 octobre : avant, elle est « à venir » ; après, la session est ouverte.
-  const ouverte = new Date().toISOString().slice(0, 10) >= '2026-10-27';
-  poser('resumeT1', 'Session');
-  poser('resumeB1', ouverte ? (isEn ? 'Sitting' : 'En cours') : (isEn ? 'Upcoming' : 'À venir'));
-  poser('resumeP1', ouverte
-    ? (isEn ? 'The third session of the 30th Legislature opened on October 27, 2026.' : 'La 3e session de la 30e législature s’est ouverte le 27 octobre 2026.')
-    : (isEn ? 'The Assembly returns on October 27, 2026, for the third session.' : 'L’Assemblée reprend le 27 octobre 2026, pour la 3e session.'));
-  poser('resumeT2', isEn ? 'Bills' : 'Projets de loi');
-  poser('resumeB2', isEn ? 'Live' : 'En direct');
-  if(stats.sanctionnes !== undefined){
-    poser('resumeP2', isEn ? `${stats.projets} this legislature: ${stats.sanctionnes} assented, ${stats.enCours} still before the Assembly.`
-                           : `${stats.projets} cette législature : ${stats.sanctionnes} sanctionnés, ${stats.enCours} encore devant l’Assemblée.`);
-  }
-  poser('resumeT3', 'Votes');
-  poser('resumeB3', isEn ? 'On record' : 'Au registre');
-  poser('resumeP3', isEn ? `${stats.votes} recorded divisions. Most bills pass by voice vote.`
-                         : `${stats.votes} votes nominatifs. La plupart des projets passent de vive voix.`);
-  poser('resumeT4', isEn ? 'Cabinet' : 'Conseil');
-  poser('resumeB4', isEn ? 'In office' : 'En poste');
-  poser('resumeP4', stats.premier
-    ? (isEn ? `${stats.ministres} ministers, led by Premier ${stats.premier}.` : `${stats.ministres} ministres, dirigés par le premier ministre ${stats.premier}.`)
-    : (isEn ? `${stats.ministres} ministers.` : `${stats.ministres} ministres.`));
-}
 
 // 2. Le champ de tuiles : DÉCOR, tiré d'une graine fixe (le même motif à chaque visite : un champ
 // qui changerait à chaque chargement aurait l'air d'un bogue). Les barres de l'indice, elles,
 // sont les VRAIS votes nominatifs, mois par mois (stats.activite, compté au build).
-function renderTuiles(){
-  const champ = document.getElementById('skTuiles');
-  if(champ && !champ.childElementCount){
-    const COULEURS = ['#14532D', '#166534', '#16A34A', '#4D7C0F', '#65A30D', '#84CC16', '#BEF264', '#D9F99D', '#CA8A04'];
-    const POIDS =    [3, 2, 2, 2, 2, 2, 2, 1, 1];
-    const sac = COULEURS.flatMap((c, i) => Array(POIDS[i]).fill(c));
-    let graine = 1905;   // l'année de la Saskatchewan
-    const hasard = () => { graine = (graine * 16807) % 2147483647; return (graine - 1) / 2147483646; };
-    let html = '';
-    for(let i = 0; i < 81; i++) html += `<span style="background:${sac[Math.floor(hasard() * sac.length)]}"></span>`;
-    champ.innerHTML = html;
-  }
-  const barres = document.getElementById('skBarres');
-  if(barres && stats && stats.activite && !barres.childElementCount){
-    const isEn = currentLang === 'en';
-    const max = Math.max(1, ...stats.activite.map((m) => m.n));
-    barres.innerHTML = stats.activite.map((m) =>
-      `<i class="${m.n ? '' : 'zero'}" style="height:${m.n ? Math.max(12, Math.round(m.n / max * 100)) : 5}%" title="${m.mois} : ${m.n} ${isEn ? 'recorded division' + (m.n > 1 ? 's' : '') : 'vote' + (m.n > 1 ? 's' : '') + ' nominatif' + (m.n > 1 ? 's' : '')}"></i>`).join('');
-  }
-}
 
 // 3. La récolte récente : quatre cartes, le numéro, l'état, le titre, et les étapes franchies.
-function renderSanctionnees(){
-  const bloc = document.getElementById('skSanct');
-  const grille = document.getElementById('skSanctGrille');
-  if(!bloc || !grille || !stats || !stats.sanctionnees || !stats.sanctionnees.length) return;
-  const isEn = currentLang === 'en';
-  const etapes = isEn ? 'Introduced → 2nd reading → Committee → Assent' : 'Dépôt → Principe → Commission → Sanction';
-  grille.innerHTML = stats.sanctionnees.map((b) => {
-    const titre = isEn ? (b.titleEn || b.title) : b.title;
-    return `<a class="sk-carte" href="${adresseProjet({ num: b.num, legislature: LEGISLATURE_SK }, true)}">
-      <span class="sk-carte-tete"><span class="sk-num">${isEn ? 'Bill' : 'PL'} ${b.num}</span><span class="sk-etat">${isEn ? 'Assented' : 'Sanctionné'}</span></span>
-      <b>${echapperTexte(titre)}</b>
-      <span class="sk-carte-pied"><span class="sk-barre" style="display:block"></span><span class="sk-etapes">${etapes}</span></span>
-    </a>`;
-  }).join('');
-  const d = document.getElementById('skSanctDate');
-  if(d) d.textContent = (isEn ? 'ASSENT ' : 'SANCTION ') + stats.derniereSanction;
-  bloc.hidden = false;
-}
 
-function renderAccueilSk(){ renderResumeAccueil(); renderTuiles(); renderSanctionnees(); }
 
 // Projets « challengés » : affiche PUBLIQUEMENT les projets de loi ayant atteint
 // le seuil de demandes d'explications, via l'agrégat Supabase flag_counts() qui
@@ -4391,6 +4401,27 @@ document.getElementById('hamburgerBtn')?.addEventListener('click', ()=>{
   isOpen ? closeMobileMenu() : openMobileMenu();
 });
 document.getElementById('closeMenuBtn')?.addEventListener('click', closeMobileMenu);
+
+// Téléphone (≤ 640 px) : A− A+, thème, English et S'impliquer passent dans le menu ☰ pour que
+// l'en-tête tienne sur une rangée (repris de DQ, audit de Clara du 4 déc. 2026 ; N.-B. le 5 déc.).
+// On DÉPLACE les vrais boutons, sans copie : leurs id et leurs écouteurs restent valides.
+(function(){
+  const ctrls = document.querySelector('.header-ctrls'), nav = document.querySelector('nav.tabs');
+  if(!ctrls || !nav) return;
+  const sel = ['.lien-benevoles','.font-size-ctrl','.theme-toggle','.lang-toggle'];
+  const items = sel.map(s => ctrls.querySelector(':scope > ' + s)).filter(Boolean);
+  if(!items.length) return;
+  const boite = document.createElement('div');
+  boite.className = 'menu-reglages';
+  const mq = matchMedia('(max-width:640px)');
+  const hamb = document.getElementById('hamburgerBtn');
+  function placer(){
+    if(mq.matches){ items.forEach(el => boite.appendChild(el)); if(!boite.parentNode) nav.appendChild(boite); }
+    else { items.forEach(el => ctrls.insertBefore(el, hamb)); boite.remove(); }
+  }
+  placer();
+  mq.addEventListener ? mq.addEventListener('change', placer) : mq.addListener(placer);
+})();
 
 const backToTopBtn = document.getElementById('backToTop');
 window.addEventListener('scroll', ()=>{
