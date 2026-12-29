@@ -236,24 +236,21 @@ function goToFederal(evt){
       <div class="status" data-i18n="cal.status">The Assembly has been sitting since October 27, 2026 · third session of the 30th Legislature</div>
     </div>
 
-        <div class="nb-signales" id="band-actifs">
-    <div class="section-head" id="sec-actifs">
-      <div>
-        <h2 data-i18n="h.actifs">Most active bills</h2>
-        <div class="sub" data-i18n="actifs.sub">Ranked by the number of days with a step or a recorded vote in the official minutes; ties go to the most recent.</div>
-      </div>
-      <a class="ch-more" id="chMoreBtn" role="button" tabindex="0" onclick="voirPlusActifs()" data-i18n="ch.more" style="display:none;">See more →</a>
-    </div>
-    <div id="actifsList" class="ch-grid"></div>
-    </div>
-
         <div class="nb-recents">
     <div class="nb-recents-projets">
     <div class="section-head" id="sec-projets-recents">
       <div>
-        <h2 data-i18n="h.billsrecent">Also active recently</h2>
+        <div class="nb-kicker" data-i18n="kicker.projets">Bills</div>
+        <h2 data-i18n="h.billsrecent">Recently active in the Assembly</h2>
       </div>
-      <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">See all →</a>
+      <div class="nb-recents-outils">
+        <div class="nb-pager" id="recentsPager" hidden>
+          <span id="recentsRang" aria-live="polite"></span>
+          <button type="button" onclick="pagerRecents(-1)" aria-label="Previous bills">‹</button>
+          <button type="button" onclick="pagerRecents(1)" aria-label="Next bills">›</button>
+        </div>
+        <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">See all →</a>
+      </div>
     </div>
     <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Click a bill to read its plain-language summary and its stage.</div>
     <div id="body-projets-recents">
@@ -299,7 +296,7 @@ function goToFederal(evt){
          l'en-tête sert aux lecteurs RSS. -->
     <!-- « Latest motions » à la place de « What's new » (Martin, 20 nov. 2026, comme DossierOntario et DQ).
          Les événements de What's new restent chargés : le ticker et le flux RSS s'en servent. -->
-    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.motions">Latest motions</h2><div class="sub" data-i18n="h.motions.sub">Motions put to a recorded vote in the Legislative Assembly, newest first</div></div></div>
+    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.motions">Journal</h2><div class="sub" data-i18n="h.motions.sub">What actually happened</div><p class="nb-fil" data-i18n="motions.fil">Motions put to a recorded vote in the Assembly, newest first. “In short” is our summary. Click a motion to see its official text and its source.</p></div></div>
 
     <div id="body-quoideneuf">
     <div id="motionsList"></div>

@@ -116,7 +116,7 @@
 <!-- Le design de DossierNBrunswick (28 déc. 2026), polices Barlow servies par le site. -->
 <link rel="stylesheet" href="/commun/sk.css">
 </head>
-<body data-page="apercu" data-donnees="newsItems,motions,petitions,apercuBills,plusActifs,deputesRaw,stats">
+<body data-page="apercu" data-donnees="newsItems,motions,petitions,apercuBills,deputesRaw,stats">
 
 <!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
      données par renderTicker() (appelé une fois les datasets chargés). -->
@@ -253,34 +253,36 @@ function goToFederal(evt){
       <div class="status" data-i18n="cal.status">The Assembly has been sitting since October 27, 2026 · third session of the 30th Legislature</div>
     </div>
 
-        <div class="nb-signales" id="band-actifs">
-    <div class="section-head" id="sec-actifs">
-      <div>
-        <h2 data-i18n="h.actifs">Most active bills</h2>
-        <div class="sub" data-i18n="actifs.sub">Ranked by the number of days with a step or a recorded vote in the official minutes; ties go to the most recent.</div>
-      </div>
-      <a class="ch-more" id="chMoreBtn" role="button" tabindex="0" onclick="voirPlusActifs()" data-i18n="ch.more" style="display:none;">See more →</a>
-    </div>
-    <div id="actifsList" class="ch-grid"></div>
-    </div>
-
         <div class="nb-recents">
     <div class="nb-recents-projets">
     <div class="section-head" id="sec-projets-recents">
       <div>
-        <h2 data-i18n="h.billsrecent">Also active recently</h2>
+        <div class="nb-kicker" data-i18n="kicker.projets">Bills</div>
+        <h2 data-i18n="h.billsrecent">Recently active in the Assembly</h2>
       </div>
-      <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">See all →</a>
+      <div class="nb-recents-outils">
+        <div class="nb-pager" id="recentsPager" hidden>
+          <span id="recentsRang" aria-live="polite"></span>
+          <button type="button" onclick="pagerRecents(-1)" aria-label="Previous bills">‹</button>
+          <button type="button" onclick="pagerRecents(1)" aria-label="Next bills">›</button>
+        </div>
+        <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">See all →</a>
+      </div>
     </div>
     <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Click a bill to read its plain-language summary and its stage.</div>
     <div id="body-projets-recents">
     <div id="apercuBills"></div>
     <div class="prerendu" data-prerendu="apercuBills">
-      <ul aria-label="Also active recently">
+      <ul aria-label="Recently active in the Assembly">
         <li><span class="sur-titre-officiel"><b>Bill 641</b> — The Power Corporation (Protection from Data Centre Rate Increases) Amendment Act</span> <span class="enbref-tag">In short · </span>Data centres would have to pay SaskPower's top industrial rate and repay infrastructure costs, with some exceptions. <span class="pr-meta">· Déposé le 2026-12-10</span></li>
+        <li><span class="sur-titre-officiel"><b>Bill 62</b> — The Statute Law Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Several laws would get wording fixes and updated references, including neutral language and clearer rules for snowmobilers crossing a road. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
+        <li><span class="sur-titre-officiel"><b>Bill 65</b> — The Protection From Human Trafficking Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Hotels and ride-hailing drivers would have to report trafficking victims and keep a guest registry, facing fines up to $25,000. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
         <li><span class="sur-titre-officiel"><b>Bill 66</b> — The Pooled Registered Pension Plans (Saskatchewan) Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Pooled registered pension plans would allow variable payments for life and clarify their split after a marriage breakdown or support order. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
         <li><span class="sur-titre-officiel"><b>Bill 68</b> — The Enforcement of Maintenance Orders Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Parents behind on support payments could face annual fees and TFSAs would be added to the plans that can be seized. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
         <li><span class="sur-titre-officiel"><b>Bill 69</b> — The Legal Profession Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Lawyers whose health would threaten public safety could be required to undergo a medical exam or face conditions on their licence. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
+        <li><span class="sur-titre-officiel"><b>Bill 70</b> — The Legal Profession Consequential Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Agents providing legal services in Small Claims Court would have to follow the rules of the legal profession. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
+        <li><span class="sur-titre-officiel"><b>Bill 87</b> — The Appropriation Act, 2026 (No. 2)</span> <span class="enbref-tag">In short · </span>The Saskatchewan government would draw $534,761,000 from the general revenue fund for health, social services and community safety. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
+        <li><span class="sur-titre-officiel"><b>Bill 86</b> — The Election Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>The elections law would be renamed and amended to allow 7 days of voting, electronic poll books and up to 1,000 voters per polling division. <span class="pr-meta">· Déposé le 2026-12-08</span></li>
       </ul>
       <p class="pr-note">Official source: <a href="https://www.legassembly.sk.ca/" rel="noopener">legassembly.sk.ca</a>.</p>
     </div>
@@ -324,7 +326,7 @@ function goToFederal(evt){
          l'en-tête sert aux lecteurs RSS. -->
     <!-- « Latest motions » à la place de « What's new » (Martin, 20 nov. 2026, comme DossierOntario et DQ).
          Les événements de What's new restent chargés : le ticker et le flux RSS s'en servent. -->
-    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.motions">Latest motions</h2><div class="sub" data-i18n="h.motions.sub">Motions put to a recorded vote in the Legislative Assembly, newest first</div></div></div>
+    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.motions">Journal</h2><div class="sub" data-i18n="h.motions.sub">What actually happened</div><p class="nb-fil" data-i18n="motions.fil">Motions put to a recorded vote in the Assembly, newest first. “In short” is our summary. Click a motion to see its official text and its source.</p></div></div>
 
     <div id="body-quoideneuf">
     <div id="motionsList"></div>

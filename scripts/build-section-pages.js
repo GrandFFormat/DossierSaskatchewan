@@ -15,6 +15,7 @@
 //
 // Usage : node scripts/build-section-pages.js   (appelé par scripts/refresh.js)
 
+import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { nouvellesLois } from './build-nouvelles-lois.js';
 const slugMinistre = (nom) => String(nom).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -108,6 +109,10 @@ function extraireDonnees() {
   //   billsTitres  ce que la carte d'un vote prend dans un projet de loi : le titre dans les
   //                deux langues et le parrain. 143 projets complets pour ça, c'était 113 ko.
   const plusActifs = projetsPlusActifs(valeurs.bills);
+  // « En bref » des motions : data/motions-enbref.json, rangé par empreinte du texte officiel. Si le texte
+  // change, l'ancienne phrase ne s'affiche plus (scrapers/sk-motions-enbref.js en écrit une autre).
+  const phrasesMotions = existsSync('data/motions-enbref.json') ? JSON.parse(readFileSync('data/motions-enbref.json', 'utf8')) : {};
+  const brefMotion = (texte) => phrasesMotions[createHash('sha1').update(texte || '').digest('hex').slice(0, 12)];
   const derives = {
     plusActifs,
     // motions : les 40 dernières motions mises aux voix, pour « Latest motions » de l'accueil
@@ -117,7 +122,7 @@ function extraireDonnees() {
       .filter((v) => !v.billId && /motion/i.test(`${v.stage ?? ''} ${v.subject ?? ''}`))
       .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '') || String(b.id).localeCompare(String(a.id), undefined, { numeric: true }))
       .slice(0, 40)
-      .map((v) => ({ id: v.id, date: v.date, stage: v.stage, stageFr: v.stageFr, result: v.result, subject: v.subject, url: v.url, totals: v.totals })),
+      .map((v) => ({ id: v.id, date: v.date, stage: v.stage, stageFr: v.stageFr, result: v.result, subject: v.subject, url: v.url, totals: v.totals, enBref: brefMotion(v.subject) })),
     stats: (() => {
       // Le résumé « L'essentiel en 30 secondes » et les tuiles « Recently assented » de l'accueil
       // (design « long lots », 30 sept. 2026) : tout est COMPTÉ ici, dans les vraies données.
@@ -157,8 +162,8 @@ function extraireDonnees() {
           .map((b) => ({ id: b.id, num: b.num, title: b.title, titleEn: b.titleEn, resume: b.resumeExecutif, resumeEn: b.resumeExecutifEn })),
       };
     })(),
-    // Les trois premiers « plus actifs », montrés juste au-dessus, ne sont pas répétés.
-    apercuBills: horsActifs(valeurs.bills, plusActifs).slice(0, 4),
+    // Un seul bloc à l'accueil, comme DossierAlberta : les neuf projets qui ont bougé en dernier.
+    apercuBills: valeurs.bills.slice(0, 9),
     billsTitres: valeurs.bills.map((b) => ({ id: b.id, title: b.title, titleEn: b.titleEn, sponsor: b.sponsor })),
     // billsParrains : le parrain de chaque projet et son rôle, pour « PL parrainés » de la page
     // Ministres (qui affichait 0 partout depuis le découpage : elle ne chargeait aucun projet). Le
@@ -230,7 +235,7 @@ const horsActifs = (bills, actifs) => { const vus = new Set(actifs.slice(0, 3).m
 const PAGES = [
   {
     fichier: 'index.html', vue: 'apercu', onglet: 'apercu', url: '/',
-    donnees: ['newsItems', 'motions', 'petitions', 'apercuBills', 'plusActifs', 'deputesRaw', 'stats'],
+    donnees: ['newsItems', 'motions', 'petitions', 'apercuBills', 'deputesRaw', 'stats'],
     title: 'The Legislative Assembly in plain language — DossierSaskatchewan',
     desc: "Follow Saskatchewan's Legislative Assembly in plain language: bills summarized, each MLA's recorded votes, ministers, and where every number comes from.",
     frequence: 'daily', priorite: '1.0',
@@ -423,7 +428,7 @@ function prerendus(valeurs) {
   const pluriel = (n, un, plusieurs) => `${n} ${n === 1 ? un : plusieurs}`;
   return {
     nouvellesLois: nouvellesLois(valeurs.bills),
-    apercuBills: bloc('apercuBills', 'Also active recently', horsActifs(bills, projetsPlusActifs(bills)).slice(0, 4).map(projet),
+    apercuBills: bloc('apercuBills', 'Recently active in the Assembly', bills.slice(0, 9).map(projet),
       `Official source: ${ASSEMBLEE}.`),
     // « Latest motions » remplace « What's new » à l'accueil (20 nov. 2026) : la même liste, écrite dans le HTML.
     motionsList: bloc('motions', 'Latest motions at the Legislative Assembly',

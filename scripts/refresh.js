@@ -49,6 +49,8 @@ const SCRAPERS = [
   ['Scrape : projets de loi (depuis les procès-verbaux)', ['scrapers/bills.js']],
   ['Scrape : lois touchées (PDF des projets, sans IA, cache par projet)', ['scrapers/lois-touchees.js'], { soft: true }],
   ['Scrape : votes nominatifs (depuis les procès-verbaux)', ['scrapers/votes.js']],
+  // « En bref » des motions (28 déc. 2026) : seulement les nouvelles, en doux.
+  ['« En bref » des motions qui n’en ont pas', ['scrapers/sk-motions-enbref.js'], { soft: true }],
   // Résumés IA (payants) : seulement les projets nouveaux ou dont le texte a changé — le cache
   // (data/resumes.json) évite de repayer. « soft » : sans clé ou si l'API est en panne, le reste
   // du site se met à jour quand même, et la carte dit simplement « résumé non disponible ».

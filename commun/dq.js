@@ -207,7 +207,7 @@ const translations = {
     'hero.cta1':"Explorer les projets", 'hero.cta2':"Voir les votes", 'hero.indice':"Votes nominatifs par mois",
     'sanct.h':"Récolte récente · lois sanctionnées", 'sanct.source':"Source : legassembly.sk.ca · Site citoyen non officiel",
     'h.composition':"Composition — 61 sièges",
-    'h.billsrecent':"Aussi actifs récemment",
+    'h.billsrecent':"Récemment actifs à l’Assemblée",
     'h.actifs':"Projets de loi les plus actifs",
     'actifs.sub':"Classés selon le nombre de jours où les procès-verbaux officiels consignent une étape ou un vote nominatif ; à égalité, le plus récent d’abord.",
     'h.ministres':"Ministres et député·e·s",
@@ -217,7 +217,7 @@ const translations = {
     'h.trouve':"Trouvez votre député·e",
     'h.quoideneuf':"Quoi de neuf",
     'h.quoideneuf.sub':"Dernières activités réelles à l'Assemblée législative",
-    'h.motions':"Dernières motions",'h.motions.sub':"Les motions mises aux voix à l'Assemblée législative, de la plus récente à la plus ancienne",
+    'h.motions':"Journal",'h.motions.sub':"Ce qui s’est vraiment passé",'motions.fil':"Les motions mises aux voix à l’Assemblée, de la plus récente à la plus ancienne. « En bref » est notre résumé. Cliquez sur une motion pour voir son texte officiel, en anglais, et sa source.",'kicker.projets':"Projets de loi",
     'h.lexique':"Lexique du jargon parlementaire",
     'h.lexique.sub':"Pour comprendre le reste du site sans avoir fait un cours de science politique",
     'h.personnes':"Qui gravite autour de l'Assemblée",
@@ -489,7 +489,7 @@ const translations = {
     'nav.lexique':"Glossary",'nav.rtv':"Represent your city",'nav.personnes':"Who's involved",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
     'stat.ministres':"Ministers",'stat.projets':"Bills",'stat.votes':"Votes recorded",
     'h.composition':"Composition — 61 seats",
-    'h.billsrecent':"Also active recently",
+    'h.billsrecent':"Recently active in the Assembly",
     'h.actifs':"Most active bills",
     'actifs.sub':"Ranked by the number of days with a step or a recorded vote in the official minutes; ties go to the most recent.",
     'h.ministres':"Ministers and MLAs",
@@ -506,7 +506,7 @@ const translations = {
     'h.trouve':"Find your MLA",
     'h.quoideneuf':"What's new",
     'h.quoideneuf.sub':"Real, recent activity from the Legislative Assembly",
-    'h.motions':"Latest motions",'h.motions.sub':"Motions put to a recorded vote in the Legislative Assembly, newest first",
+    'h.motions':"Journal",'h.motions.sub':"What actually happened",'motions.fil':"Motions put to a recorded vote in the Assembly, newest first. “In short” is our summary. Click a motion to see its official text and its source.",'kicker.projets':"Bills",
     'h.lexique':"Parliamentary glossary",
     'h.lexique.sub':"To understand the rest of the site without a political science degree",
     'h.personnes':"Who's involved around the Assembly",
@@ -1984,22 +1984,32 @@ function renderMotions(){
   if(!zone || !motions.length) return;
   const isEn = currentLang === 'en';
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const date = (d) => new Date(d + 'T12:00:00').toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' });
+  const date = (d) => new Date(d + 'T12:00:00').toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/^1 /, isEn ? '1 ' : '1er ');
+  // Le Journal (28 déc. 2026, comme DossierAlberta) : « En bref » d'abord, le texte officiel au clic.
   const ligne = (m) => {
     const t = m.totals || {}, p = t.pour ?? 0, c = t.contre ?? 0;
     const ok = m.result === 'adopte', non = m.result === 'rejete';
-    const res = ok ? (isEn ? 'Carried' : 'Adoptée') : non ? (isEn ? 'Defeated' : 'Rejetée') : '';
-    const etape = isEn ? m.stage : (m.stageFr || m.stage);
-    return `<li class="motion-ligne">
-      ${etape ? `<span class="motion-etape">${esc(etape)}</span>` : ''}
-      <p class="motion-texte">${esc(m.subject)}</p>
-      <p class="motion-meta">${res ? `<span class="motion-res ${ok ? 'motion-adoptee' : 'motion-rejetee'}">${res}</span>` : ''}
-        ${isEn ? `${p} for, ${c} against` : `${p} pour, ${c} contre`} · ${date(m.date)}
-        · <a href="${esc(m.url)}" target="_blank" rel="noopener">${isEn ? 'Official record ↗' : 'Registre officiel ↗'}</a></p></li>`;
+    const amende = /amendment/i.test(m.stage || '');
+    const res = ok ? (isEn ? 'carried' : amende ? 'adopté' : 'adoptée') : non ? (isEn ? 'defeated' : amende ? 'rejeté' : 'rejetée') : '';
+    const bref = m.enBref && (isEn ? m.enBref.en : m.enBref.fr);
+    // Le registre coupe parfois une motion à sa première partie : on le montre au lieu de finir sur une virgule.
+    const texte = esc(m.subject) + (/[,;:]\s*$/.test(m.subject || '') ? ' […]' : '');
+    return `<details class="nb-motion" name="nb-motions" ontoggle="motionSeule(this)"><summary><span class="nb-motion-tete">${esc(isEn ? m.stage : (m.stageFr || m.stage))}${res ? ` <span class="nb-resultat nb-resultat-${ok ? 'oui' : 'non'}">${res}</span>` : ''} · ${isEn ? `${p} for, ${c} against` : `${p} pour, ${c} contre`}</span>${bref ? `<span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${esc(bref)}` : texte}</summary>
+      <div class="nb-motion-corps"><p class="nb-motion-langue">${isEn ? 'Official text:' : 'Texte officiel, en anglais :'}</p><p class="nb-motion-texte" lang="en">${texte}</p>
+        <p class="nb-motion-source">${isEn ? 'Source:' : 'Source :'} <a href="${esc(m.url)}" target="_blank" rel="noopener">${isEn ? `Minutes of ${date(m.date)}` : `Procès-verbal du ${date(m.date)} (en anglais)`} ↗</a></p></div></details>`;
   };
-  zone.innerHTML = (isEn ? '' : '<p class="motion-langue">Le texte des motions est publié en anglais seulement.</p>') +
-    `<ul class="motions-liste">${motions.slice(0, motionsShown).map(ligne).join('')}</ul>` +
+  const parJour = [];
+  for(const m of motions.slice(0, motionsShown)){
+    const d = parJour[parJour.length - 1];
+    if(d && d.date === m.date) d.items.push(m); else parJour.push({ date: m.date, items: [m] });
+  }
+  zone.innerHTML = parJour.map((j) => `<div class="news-item"><div class="news-date">${date(j.date)}</div><div class="news-body">${j.items.map(ligne).join('')}</div></div>`).join('') +
     (motionsShown < motions.length ? `<button class="bill-more motions-plus" data-mesure="sk-motions-plus" style="margin-top:14px; border:none; cursor:pointer;" onclick="motionsShown += 5; renderMotions();">${isEn ? '5 more ↓' : '5 de plus ↓'}</button>` : '');
+}
+// Une seule motion ouverte à la fois.
+function motionSeule(el){
+  if(!el.open) return;
+  document.querySelectorAll('#motionsList details.nb-motion[open]').forEach((d) => { if(d !== el) d.open = false; });
 }
 
 function loadMoreNews(){
@@ -3190,42 +3200,68 @@ function renderBills(keyword){
   }
 }
 
-function ligneProjetAccueil(b, ouvert){
-  const isEn = currentLang === 'en';
-  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
-  const etapes = isEn ? ['1st reading', '2nd reading · committee', '3rd reading'] : ['1<sup>re</sup> lecture', '2<sup>e</sup> lecture · comité', '3<sup>e</sup> lecture'];
-  const [etiquette, genre] = b.status === 'sanctionne' ? [statusLabel(b.status, b.step), 'sanctionne']
-    : b.status === 'laisse_de_cote' ? [statusLabel(b.status, b.step), 'arret']
-    : [etapes[Math.min(Math.max(displayStep(b.step) || 1, 1), 3) - 1], 'etape'];
-  const jour = (iso) => { const [a, m, j] = String(iso).split('-').map(Number); return new Date(a, m - 1, j).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day:'numeric', month:'short', year:'numeric' }); };
-  const fiche = adresseProjet({ num: b.num, legislature: LEGISLATURE_SK }, true);
-  const resume = (isEn ? b.resumeExecutifEn : null) || b.resumeExecutif;
-  // « En bref » : la phrase claire remplace le titre dans la rangée. Le titre officiel
-  // réapparaît dans le corps, sous le résumé. Un projet sans phrase garde son titre.
-  const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
-  const v = b.dernierVote;
-  return `<details class="nb-ligne"${ouvert ? ' open' : ''}>
-    <summary><span class="nb-ligne-num">${isEn ? 'No.' : 'N°'} ${esc(String(b.num))}</span><span class="nb-ligne-titre">${court ? `<span class="sur-titre-officiel">${esc(isEn ? (b.titleEn || b.title) : b.title)}</span><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${esc(court)}` : esc(isEn ? (b.titleEn || b.title) : b.title)}</span><span class="nb-ligne-etape nb-ligne-${genre}">${etiquette}</span><svg class="nb-ligne-fleche" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
-    <div class="nb-ligne-corps">
-      <div><div class="nb-ligne-sur">${isEn ? 'Plain language' : 'En clair'}</div><p>${resume ? esc(resume) : (isEn ? 'No plain-language summary yet: the official text, on legassembly.sk.ca, is the reference.' : 'Pas encore de résumé en langage clair : le texte officiel, sur legassembly.sk.ca, fait foi.')}</p></div>
-      <div class="nb-ligne-meta">${b.presentedOn ? `<div>${isEn ? 'Introduced' : 'Dépôt'} · ${jour(b.presentedOn)}</div>` : ''}${v ? `<div>${isEn ? 'Last vote' : 'Dernier vote'} · <b>${v.pour} ${isEn ? 'yea' : 'pour'} · ${v.contre} ${isEn ? 'nay' : 'contre'}</b></div>` : ''}<a href="${fiche}">${isEn ? 'Open the bill →' : 'Ouvrir la fiche →'}</a></div>
-    </div>
-  </details>`;
-}
 
 function renderApercuBills(){
   if(!document.getElementById('apercuBills')) return;   // vue absente de cette page
-  // N.-B. (maquette, 7 nov. 2026) : des rangées compactes — numéro, titre, étape — qui se
-  // déplient ; la première est ouverte. Le détail complet reste sur la fiche du projet.
-  // Une seule ouverte à la fois (Martin) : en ouvrir une referme les autres.
-  { const _e = document.getElementById('apercuBills'); if(_e){
-    _e.innerHTML = bills.slice(0,4).map((b, i) => ligneProjetAccueil(b, i === 0)).join('');
-    for(const d of _e.querySelectorAll('details.nb-ligne')) d.addEventListener('toggle', () => {
-      // isConnected : la liste est redessinée au changement de langue, et l'événement d'une
-      // ancienne rangée arrive après coup ; il ne doit pas refermer la nouvelle.
-      if(d.open && d.isConnected) for(const autre of _e.querySelectorAll('details.nb-ligne[open]')) if(autre !== d) autre.open = false;
-    });
-  } }
+  // Trois cartes (Martin, 28 déc. 2026), avec la date de la dernière activité.
+  document.getElementById('apercuBills')?.classList.add('ch-grid');
+  if(document.getElementById('apercuBills')) rendreCartesRecentes();
+}
+// Trois cartes à la fois ; les flèches à droite du titre montrent les suivantes et bouclent.
+let recentsPage = 0;
+function rendreCartesRecentes(){
+  const el = document.getElementById('apercuBills');
+  const liste = bills.slice(0, 9), pages = Math.max(1, Math.ceil(liste.length / 3));
+  recentsPage = (recentsPage + pages) % pages;
+  const debut = recentsPage * 3, vus = liste.slice(debut, debut + 3);
+  reserverHauteurCartes(el, liste, carteProjetRecent);
+  el.innerHTML = vus.map(carteProjetRecent).join('');
+  const pager = document.getElementById('recentsPager');
+  if(pager) pager.hidden = liste.length <= 3;
+  const rang = document.getElementById('recentsRang');
+  const isEn = currentLang === 'en';
+  if(rang) rang.textContent = isEn ? `${debut + 1} to ${debut + vus.length} of ${liste.length}` : `${debut + 1} à ${debut + vus.length} sur ${liste.length}`;
+  if(pager) pager.querySelectorAll('button').forEach((bt, i) => bt.setAttribute('aria-label',
+    (isEn ? ['Previous bills', 'Next bills'] : ['Projets précédents', 'Projets suivants'])[i]));
+}
+// La hauteur du plus long texte est réservée dans chaque carte : rien n'est coupé et la boîte ne saute
+// pas d'une page à l'autre. Remesuré si la largeur change (téléphone tourné, A+). Sert aux deux grilles.
+const cartesLargeur = {};
+function reserverHauteurCartes(el, liste, carte){
+  if(!el.clientWidth) return;   // vue cachée : l'observateur rappelle quand elle s'ouvre
+  cartesLargeur[el.id] = el.clientWidth;
+  el.innerHTML = liste.map(carte).join('');
+  for(const [jeton, sel] of [['--recents-officiel', '.sur-titre-officiel'], ['--recents-titre', '.ch-title']]){
+    el.style.setProperty(jeton, '0px');
+    const max = Math.max(0, ...[...el.querySelectorAll(sel)].map((x) => x.getBoundingClientRect().height));
+    if(max) el.style.setProperty(jeton, Math.ceil(max) + 'px'); else el.style.removeProperty(jeton);
+  }
+}
+for(const [id, dessiner, pret] of [['apercuBills', () => rendreCartesRecentes(), () => bills.length], ['actifsList', () => renderActifs(), () => plusActifs.length]]){
+  const el = document.getElementById(id);
+  if(el && window.ResizeObserver) new ResizeObserver(() => { if(el.clientWidth && el.clientWidth !== cartesLargeur[id] && pret()) dessiner(); }).observe(el);
+  // La police arrive parfois après le premier rendu : les lignes ne se coupent plus au même endroit.
+  document.fonts?.ready.then(() => { if(el && cartesLargeur[id] && pret()) dessiner(); });
+}
+function pagerRecents(pas){ recentsPage += pas; rendreCartesRecentes(); }
+function carteProjetRecent(b){
+  const isEn = currentLang === 'en';
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+  const fiche = adresseProjet({ num: b.num, legislature: LEGISLATURE_SK }, true);
+  const etape = b.status === 'encours' && loiVivante(b) ? (isEn ? stepsEn : steps)[Math.max(0, Math.min(steps.length - 1, displayStep(b.step) - 1))] : statusLabel(b.status, b.step);
+  const [a, m, d] = String(b.lastActivity || '').split('-').map(Number);
+  const quand = a && m && d ? new Date(a, m - 1, d).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day:'numeric', month:'short' }) : '';
+  const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
+  return `<div class="ch-card" onclick="if(!event.target.closest('a,button')) location.href='${fiche}'">
+    <div class="ch-top"><span class="ch-num">${isEn ? 'Bill' : 'PL Nº'} ${esc(b.num)}</span>${quand ? `<span class="ch-badge ch-rang" title="${isEn ? 'Last activity' : 'Dernière activité'}">${quand}</span>` : ''}</div>
+    ${court ? `<div class="sur-titre-officiel">${esc(isEn ? (b.titleEn || b.title) : b.title)}${!isEn && !b.titreFrOfficiel ? ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>' : ''}</div>` : ''}
+    <a class="ch-title${court ? ' ch-enbref' : ''}" href="${fiche}">${court ? `<span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${esc(court)}` : esc((isEn && b.titleEn) || b.title)}</a>
+    <div class="ch-stage">${etape}</div>
+    <div class="ch-share"><span>${isEn ? 'Share:' : 'Partager :'}</span>
+      <button onclick="shareBill(${b.id}, 'x', event)" aria-label="${isEn ? 'Share on X' : 'Partager sur X'}">𝕏</button>
+      <button onclick="shareBill(${b.id}, 'fb', event)" aria-label="${isEn ? 'Share on Facebook' : 'Partager sur Facebook'}">FB</button>
+      <button onclick="shareBill(${b.id}, 'copy', event)" aria-label="${isEn ? 'Copy link' : 'Copier le lien'}">⧉</button></div>
+  </div>`;
 }
 
 /* ---------------- ACCUEIL « LONG LOTS » (Saskatchewan, 30 sept. 2026) ----------------
@@ -3369,7 +3405,7 @@ function renderActifs(){
   const bande = document.getElementById('band-actifs');
   if(bande) bande.style.display = plusActifs.length ? '' : 'none';
   const isEn = currentLang === 'en';
-  el.innerHTML = plusActifs.slice(actifsPage * 3, actifsPage * 3 + 3).map((b) => {
+  const carte = (b) => {
     const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
     const officiel = echapperTexte(isEn ? (b.titleEn || b.title) : b.title);
     const labels = isEn ? stepsEn : steps;
@@ -3387,7 +3423,9 @@ function renderActifs(){
         <button onclick="shareBill(${b.id}, 'fb', event)" aria-label="${isEn ? 'Share on Facebook' : 'Partager sur Facebook'}">FB</button>
         <button onclick="shareBill(${b.id}, 'copy', event)" aria-label="${isEn ? 'Copy link' : 'Copier le lien'}">⧉</button></div>
     </div>`;
-  }).join('');
+  };
+  reserverHauteurCartes(el, plusActifs, carte);
+  el.innerHTML = plusActifs.slice(actifsPage * 3, actifsPage * 3 + 3).map(carte).join('');
   const plus = document.getElementById('chMoreBtn');
   if(plus) plus.style.display = plusActifs.length > 3 ? '' : 'none';
 }
