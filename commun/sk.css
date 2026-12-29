@@ -354,7 +354,6 @@ nav.tabs .villes-menu{margin-left:0;}
 .nav-villes:hover, .villes-menu[open] .nav-villes{color:var(--nb-rouge-encre);}
 .villes-menu ul{border:1px solid var(--nb-filet); box-shadow:var(--shadow-lg);}
 nav.tabs .villes-menu ul{left:auto; right:0;}
-nav.tabs a .n{display:inline; color:var(--nb-rouge-encre); font-size:11px; margin-right:4px;}
 nav.tabs a.active{background:transparent; color:var(--gold); border-color:transparent;}
 nav.tabs a:hover:not(.active){background:transparent; color:var(--nb-rouge-encre); border-color:transparent;}
 /* En sombre, DQ passe l'onglet survolé au texte foncé (fait pour son fond jaune) : illisible ici. */
@@ -522,7 +521,6 @@ html[data-theme="dark"] .hero-h1 .hero-sujet{color:#ff8a9b;}
 
 /* Le sombre : le rouge du drapeau passe sous le seuil de lecture sur le bleu nuit, on prend
    sa version claire pour les petits textes (numéros d'onglet)  */
-html[data-theme="dark"] nav.tabs a .n{color:#ff8a9b;}
 html[data-theme="dark"] .hero-h1-md, html[data-theme="dark"] .section-head{border-bottom-color:var(--gold);}
 
 /* dq.css fait défiler la barre d'onglets à l'horizontale ; la liste des villes, qui s'ouvre
@@ -857,7 +855,7 @@ html[lang="en"] .nb-boite.promo-accueil::after{top:10px; right:10px; width:74px;
 /* « Saskatchewan's » est un long mot : un peu plus petit que le titre du N.-B. pour tenir dans son bloc. */
 #view-apercu .hero-h1{font-size:clamp(38px, 4.2vw, 56px); padding-right:16px;}
 @media (max-width:360px){ #view-apercu .hero-h1{font-size:34px;} }
-html[lang="en"][data-theme="dark"] :is(.brand-blue, .hero-h1 .hero-sujet, nav.tabs a .n){color:#86d3a4;}
+html[lang="en"][data-theme="dark"] :is(.brand-blue, .hero-h1 .hero-sujet){color:#86d3a4;}
 html[lang="en"] .nb-boite.promo-accueil .promo-compte .account-btn{background:var(--nb-jaune); color:#1d1f20;}
 /* La bande verte de l'accueil : les motions et les pétitions se lisent en blanc. */
 #band-actu .motion-ligne{border-left-color:var(--nb-jaune);}
