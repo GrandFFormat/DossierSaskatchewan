@@ -1,10 +1,89 @@
 {
  "source": "https://www.sasklobbyistregistry.ca/search-the-registry/",
  "attribution": "Saskatchewan Lobbyist Registry — Office of the Registrar of Lobbyists",
- "scrapedAt": "2026-12-21T22:58:40.512Z",
- "total": 330,
+ "scrapedAt": "2026-12-29T00:27:31.432Z",
+ "total": 329,
  "complet": true,
  "inscriptions": [
+  {
+   "id": "6c592187-1bff-f111-bcef-6045bd5dbcc1",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=6c592187-1bff-f111-bcef-6045bd5dbcc1",
+   "organisation": "Caltrax Inc.",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-12-23",
+   "version": "2 of 2",
+   "detail": {
+    "numero": "5003-3439-2",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-12-24",
+    "effetLe": "2026-12-23",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Discussions regarding the corporation's expansion plans.",
+      "sujets": [
+       "Economic Development",
+       "Employment & Training",
+       "Infrastructure",
+       "Land Use",
+       "Regional Development",
+       "Small Business",
+       "Taxes",
+       "Transportation"
+      ],
+      "categories": [
+       "Contract",
+       "Directive, Guideline or Decision",
+       "Grant or Financial Benefit"
+      ]
+     }
+    ],
+    "institutions": [
+     "Environment",
+     "Innovation",
+     "SaskBuilds and Procurement",
+     "Trade and Export Development",
+     "Crown Investments Corporation",
+     "Energy and Resources",
+     "Finance"
+    ],
+    "ministres": [
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Crown Investments Corporation"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Innovation"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     },
+     {
+      "nom": "Chris Beaudry",
+      "institution": "Energy and Resources"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     },
+     {
+      "nom": "Sean Wilson",
+      "institution": "SaskBuilds and Procurement"
+     }
+    ],
+    "deputes": []
+   },
+   "lu": "2026-12-29"
+  },
   {
    "id": "e6946968-3dfa-f111-bcef-6045bd5dbcc1",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=e6946968-3dfa-f111-bcef-6045bd5dbcc1",
@@ -1217,6 +1296,305 @@
    "lu": "2026-12-21"
   },
   {
+   "id": "04697af6-42fe-f111-bcef-6045bd5dbcc1",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=04697af6-42fe-f111-bcef-6045bd5dbcc1",
+   "organisation": "The Mosaic Company",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-12-11",
+   "version": "32 of 32",
+   "detail": {
+    "numero": "1069-1188-32",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-12-23",
+    "effetLe": "2026-12-11",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Healthcare delivery and access for residents in and around Mosaic operating communities. Employee benefits.",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discuss proposed legislative and regulatory proposals, amendments, and other policy; seek clarification where required. Advocate for regulatory frameworks that ensure high standards for environmental protection are met. Create awareness of the world-leading sustainability performance of Canadian potash.",
+      "sujets": [
+       "Environment"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Discuss proposed and existing legislative and regulatory frameworks, proposals, and/or amendments. Ensure recognition and understanding of the global marketplace in which potash producers operate and factors affecting Canadian competitiveness.",
+      "sujets": [
+       "Energy",
+       "Taxes"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Discussion of policy measures that provide greater or improved market access for Saskatchewan products. Ensure an understanding of the factors and issues facing export-dependent products like potash in a global marketplace. Discuss opportunities to increase or improve the competitiveness of Canadian producers and products.",
+      "sujets": [
+       "Inter-governmental Relations",
+       "International Trade"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Discuss proposed legislative and regulatory proposals, amendments, and other policy; seek clarification where required. Provide awareness of tax, financial and regulatory factors that affect potash and mining globally, and any risks to Canadian competitiveness.",
+      "sujets": [
+       "Finance & Budget"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Legislative Proposal, Bill or Resolution",
+       "Order in Council",
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Discussion on infrastructure for residents in communities around Mosaic operating areas, as well as infrastructure to support industry.",
+      "sujets": [
+       "Infrastructure"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discussion of policies or programs to improve labour recruitment, training and retention.",
+      "sujets": [
+       "Employment & Training"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Discuss fertilizer use and innovation in agriculture, as well as land use and holdings for mine sites.",
+      "sujets": [
+       "Agriculture",
+       "Economic Development",
+       "Energy",
+       "Environment",
+       "Land Use",
+       "Municipal Affairs"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Saskatchewan Public Safety Agency",
+     "Tourism Saskatchewan",
+     "Social Services",
+     "Community Safety",
+     "Innovation",
+     "Status of Women",
+     "Rural and Remote Health",
+     "Immigration and Career Training",
+     "Apprenticeship and Trade Certification Commission",
+     "Health",
+     "Crown Investments Corporation",
+     "Labour Relations & Workplace Safety",
+     "Agriculture",
+     "Intergovernmental Affairs",
+     "Environment",
+     "Energy and Resources",
+     "Executive Council",
+     "Trade and Export Development",
+     "Finance",
+     "Financial & Consumer Affairs Authority",
+     "Government Relations",
+     "Legislative Assembly",
+     "Saskatchewan Power Corporation",
+     "SaskEnergy Incorporated",
+     "Justice and Attorney General",
+     "Parks, Culture and Sport",
+     "Saskatchewan Water Security Agency",
+     "Mental Health and Addictions",
+     "SaskBuilds and Procurement",
+     "Advanced Education",
+     "Saskatchewan Worker's Compensation Board",
+     "Public Service Commission",
+     "Highways",
+     "Education"
+    ],
+    "ministres": [
+     {
+      "nom": "Jim Reiter",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Crown Investments Corporation"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "SaskEnergy Incorporated"
+     },
+     {
+      "nom": "Jeremy Harrison",
+      "institution": "Saskatchewan Power Corporation"
+     },
+     {
+      "nom": "Lori Carr",
+      "institution": "Mental Health and Addictions"
+     },
+     {
+      "nom": "Lori Carr",
+      "institution": "Rural and Remote Health"
+     },
+     {
+      "nom": "Everett Hindley",
+      "institution": "Education"
+     },
+     {
+      "nom": "Jeremy Cockrill",
+      "institution": "Health"
+     },
+     {
+      "nom": "Tim McLeod",
+      "institution": "Justice and Attorney General"
+     },
+     {
+      "nom": "Ken Cheveldayoff",
+      "institution": "Advanced Education"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Innovation"
+     },
+     {
+      "nom": "Alana Ross",
+      "institution": "Parks, Culture and Sport"
+     },
+     {
+      "nom": "Alana Ross",
+      "institution": "Status of Women"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Government Relations"
+     },
+     {
+      "nom": "Tim McLeod",
+      "institution": "Financial & Consumer Affairs Authority"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Intergovernmental Affairs"
+     },
+     {
+      "nom": "Ken Cheveldayoff",
+      "institution": "Saskatchewan Worker's Compensation Board"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Apprenticeship and Trade Certification Commission"
+     },
+     {
+      "nom": "Dave Marit",
+      "institution": "Saskatchewan Water Security Agency"
+     },
+     {
+      "nom": "Chris Beaudry",
+      "institution": "Energy and Resources"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     },
+     {
+      "nom": "Kim Gartner",
+      "institution": "Highways"
+     },
+     {
+      "nom": "Sean Wilson",
+      "institution": "SaskBuilds and Procurement"
+     },
+     {
+      "nom": "Ken Cheveldayoff",
+      "institution": "Labour Relations & Workplace Safety"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Immigration and Career Training"
+     },
+     {
+      "nom": "Dave Marit",
+      "institution": "Agriculture"
+     }
+    ],
+    "deputes": [
+     "Sean Wilson",
+     "Barret Kropf",
+     "Racquel Hilbert",
+     "Sally Housser",
+     "Kim Breckner",
+     "Michael Weger",
+     "Brad Crassweller",
+     "David Chan",
+     "Megan Patterson",
+     "Kevin Weedmark",
+     "Travis Keisig",
+     "Matt Love",
+     "Tim McLeod",
+     "Erika Ritchie",
+     "Aleana Young",
+     "Blaine McLeod",
+     "Jared Clarke",
+     "Nathaniel Teed",
+     "Vicki Mowat",
+     "Carla Beck",
+     "Ken Cheveldayoff",
+     "Warren Kaeding",
+     "Nicole Sarauer",
+     "Trent Wotherspoon"
+    ]
+   },
+   "lu": "2026-12-29"
+  },
+  {
    "id": "3dc757f1-a4f8-f111-b3bf-a02d46b3db70",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=3dc757f1-a4f8-f111-b3bf-a02d46b3db70",
    "organisation": "Pembina Pipeline Corporation",
@@ -2140,305 +2518,6 @@
     "deputes": []
    },
    "lu": "2026-12-15"
-  },
-  {
-   "id": "b7df12c8-80f5-f111-bd93-002248b0e070",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=b7df12c8-80f5-f111-bd93-002248b0e070",
-   "organisation": "The Mosaic Company",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2026-12-08",
-   "version": "31 of 31",
-   "detail": {
-    "numero": "1069-1188-31",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-12-15",
-    "effetLe": "2026-12-08",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "Healthcare delivery and access for residents in and around Mosaic operating communities. Employee benefits.",
-      "sujets": [
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discuss proposed legislative and regulatory proposals, amendments, and other policy; seek clarification where required. Advocate for regulatory frameworks that ensure high standards for environmental protection are met. Create awareness of the world-leading sustainability performance of Canadian potash.",
-      "sujets": [
-       "Environment"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Discuss proposed and existing legislative and regulatory frameworks, proposals, and/or amendments. Ensure recognition and understanding of the global marketplace in which potash producers operate and factors affecting Canadian competitiveness.",
-      "sujets": [
-       "Energy",
-       "Taxes"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Discussion of policy measures that provide greater or improved market access for Saskatchewan products. Ensure an understanding of the factors and issues facing export-dependent products like potash in a global marketplace. Discuss opportunities to increase or improve the competitiveness of Canadian producers and products.",
-      "sujets": [
-       "Inter-governmental Relations",
-       "International Trade"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Discuss proposed legislative and regulatory proposals, amendments, and other policy; seek clarification where required. Provide awareness of tax, financial and regulatory factors that affect potash and mining globally, and any risks to Canadian competitiveness.",
-      "sujets": [
-       "Finance & Budget"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Legislative Proposal, Bill or Resolution",
-       "Order in Council",
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Discussion on infrastructure for residents in communities around Mosaic operating areas, as well as infrastructure to support industry.",
-      "sujets": [
-       "Infrastructure"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discussion of policies or programs to improve labour recruitment, training and retention.",
-      "sujets": [
-       "Employment & Training"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Discuss fertilizer use and innovation in agriculture, as well as land use and holdings for mine sites.",
-      "sujets": [
-       "Agriculture",
-       "Economic Development",
-       "Energy",
-       "Environment",
-       "Land Use",
-       "Municipal Affairs"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy",
-       "Regulation"
-      ]
-     }
-    ],
-    "institutions": [
-     "Saskatchewan Public Safety Agency",
-     "Tourism Saskatchewan",
-     "Social Services",
-     "Community Safety",
-     "Innovation",
-     "Status of Women",
-     "Rural and Remote Health",
-     "Immigration and Career Training",
-     "Apprenticeship and Trade Certification Commission",
-     "Health",
-     "Crown Investments Corporation",
-     "Labour Relations & Workplace Safety",
-     "Agriculture",
-     "Intergovernmental Affairs",
-     "Environment",
-     "Energy and Resources",
-     "Executive Council",
-     "Trade and Export Development",
-     "Finance",
-     "Financial & Consumer Affairs Authority",
-     "Government Relations",
-     "Legislative Assembly",
-     "Saskatchewan Power Corporation",
-     "SaskEnergy Incorporated",
-     "Justice and Attorney General",
-     "Parks, Culture and Sport",
-     "Saskatchewan Water Security Agency",
-     "Mental Health and Addictions",
-     "SaskBuilds and Procurement",
-     "Advanced Education",
-     "Saskatchewan Worker's Compensation Board",
-     "Public Service Commission",
-     "Highways",
-     "Education"
-    ],
-    "ministres": [
-     {
-      "nom": "Jim Reiter",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Crown Investments Corporation"
-     },
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "SaskEnergy Incorporated"
-     },
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Saskatchewan Power Corporation"
-     },
-     {
-      "nom": "Lori Carr",
-      "institution": "Mental Health and Addictions"
-     },
-     {
-      "nom": "Lori Carr",
-      "institution": "Rural and Remote Health"
-     },
-     {
-      "nom": "Everett Hindley",
-      "institution": "Education"
-     },
-     {
-      "nom": "Jeremy Cockrill",
-      "institution": "Health"
-     },
-     {
-      "nom": "Tim McLeod",
-      "institution": "Justice and Attorney General"
-     },
-     {
-      "nom": "Ken Cheveldayoff",
-      "institution": "Advanced Education"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Innovation"
-     },
-     {
-      "nom": "Alana Ross",
-      "institution": "Parks, Culture and Sport"
-     },
-     {
-      "nom": "Alana Ross",
-      "institution": "Status of Women"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Government Relations"
-     },
-     {
-      "nom": "Tim McLeod",
-      "institution": "Financial & Consumer Affairs Authority"
-     },
-     {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Intergovernmental Affairs"
-     },
-     {
-      "nom": "Ken Cheveldayoff",
-      "institution": "Saskatchewan Worker's Compensation Board"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Apprenticeship and Trade Certification Commission"
-     },
-     {
-      "nom": "Dave Marit",
-      "institution": "Saskatchewan Water Security Agency"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     },
-     {
-      "nom": "Kim Gartner",
-      "institution": "Highways"
-     },
-     {
-      "nom": "Sean Wilson",
-      "institution": "SaskBuilds and Procurement"
-     },
-     {
-      "nom": "Ken Cheveldayoff",
-      "institution": "Labour Relations & Workplace Safety"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Immigration and Career Training"
-     },
-     {
-      "nom": "Dave Marit",
-      "institution": "Agriculture"
-     }
-    ],
-    "deputes": [
-     "Sean Wilson",
-     "Barret Kropf",
-     "Racquel Hilbert",
-     "Sally Housser",
-     "Kim Breckner",
-     "Michael Weger",
-     "Brad Crassweller",
-     "David Chan",
-     "Megan Patterson",
-     "Kevin Weedmark",
-     "Travis Keisig",
-     "Matt Love",
-     "Tim McLeod",
-     "Erika Ritchie",
-     "Aleana Young",
-     "Blaine McLeod",
-     "Jared Clarke",
-     "Nathaniel Teed",
-     "Vicki Mowat",
-     "Carla Beck",
-     "Ken Cheveldayoff",
-     "Warren Kaeding",
-     "Nicole Sarauer",
-     "Trent Wotherspoon"
-    ]
-   },
-   "lu": "2026-12-21"
   },
   {
    "id": "62b7de54-6ff2-f111-bda1-6045bd5c8f14",
@@ -3497,6 +3576,696 @@
     ]
    },
    "lu": "2026-12-08"
+  },
+  {
+   "id": "b92211ca-ddfe-f111-87bf-bc16da3d086a",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=b92211ca-ddfe-f111-87bf-bc16da3d086a",
+   "organisation": "Canadian Association of Petroleum Producers",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-12-01",
+   "version": "88 of 88",
+   "detail": {
+    "numero": "3406-1074-88",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-12-23",
+    "effetLe": "2026-12-01",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Communicating about Saskatchewan's Growth Plan.",
+      "sujets": [
+       "Economic Development"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about the ‘Help Cut Red Tape’ initiative.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Communicating about the effect of electricity rates on the competitiveness of the oil and gas sector.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Communicating about the Manufacturing and Processing Exporter Tax Incentive and the Crown Royalty and Freehold Tax Program for Enhanced Oil Recovery.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Grant or Financial Benefit",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about Truck Weight Classifications and Restrictions, specifically design loads (secondary weight).",
+      "sujets": [
+       "Energy",
+       "Transportation"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about the Waterflood Development Program (WDP) and the High Water Cut Program.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating with the Government of Saskatchewan, the Government of British Columbia and the Government of Alberta about aligning and standardizing pipeline audit processes, in an effort to ensure consistency and safety.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about the Memorandum of Understanding (between Saskatchewan, Alberta and Manitoba) on transportation and economic corridors.",
+      "sujets": [
+       "Economic Development",
+       "Transportation"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about the proposed regulatory framework for public accounts.",
+      "sujets": [
+       "Finance & Budget"
+      ],
+      "categories": [
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about multi-lateral well development.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating, in general, about climate change issues, policies and programs.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about the Conservation Strategy for Boreal Woodland Caribou in Saskatchewan, including woodland caribou range plans and assessments.",
+      "sujets": [
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about air emissions management, including management programs, policies and regulations that govern the oil and natural gas industry (such as those related to flaring, venting and hydrogen sulphide).",
+      "sujets": [
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about air quality management, including management programs, policies and regulations.",
+      "sujets": [
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about closure and liability management (including well abandonment, reclamation and remediation issues), more specifically closure and liability management programs, policies and regulations, such as the Accelerated Site Closure Program.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about CAPP’s position on the federal Clean Electricity Regulations (SOR/2024-263), and Saskatchewan’s response.",
+      "sujets": [
+       "Energy",
+       "Environment",
+       "Inter-governmental Relations"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about CAPP’s position on the proposed federal methane regulations for the upstream oil and gas sector, and Saskatchewan’s response.",
+      "sujets": [
+       "Energy",
+       "Environment",
+       "Inter-governmental Relations"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about CAPP’s position on the proposed federal regulatory sectoral greenhouse gas emissions cap for the oil and gas industry, and Saskatchewan’s response.",
+      "sujets": [
+       "Energy",
+       "Environment",
+       "Inter-governmental Relations"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about Saskatchewan's royalty system, including potential modifications to support horizontal, multi-lateral drilling and potential modifications for new deep well drilling technologies.",
+      "sujets": [
+       "Environment",
+       "Finance & Budget"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about the government’s policy regarding arrears of municipal taxes by oil and gas companies.",
+      "sujets": [
+       "Energy",
+       "Municipal Affairs",
+       "Taxes"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about the Saskatchewan Technology Fund.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Grant or Financial Benefit"
+      ]
+     },
+     {
+      "description": "Communicating about energy trade between the United States and Canada, including the potential imposition of tariffs and the potential construction of pipelines.",
+      "sujets": [
+       "Energy",
+       "International Trade"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about funding for orphaned upstream oil and gas well and facility sites in general, including federal government funding for orphan and inactive wells.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Grant or Financial Benefit",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about subsurface regulations and directives, including PNG026 (“Gas Migration and Surface Casing Vent Flow Reporting” and PNG013 (“Well Data Submission Requirements”).",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about proposed policies related to seismicity during the oil and gas exploration process, including those related to Seismic Exploration Licenses.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about SaskPower’s electricity transition including its supply plan.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about the development of regional land use plans, including as it relates to surface access by the oil and gas industry.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Communicating about the treatment of oil and gas lands for assessment purposes.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating , in general, about opportunities and challenges facing the oil and gas sector in Saskatchewan, including market development. The goal of these communications is to increase investment in Saskatchewan.",
+      "sujets": [
+       "Energy",
+       "International Trade"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about administrative levies (formerly known as the well levies), including the formula set out in The Oil and Gas Conservation Regulations, 2017.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about lands and mineral tenure management, including management policies, programs and regulations, such as the Mineral Exploration Guidelines and the Seismic Exploration Program Guidelines.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about regulations under The Oil and Gas Conservation Act and The Crown Minerals Act, including (i) the Oil and Gas Conservation Regulations, 2012, O-2 Reg 6, (ii) the Oil and Gas Emissions Management Regulations, O-2 Reg 7 and (iii) Oil and Gas Tenure Registry Regulations, C-50.2 Reg 31.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about Enhanced Oil Recovery (\"EOR\"), including applications for EOR projects and guidelines and regulations for EOR projects, such as Guideline PNG042 (\"Measurement Accounting and Reporting Plan\") and Guideline PNG024 (\"Reclassification and Recompletion\").",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about cooperation and collaboration with Indigenous peoples, including as it relates to the First Nation and Métis Consultation Policy Framework Review and Revised Policy.",
+      "sujets": [
+       "Aboriginal Affairs",
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about MRO 60/20 (\"Associated Gas Combustor Standard\") under The Oil and Gas Conservation Act.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Communicating about sour gas programs, policies and regulations, including Directive PNG036 (\"Venting and Flaring Requirements\") under The Oil and Gas Conservation Act, O-2.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about capture, utilization and storage (\"CCUS\") projects and enhanced oil recovery (\"EOR\") projects, including tax and investment incentives for CCUS and EOR projects.",
+      "sujets": [
+       "Energy",
+       "Environment",
+       "Taxes"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about oil and gas incident management and reporting, including Directive PNG014 (\"Incident Reporting Requirements\").",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Communicating about rate reviews and price changes related to the Saskatchewan Power Corporation (\"SaskPower\"), including the impact of rate reviews and prices changes on the oil and gas sector.",
+      "sujets": [
+       "Energy",
+       "Finance & Budget"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about the Saskatchewan Output-Based Performance Standards (\"OBPS\").",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about The Environmental Management and Protection Act, 2010.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution"
+      ]
+     },
+     {
+      "description": "Communicating about Workers’ Compensation Board (\"WCB\") legislation and policies, including as it relates to regulatory harmonization and efficiency.",
+      "sujets": [
+       "Workplace Safety"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating, in general, about decarbonization pathways, including electrification, and the proposed regulatory sectoral greenhouse gas (\"GHG\") emissions cap for the oil and gas industry.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about the Oil and Gas Processing Investment Incentive (\"OGPII\").",
+      "sujets": [
+       "Energy",
+       "Environment",
+       "Finance & Budget"
+      ],
+      "categories": [
+       "Grant or Financial Benefit",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about air quality modelling and guidelines, including the Saskatchewan Air Quality Modelling Guideline, 2025.",
+      "sujets": [
+       "Environment"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Communicating about methane emissions, including (i) the Methane Action Plan, (ii) The Oil and Gas Emission Management Regulations, 2024 and (iii) methane equivalency agreements.",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about The Builders’ Lien Amendment Act, 2019, including the exclusion of the oil and gas sector from the Act.",
+      "sujets": [
+       "Justice"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution"
+      ]
+     },
+     {
+      "description": "Communicating about oil and gas incident management and reporting, including programs, policies and regulations, such as the Directive S-01 (\"Saskatchewan Upstream Petroleum Industry Storage Standards\"), Directive PNG033 (\"Phase II Environmental Site Assessment\") and Directive PNG014 (\"Incident Reporting Requirements\").",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about the Access the Integrated Resource Information System (\"IRIS\"), including enhancements to the system that will improve pipeline license applications.",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about pipelines, including (i) The Pipelines Act, 1998, (ii) The Pipelines Administration and Licensing Regulations (\"PALR\") and (iii) Directive PNG034 (\"Saskatchewan Pipelines Code\").",
+      "sujets": [
+       "Energy"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about the Saskatchewan Activity Restriction Guidelines for Sensitive Species.",
+      "sujets": [
+       "Environment"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Communicating about (i) Agricultural Crown Land Leases, (ii) Crown Resource Land Leases, including as it relates to lease rental fees and (iii) Crown land permits and permitting processes.",
+      "sujets": [
+       "Agriculture",
+       "Environment"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "Communicating about Budget 2026-27.",
+      "sujets": [
+       "Energy",
+       "Finance & Budget"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution"
+      ]
+     },
+     {
+      "description": "Communicating about oil and gas regulations and regulatory directives and guidelines, including the (i) The Financial Security and Site Closure Regulations (OC 523/2022), (ii) Directive PNG025 (\"Financial Security Requirements\"), (iii) Directive PNG013 (“Well Data Submission Requirements”), (iv) Directive PNG010 (“Well Logging Requirements”) and (v) Directive S-01 (“Saskatchewan Upstream Petroleum).",
+      "sujets": [
+       "Energy",
+       "Environment"
+      ],
+      "categories": [
+       "Order in Council",
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Communicating about CAPP’s policy priorities, in general, including (i) clearing regulatory roadblocks, (ii) streamlining approval processes for major projects, (iii) advancing emission reduction technologies, (iv) securing new capital investments for the oil and gas sector, (v) tariff-proofing our economy, including the oil and gas sector and (vi) strengthening our energy security.",
+      "sujets": [
+       "Economic Development",
+       "Energy",
+       "International Trade"
+      ],
+      "categories": [
+       "Program or Policy",
+       "Regulation"
+      ]
+     }
+    ],
+    "institutions": [
+     "Highways",
+     "Labour Relations & Workplace Safety",
+     "Legislative Assembly",
+     "Agriculture",
+     "Executive Council",
+     "Trade and Export Development",
+     "SaskEnergy Incorporated",
+     "Environment",
+     "Energy and Resources",
+     "Government Relations",
+     "Saskatchewan Power Corporation",
+     "Finance",
+     "Saskatchewan Worker's Compensation Board",
+     "SaskBuilds and Procurement",
+     "Crown Investments Corporation"
+    ],
+    "ministres": [
+     {
+      "nom": "Warren Kaeding",
+      "institution": "Trade and Export Development"
+     },
+     {
+      "nom": "Eric Schmalz",
+      "institution": "Government Relations"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     },
+     {
+      "nom": "Scott Moe",
+      "institution": "Executive Council"
+     },
+     {
+      "nom": "Chris Beaudry",
+      "institution": "Energy and Resources"
+     },
+     {
+      "nom": "Darlene Rowden",
+      "institution": "Environment"
+     },
+     {
+      "nom": "Kim Gartner",
+      "institution": "Highways"
+     }
+    ],
+    "deputes": [
+     "Leroy Laliberte",
+     "Darlene Rowden",
+     "Sean Wilson",
+     "Terri Bromm",
+     "Jordan McPhail",
+     "James Thorsteinson",
+     "Barret Kropf",
+     "Racquel Hilbert",
+     "Chris Beaudry",
+     "Kim Gartner",
+     "Jamie Martens",
+     "Kevin Kasun",
+     "Jacqueline Roy",
+     "Bhajan Brar",
+     "Joan Pratchler",
+     "Sally Housser",
+     "Brent Blakley",
+     "Eric Schmalz",
+     "Don McBean",
+     "Keith Jorgenson",
+     "Kim Breckner",
+     "Hugh Gordon",
+     "Brittney Senger",
+     "Darcy Warrington",
+     "Tajinder Grewal",
+     "Michael Weger",
+     "Brad Crassweller",
+     "David Chan",
+     "Megan Patterson",
+     "Kevin Weedmark",
+     "April ChiefCalf",
+     "Everett Hindley",
+     "Todd Goudy",
+     "Jeremy Cockrill",
+     "Meara Conway",
+     "Daryl Harrison",
+     "Terry Jenson",
+     "Travis Keisig",
+     "Matt Love",
+     "Tim McLeod",
+     "Betty Nippi-Albright",
+     "Erika Ritchie",
+     "Alana Ross",
+     "Aleana Young",
+     "Blaine McLeod",
+     "Noor Burki",
+     "Jared Clarke",
+     "Nathaniel Teed",
+     "Vicki Mowat",
+     "Carla Beck",
+     "Lori Carr",
+     "Ken Cheveldayoff",
+     "Jeremy Harrison",
+     "Warren Kaeding",
+     "David Marit",
+     "Scott Moe",
+     "Jim Reiter",
+     "Nicole Sarauer",
+     "Doug Steele",
+     "Trent Wotherspoon",
+     "Colleen Young"
+    ]
+   },
+   "lu": "2026-12-29"
   },
   {
    "id": "d6f877ee-aaf8-f111-bd93-0022483cfec1",
@@ -7548,6 +8317,129 @@
     "deputes": []
    },
    "lu": "2026-11-20"
+  },
+  {
+   "id": "dd00d6d6-88fd-f111-94cd-dd285cd0ac20",
+   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=dd00d6d6-88fd-f111-94cd-dd285cd0ac20",
+   "organisation": "Lung Saskatchewan Inc",
+   "type": "In-House",
+   "statut": "Active",
+   "effetLe": "2026-11-17",
+   "version": "5 of 5",
+   "detail": {
+    "numero": "3602-2767-5",
+    "type": "In-House",
+    "statut": "Active",
+    "publieLe": "2026-12-22",
+    "effetLe": "2026-11-17",
+    "finPrevue": null,
+    "cabinet": null,
+    "activites": [
+     {
+      "description": "Radon education and policy",
+      "sujets": [
+       "Health & Wellness",
+       "Housing"
+      ],
+      "categories": [
+       "Program or Policy"
+      ]
+     },
+     {
+      "description": "Tobacco & Vaping control recommendations",
+      "sujets": [
+       "Finance & Budget",
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Legislative Proposal, Bill or Resolution",
+       "Program or Policy",
+       "Regulation"
+      ]
+     },
+     {
+      "description": "MLA Reception held November 18, 2026 focus on radon awareness and building a healthier Saskatchewan.",
+      "sujets": [
+       "Health & Wellness",
+       "Housing"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Meeting with Honorable Jeremy Cockrill re: radon awareness as well as discussion on guidelines for inhalers as medication delivery device.",
+      "sujets": [
+       "Health & Wellness"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Meeting with Honourable Terry Jenson re: supportive housing, mitigation follow-through, affordability, and reducing inequities in radon protection.",
+      "sujets": [
+       "Housing",
+       "Government Procurement"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     },
+     {
+      "description": "Meeting with Honorable Sean Wilson re: connect person with lived lung cancer experience, practical mitigation and building-sector expertise to SaskBuilds and Procurement priorities.",
+      "sujets": [
+       "Housing",
+       "Government Procurement"
+      ],
+      "categories": [
+       "Directive, Guideline or Decision"
+      ]
+     }
+    ],
+    "institutions": [
+     "Legislative Assembly",
+     "Rural and Remote Health",
+     "SaskBuilds and Procurement",
+     "Mental Health and Addictions",
+     "Social Services",
+     "Finance",
+     "Health",
+     "Saskatchewan Housing Corporation"
+    ],
+    "ministres": [
+     {
+      "nom": "Lori Carr",
+      "institution": "Mental Health and Addictions"
+     },
+     {
+      "nom": "Jeremy Cockrill",
+      "institution": "Health"
+     },
+     {
+      "nom": "Terry Jenson",
+      "institution": "Social Services"
+     },
+     {
+      "nom": "Terry Jenson",
+      "institution": "Saskatchewan Housing Corporation"
+     },
+     {
+      "nom": "Jim Reiter",
+      "institution": "Finance"
+     }
+    ],
+    "deputes": [
+     "Everett Hindley",
+     "Terry Jenson",
+     "Matt Love",
+     "Nathaniel Teed",
+     "Vicki Mowat",
+     "Carla Beck",
+     "Warren Kaeding"
+    ]
+   },
+   "lu": "2026-12-29"
   },
   {
    "id": "998fa98b-7cf9-f111-bcef-6045bd5dbcc1",
@@ -21418,691 +22310,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "9f024504-a398-f111-a3d0-6045bd5ff7c3",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=9f024504-a398-f111-a3d0-6045bd5ff7c3",
-   "organisation": "Canadian Association of Petroleum Producers",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2026-07-31",
-   "version": "87 of 87",
-   "detail": {
-    "numero": "3406-1074-87",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-08-17",
-    "effetLe": "2026-07-31",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "Communicating about Saskatchewan's Growth Plan.",
-      "sujets": [
-       "Economic Development"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about the ‘Help Cut Red Tape’ initiative.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     },
-     {
-      "description": "Communicating about the effect of electricity rates on the competitiveness of the oil and gas sector.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     },
-     {
-      "description": "Communicating about the Manufacturing and Processing Exporter Tax Incentive and the Crown Royalty and Freehold Tax Program for Enhanced Oil Recovery.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Grant or Financial Benefit",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about Truck Weight Classifications and Restrictions, specifically design loads (secondary weight).",
-      "sujets": [
-       "Energy",
-       "Transportation"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about the Waterflood Development Program (WDP) and the High Water Cut Program.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating with the Government of Saskatchewan, the Government of British Columbia and the Government of Alberta about aligning and standardizing pipeline audit processes, in an effort to ensure consistency and safety.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about the Memorandum of Understanding (between Saskatchewan, Alberta and Manitoba) on transportation and economic corridors.",
-      "sujets": [
-       "Economic Development",
-       "Transportation"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about the proposed regulatory framework for public accounts.",
-      "sujets": [
-       "Finance & Budget"
-      ],
-      "categories": [
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about multi-lateral well development.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about Budget 2025-26.",
-      "sujets": [
-       "Energy",
-       "Finance & Budget"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution"
-      ]
-     },
-     {
-      "description": "Communicating, in general, about climate change issues, policies and programs.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about the Conservation Strategy for Boreal Woodland Caribou in Saskatchewan, including woodland caribou range plans and assessments.",
-      "sujets": [
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about air emissions management, including management programs, policies and regulations that govern the oil and natural gas industry (such as those related to flaring, venting and hydrogen sulphide).",
-      "sujets": [
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about air quality management, including management programs, policies and regulations.",
-      "sujets": [
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about closure and liability management (including well abandonment, reclamation and remediation issues), more specifically closure and liability management programs, policies and regulations, such as the Accelerated Site Closure Program.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about CAPP’s position on the federal Clean Electricity Regulations (SOR/2024-263), and Saskatchewan’s response.",
-      "sujets": [
-       "Energy",
-       "Environment",
-       "Inter-governmental Relations"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about CAPP’s position on the proposed federal methane regulations for the upstream oil and gas sector, and Saskatchewan’s response.",
-      "sujets": [
-       "Energy",
-       "Environment",
-       "Inter-governmental Relations"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about CAPP’s position on the proposed federal regulatory sectoral greenhouse gas emissions cap for the oil and gas industry, and Saskatchewan’s response.",
-      "sujets": [
-       "Energy",
-       "Environment",
-       "Inter-governmental Relations"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about Saskatchewan's royalty system, including potential modifications to support horizontal, multi-lateral drilling and potential modifications for new deep well drilling technologies.",
-      "sujets": [
-       "Environment",
-       "Finance & Budget"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about the government’s policy regarding arrears of municipal taxes by oil and gas companies.",
-      "sujets": [
-       "Energy",
-       "Municipal Affairs",
-       "Taxes"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about CAPP’s 2025 policy priorities, in general, including (i) clearing regulatory roadblocks, (ii) streamlining approval processes for major projects, (iii) advancing emission reduction technologies, (iv) securing new capital investments for the oil and gas sector, (v) tariff-proofing our economy, including the oil and gas sector and (vi) strengthening our energy security.",
-      "sujets": [
-       "Economic Development",
-       "Energy",
-       "International Trade"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about the Saskatchewan Technology Fund.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Grant or Financial Benefit"
-      ]
-     },
-     {
-      "description": "Communicating about energy trade between the United States and Canada, including the potential imposition of tariffs and the potential construction of pipelines.",
-      "sujets": [
-       "Energy",
-       "International Trade"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about funding for orphaned upstream oil and gas well and facility sites in general, including federal government funding for orphan and inactive wells.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Grant or Financial Benefit",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about subsurface regulations and directives, including PNG026 (“Gas Migration and Surface Casing Vent Flow Reporting” and PNG013 (“Well Data Submission Requirements”).",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about proposed policies related to seismicity during the oil and gas exploration process, including those related to Seismic Exploration Licenses.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about SaskPower’s electricity transition including its supply plan.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about the development of regional land use plans, including as it relates to surface access by the oil and gas industry.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     },
-     {
-      "description": "Communicating about the treatment of oil and gas lands for assessment purposes.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating , in general, about opportunities and challenges facing the oil and gas sector in Saskatchewan, including market development. The goal of these communications is to increase investment in Saskatchewan.",
-      "sujets": [
-       "Energy",
-       "International Trade"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about administrative levies (formerly known as the well levies), including the formula set out in The Oil and Gas Conservation Regulations, 2017.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about lands and mineral tenure management, including management policies, programs and regulations, such as the Mineral Exploration Guidelines and the Seismic Exploration Program Guidelines.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about regulations under The Oil and Gas Conservation Act and The Crown Minerals Act, including (i) the Oil and Gas Conservation Regulations, 2012, O-2 Reg 6, (ii) the Oil and Gas Emissions Management Regulations, O-2 Reg 7 and (iii) Oil and Gas Tenure Registry Regulations, C-50.2 Reg 31.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about Enhanced Oil Recovery (\"EOR\"), including applications for EOR projects and guidelines and regulations for EOR projects, such as Guideline PNG042 (\"Measurement Accounting and Reporting Plan\") and Guideline PNG024 (\"Reclassification and Recompletion\").",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about cooperation and collaboration with Indigenous peoples, including as it relates to the First Nation and Métis Consultation Policy Framework Review and Revised Policy.",
-      "sujets": [
-       "Aboriginal Affairs",
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about MRO 60/20 (\"Associated Gas Combustor Standard\") under The Oil and Gas Conservation Act.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     },
-     {
-      "description": "Communicating about sour gas programs, policies and regulations, including Directive PNG036 (\"Venting and Flaring Requirements\") under The Oil and Gas Conservation Act, O-2.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about the The Financial Security and Site Closure Regulations and Directive PNG025 (\"Financial Security Requirements\").",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Order in Council",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about capture, utilization and storage (\"CCUS\") projects and enhanced oil recovery (\"EOR\") projects, including tax and investment incentives for CCUS and EOR projects.",
-      "sujets": [
-       "Energy",
-       "Environment",
-       "Taxes"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about oil and gas incident management and reporting, including Directive PNG014 (\"Incident Reporting Requirements\").",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     },
-     {
-      "description": "Communicating about rate reviews and price changes related to the Saskatchewan Power Corporation (\"SaskPower\"), including the impact of rate reviews and prices changes on the oil and gas sector.",
-      "sujets": [
-       "Energy",
-       "Finance & Budget"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about the Saskatchewan Output-Based Performance Standards (\"OBPS\").",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about The Environmental Management and Protection Act, 2010.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution"
-      ]
-     },
-     {
-      "description": "Communicating about Workers’ Compensation Board (\"WCB\") legislation and policies, including as it relates to regulatory harmonization and efficiency.",
-      "sujets": [
-       "Workplace Safety"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating, in general, about decarbonization pathways, including electrification, and the proposed regulatory sectoral greenhouse gas (\"GHG\") emissions cap for the oil and gas industry.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about the Oil and Gas Processing Investment Incentive (\"OGPII\").",
-      "sujets": [
-       "Energy",
-       "Environment",
-       "Finance & Budget"
-      ],
-      "categories": [
-       "Grant or Financial Benefit",
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about air quality modelling and guidelines, including the Saskatchewan Air Quality Modelling Guideline, 2025.",
-      "sujets": [
-       "Environment"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     },
-     {
-      "description": "Communicating about methane emissions, including (i) the Methane Action Plan, (ii) The Oil and Gas Emission Management Regulations, 2024 and (iii) methane equivalency agreements.",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Program or Policy",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about The Builders’ Lien Amendment Act, 2019, including the exclusion of the oil and gas sector from the Act.",
-      "sujets": [
-       "Justice"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution"
-      ]
-     },
-     {
-      "description": "Communicating about oil and gas incident management and reporting, including programs, policies and regulations, such as the Directive S-01 (\"Saskatchewan Upstream Petroleum Industry Storage Standards\"), Directive PNG033 (\"Phase II Environmental Site Assessment\") and Directive PNG014 (\"Incident Reporting Requirements\").",
-      "sujets": [
-       "Energy",
-       "Environment"
-      ],
-      "categories": [
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about the Access the Integrated Resource Information System (\"IRIS\"), including enhancements to the system that will improve pipeline license applications.",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Communicating about pipelines, including (i) The Pipelines Act, 1998, (ii) The Pipelines Administration and Licensing Regulations (\"PALR\") and (iii) Directive PNG034 (\"Saskatchewan Pipelines Code\").",
-      "sujets": [
-       "Energy"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution",
-       "Regulation"
-      ]
-     },
-     {
-      "description": "Communicating about the Saskatchewan Activity Restriction Guidelines for Sensitive Species.",
-      "sujets": [
-       "Environment"
-      ],
-      "categories": [
-       "Directive, Guideline or Decision"
-      ]
-     },
-     {
-      "description": "Communicating about (i) Agricultural Crown Land Leases, (ii) Crown Resource Land Leases, including as it relates to lease rental fees and (iii) Crown land permits and permitting processes.",
-      "sujets": [
-       "Agriculture",
-       "Environment"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy",
-       "Regulation"
-      ]
-     }
-    ],
-    "institutions": [
-     "Labour Relations & Workplace Safety",
-     "Legislative Assembly",
-     "Agriculture",
-     "Executive Council",
-     "Trade and Export Development",
-     "SaskEnergy Incorporated",
-     "Environment",
-     "Energy and Resources",
-     "Government Relations",
-     "Saskatchewan Power Corporation",
-     "Finance",
-     "Saskatchewan Worker's Compensation Board",
-     "SaskBuilds and Procurement",
-     "Crown Investments Corporation"
-    ],
-    "ministres": [
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Government Relations"
-     },
-     {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     }
-    ],
-    "deputes": [
-     "Leroy Laliberte",
-     "Darlene Rowden",
-     "Sean Wilson",
-     "Terri Bromm",
-     "Jordan McPhail",
-     "James Thorsteinson",
-     "Barret Kropf",
-     "Racquel Hilbert",
-     "Chris Beaudry",
-     "Kim Gartner",
-     "Jamie Martens",
-     "Kevin Kasun",
-     "Jacqueline Roy",
-     "Bhajan Brar",
-     "Joan Pratchler",
-     "Sally Housser",
-     "Brent Blakley",
-     "Eric Schmalz",
-     "Don McBean",
-     "Keith Jorgenson",
-     "Kim Breckner",
-     "Hugh Gordon",
-     "Brittney Senger",
-     "Darcy Warrington",
-     "Tajinder Grewal",
-     "Michael Weger",
-     "Brad Crassweller",
-     "David Chan",
-     "Megan Patterson",
-     "Kevin Weedmark",
-     "April ChiefCalf",
-     "Everett Hindley",
-     "Todd Goudy",
-     "Jeremy Cockrill",
-     "Meara Conway",
-     "Daryl Harrison",
-     "Terry Jenson",
-     "Travis Keisig",
-     "Matt Love",
-     "Tim McLeod",
-     "Betty Nippi-Albright",
-     "Erika Ritchie",
-     "Alana Ross",
-     "Aleana Young",
-     "Blaine McLeod",
-     "Noor Burki",
-     "Jared Clarke",
-     "Nathaniel Teed",
-     "Vicki Mowat",
-     "Carla Beck",
-     "Lori Carr",
-     "Ken Cheveldayoff",
-     "Jeremy Harrison",
-     "Warren Kaeding",
-     "David Marit",
-     "Scott Moe",
-     "Jim Reiter",
-     "Nicole Sarauer",
-     "Doug Steele",
-     "Trent Wotherspoon",
-     "Colleen Young"
-    ]
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "e08b7820-6f8b-f111-9e98-91b12d3b4123",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=e08b7820-6f8b-f111-9e98-91b12d3b4123",
    "organisation": "Draganfly Inc.",
@@ -22835,130 +23042,6 @@
      }
     ],
     "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
-   "id": "ee9f6bd9-4185-f111-9b48-000d3a84cd84",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=ee9f6bd9-4185-f111-9b48-000d3a84cd84",
-   "organisation": "Vietnamese Community of Saskatchewan Integration Centre",
-   "type": "Consultant",
-   "statut": "Active",
-   "effetLe": "2026-07-21",
-   "version": "3 of 3",
-   "detail": {
-    "numero": "1013-3405-3",
-    "type": "Consultant",
-    "statut": "Active",
-    "publieLe": "2026-07-21",
-    "effetLe": "2026-07-21",
-    "finPrevue": "2027-03-23",
-    "cabinet": "GSD Strategies",
-    "activites": [
-     {
-      "description": "GSD is supporting VCSIC in the development of the CCNP Immigration Pilot project.",
-      "sujets": [
-       "Economic Development",
-       "Employment & Training"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     }
-    ],
-    "institutions": [
-     "Tourism Saskatchewan",
-     "Apprenticeship and Trade Certification Commission",
-     "Government Relations",
-     "Parks, Culture and Sport",
-     "Agriculture",
-     "Trade and Export Development",
-     "Immigration and Career Training",
-     "Energy and Resources",
-     "Environment",
-     "Legislative Assembly",
-     "Rural and Remote Health",
-     "SaskBuilds and Procurement",
-     "Executive Council",
-     "Health",
-     "Highways"
-    ],
-    "ministres": [
-     {
-      "nom": "Lori Carr",
-      "institution": "Rural and Remote Health"
-     },
-     {
-      "nom": "Jeremy Cockrill",
-      "institution": "Health"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Alana Ross",
-      "institution": "Parks, Culture and Sport"
-     },
-     {
-      "nom": "Alana Ross",
-      "institution": "Tourism Saskatchewan"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Government Relations"
-     },
-     {
-      "nom": "Scott Moe",
-      "institution": "Executive Council"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Apprenticeship and Trade Certification Commission"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     },
-     {
-      "nom": "Kim Gartner",
-      "institution": "Highways"
-     },
-     {
-      "nom": "Sean Wilson",
-      "institution": "SaskBuilds and Procurement"
-     },
-     {
-      "nom": "Eric Schmalz",
-      "institution": "Immigration and Career Training"
-     },
-     {
-      "nom": "Dave Marit",
-      "institution": "Agriculture"
-     }
-    ],
-    "deputes": [
-     "Darlene Rowden",
-     "Sean Wilson",
-     "Chris Beaudry",
-     "Kim Gartner",
-     "Sally Housser",
-     "Eric Schmalz",
-     "Brittney Senger",
-     "Jeremy Cockrill",
-     "Alana Ross",
-     "Aleana Young",
-     "Lori Carr",
-     "Warren Kaeding",
-     "David Marit",
-     "Scott Moe",
-     "Nicole Sarauer",
-     "Trent Wotherspoon"
-    ]
    },
    "lu": "2026-10-06"
   },
@@ -27184,87 +27267,6 @@
    "lu": "2026-10-06"
   },
   {
-   "id": "1b95990c-3260-f111-a8ca-f54feb1548fe",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=1b95990c-3260-f111-a8ca-f54feb1548fe",
-   "organisation": "Lung Saskatchewan Inc",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2026-06-04",
-   "version": "4 of 4",
-   "detail": {
-    "numero": "3602-2767-4",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-06-05",
-    "effetLe": "2026-06-04",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "Radon education and policy",
-      "sujets": [
-       "Health & Wellness",
-       "Housing"
-      ],
-      "categories": [
-       "Program or Policy"
-      ]
-     },
-     {
-      "description": "Tobacco & Vaping control recommendations",
-      "sujets": [
-       "Finance & Budget",
-       "Health & Wellness"
-      ],
-      "categories": [
-       "Legislative Proposal, Bill or Resolution",
-       "Program or Policy",
-       "Regulation"
-      ]
-     }
-    ],
-    "institutions": [
-     "Mental Health and Addictions",
-     "Social Services",
-     "Finance",
-     "Health",
-     "Saskatchewan Housing Corporation"
-    ],
-    "ministres": [
-     {
-      "nom": "Lori Carr",
-      "institution": "Mental Health and Addictions"
-     },
-     {
-      "nom": "Jeremy Cockrill",
-      "institution": "Health"
-     },
-     {
-      "nom": "Terry Jenson",
-      "institution": "Social Services"
-     },
-     {
-      "nom": "Terry Jenson",
-      "institution": "Saskatchewan Housing Corporation"
-     },
-     {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     }
-    ],
-    "deputes": [
-     "Everett Hindley",
-     "Terry Jenson",
-     "Matt Love",
-     "Nathaniel Teed",
-     "Vicki Mowat",
-     "Carla Beck",
-     "Warren Kaeding"
-    ]
-   },
-   "lu": "2026-10-06"
-  },
-  {
    "id": "0173f888-3260-f111-b669-b901d239aa4a",
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=0173f888-3260-f111-b669-b901d239aa4a",
    "organisation": "Molson Canada 2005",
@@ -27500,7 +27502,7 @@
    "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=08c697aa-76e7-f111-a55c-a09bc8562d3a",
    "organisation": "DEEP Earth Energy Production Corp.",
    "type": "Consultant",
-   "statut": "Active",
+   "statut": "Active Non-Compliant",
    "effetLe": "2026-05-27",
    "version": "3 of 3",
    "detail": {
@@ -27706,85 +27708,6 @@
      {
       "nom": "Mike Weger",
       "institution": "Community Safety"
-     }
-    ],
-    "deputes": []
-   },
-   "lu": "2026-10-06"
-  },
-  {
-   "id": "33170505-4b60-f111-a8ca-94bc9fb47d41",
-   "url": "https://www.sasklobbyistregistry.ca/search-the-registry/registration-details/?id=33170505-4b60-f111-a8ca-94bc9fb47d41",
-   "organisation": "Caltrax Inc.",
-   "type": "In-House",
-   "statut": "Active",
-   "effetLe": "2026-05-18",
-   "version": "1 of 1",
-   "detail": {
-    "numero": "5003-3439-1",
-    "type": "In-House",
-    "statut": "Active",
-    "publieLe": "2026-06-10",
-    "effetLe": "2026-05-18",
-    "finPrevue": null,
-    "cabinet": null,
-    "activites": [
-     {
-      "description": "Discussions regarding the corporation's expansion plans.",
-      "sujets": [
-       "Economic Development",
-       "Employment & Training",
-       "Infrastructure",
-       "Land Use",
-       "Regional Development",
-       "Small Business",
-       "Taxes",
-       "Transportation"
-      ],
-      "categories": [
-       "Contract",
-       "Directive, Guideline or Decision",
-       "Grant or Financial Benefit"
-      ]
-     }
-    ],
-    "institutions": [
-     "Environment",
-     "Innovation",
-     "SaskBuilds and Procurement",
-     "Trade and Export Development",
-     "Crown Investments Corporation",
-     "Energy and Resources",
-     "Finance"
-    ],
-    "ministres": [
-     {
-      "nom": "Jeremy Harrison",
-      "institution": "Crown Investments Corporation"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Trade and Export Development"
-     },
-     {
-      "nom": "Warren Kaeding",
-      "institution": "Innovation"
-     },
-     {
-      "nom": "Jim Reiter",
-      "institution": "Finance"
-     },
-     {
-      "nom": "Chris Beaudry",
-      "institution": "Energy and Resources"
-     },
-     {
-      "nom": "Darlene Rowden",
-      "institution": "Environment"
-     },
-     {
-      "nom": "Sean Wilson",
-      "institution": "SaskBuilds and Procurement"
      }
     ],
     "deputes": []
