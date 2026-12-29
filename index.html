@@ -116,7 +116,7 @@
 <!-- Le design de DossierNBrunswick (28 déc. 2026), polices Barlow servies par le site. -->
 <link rel="stylesheet" href="/commun/sk.css">
 </head>
-<body data-page="apercu" data-donnees="newsItems,motions,petitions,apercuBills,deputesRaw,stats">
+<body data-page="apercu" data-donnees="newsItems,motions,petitions,apercuBills,plusActifs,deputesRaw,stats">
 
 <!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
      données par renderTicker() (appelé une fois les datasets chargés). -->
@@ -253,25 +253,22 @@ function goToFederal(evt){
       <div class="status" data-i18n="cal.status">The Assembly has been sitting since October 27, 2026 · third session of the 30th Legislature</div>
     </div>
 
-        <div class="nb-signales" id="band-challenged">
-    <div class="section-head" id="sec-challenged">
+        <div class="nb-signales" id="band-actifs">
+    <div class="section-head" id="sec-actifs">
       <div>
-        <h2 id="challengedTitle">Bills challenged by citizens</h2>
-        <div class="sub" id="challengedSub"></div>
+        <h2 data-i18n="h.actifs">Most active bills</h2>
+        <div class="sub" data-i18n="actifs.sub">Ranked by the number of days with a step or a recorded vote in the official minutes; ties go to the most recent.</div>
       </div>
-      <a class="ch-more" id="chMoreBtn" role="button" tabindex="0" onclick="showMoreChallenged()" data-i18n="ch.more" style="display:none;">See more →</a>
+      <a class="ch-more" id="chMoreBtn" role="button" tabindex="0" onclick="voirPlusActifs()" data-i18n="ch.more" style="display:none;">See more →</a>
     </div>
-    <p class="nb-avis-petition"><span data-i18n="ch.papier"><b>✍️ In Saskatchewan, a petition is still signed in ink.</b> No online petitions: every signature must be original, written on the petition itself, with no photocopies, faxes or electronic versions. And a petition only reaches the House if an MLA agrees to present it. Quebec’s <a href="https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html" target="_blank" rel="noopener">National Assembly</a> has accepted online petitions since 2009, the <a href="https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-e.html" target="_blank" rel="noopener">House of Commons</a> since 2015. <a href="https://www.legassembly.sk.ca/media/xq4ddcwt/practical-guide-to-petitions-october-2024-v10.pdf" target="_blank" rel="noopener">The official rules ↗</a></span></p>
-    <div id="challengedList"></div>
-    <p class="nb-agir"><span data-i18n="signales.agir">To act officially:</span> <a href="/ministres" data-i18n="signales.depute">write to your MLA</a></p>
+    <div id="actifsList" class="ch-grid"></div>
     </div>
-
 
         <div class="nb-recents">
     <div class="nb-recents-projets">
     <div class="section-head" id="sec-projets-recents">
       <div>
-        <h2 data-i18n="h.billsrecent">Recently active bills</h2>
+        <h2 data-i18n="h.billsrecent">Also active recently</h2>
       </div>
       <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">See all →</a>
     </div>
@@ -279,11 +276,11 @@ function goToFederal(evt){
     <div id="body-projets-recents">
     <div id="apercuBills"></div>
     <div class="prerendu" data-prerendu="apercuBills">
-      <ul aria-label="Recently active bills">
+      <ul aria-label="Also active recently">
         <li><span class="sur-titre-officiel"><b>Bill 641</b> — The Power Corporation (Protection from Data Centre Rate Increases) Amendment Act</span> <span class="enbref-tag">In short · </span>Data centres would have to pay SaskPower's top industrial rate and repay infrastructure costs, with some exceptions. <span class="pr-meta">· Déposé le 2026-12-10</span></li>
-        <li><span class="sur-titre-officiel"><b>Bill 62</b> — The Statute Law Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Several laws would get wording fixes and updated references, including neutral language and clearer rules for snowmobilers crossing a road. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
-        <li><span class="sur-titre-officiel"><b>Bill 65</b> — The Protection From Human Trafficking Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Hotels and ride-hailing drivers would have to report trafficking victims and keep a guest registry, facing fines up to $25,000. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
         <li><span class="sur-titre-officiel"><b>Bill 66</b> — The Pooled Registered Pension Plans (Saskatchewan) Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Pooled registered pension plans would allow variable payments for life and clarify their split after a marriage breakdown or support order. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
+        <li><span class="sur-titre-officiel"><b>Bill 68</b> — The Enforcement of Maintenance Orders Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Parents behind on support payments could face annual fees and TFSAs would be added to the plans that can be seized. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
+        <li><span class="sur-titre-officiel"><b>Bill 69</b> — The Legal Profession Amendment Act, 2026</span> <span class="enbref-tag">In short · </span>Lawyers whose health would threaten public safety could be required to undergo a medical exam or face conditions on their licence. <span class="pr-meta">· Sanctionné le 2026-12-09</span></li>
       </ul>
       <p class="pr-note">Official source: <a href="https://www.legassembly.sk.ca/" rel="noopener">legassembly.sk.ca</a>.</p>
     </div>

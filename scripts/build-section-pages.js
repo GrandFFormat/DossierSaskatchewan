@@ -15,7 +15,7 @@
 //
 // Usage : node scripts/build-section-pages.js   (appelé par scripts/refresh.js)
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { nouvellesLois } from './build-nouvelles-lois.js';
 const slugMinistre = (nom) => String(nom).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -107,7 +107,9 @@ function extraireDonnees() {
   //                dernière activité décroissante, comme le faisait bills.slice(0, 4).
   //   billsTitres  ce que la carte d'un vote prend dans un projet de loi : le titre dans les
   //                deux langues et le parrain. 143 projets complets pour ça, c'était 113 ko.
+  const plusActifs = projetsPlusActifs(valeurs.bills);
   const derives = {
+    plusActifs,
     // motions : les 40 dernières motions mises aux voix, pour « Latest motions » de l'accueil
     // (Martin, 20 nov. 2026, copié de DossierOntario et DQ). Texte du registre des votes, tel quel
     // (anglais), et le résultat que l'Assemblée publie (result : adopte / rejete).
@@ -155,7 +157,8 @@ function extraireDonnees() {
           .map((b) => ({ id: b.id, num: b.num, title: b.title, titleEn: b.titleEn, resume: b.resumeExecutif, resumeEn: b.resumeExecutifEn })),
       };
     })(),
-    apercuBills: valeurs.bills.slice(0, 4),
+    // Les trois premiers « plus actifs », montrés juste au-dessus, ne sont pas répétés.
+    apercuBills: horsActifs(valeurs.bills, plusActifs).slice(0, 4),
     billsTitres: valeurs.bills.map((b) => ({ id: b.id, title: b.title, titleEn: b.titleEn, sponsor: b.sponsor })),
     // billsParrains : le parrain de chaque projet et son rôle, pour « PL parrainés » de la page
     // Ministres (qui affichait 0 partout depuis le découpage : elle ne chargeait aucun projet). Le
@@ -169,21 +172,6 @@ function extraireDonnees() {
       } catch { /* sans données brutes : pas de rôle, et les homonymes ne reçoivent rien */ }
       return valeurs.bills.filter((b) => b.sponsor).map((b) => ({ id: b.id, sponsor: b.sponsor, role: roles.get(b.id) || null }));
     })(),
-    // challengeBills : de quoi NOMMER un projet challengé sans charger les 143 complets.
-    // flag_counts() ne renvoie que des bill_id, et l'accueil n'a que ses 4 projets récents —
-    // la carte a besoin du numéro, des deux titres, du statut, de l'étape, et de lastActivity
-    // (loiVivante() en dépend pour savoir si le projet se challenge encore).
-    // ⚠️ Volontairement ABSENT de `donnees` : commun/dq.js ne va le chercher que si l'agrégat
-    // renvoie un projet dont la page n'a pas le titre. Une page où rien n'est challengé ne
-    // paie rien.
-    challengeBills: valeurs.bills.map((b) => ({
-      id: b.id, num: b.num, title: b.title, titleEn: b.titleEn,
-      status: b.status, step: b.step, lastActivity: b.lastActivity,
-      // « En bref » : cette liste allégée nourrit la bande des plus consultés. Sans ce champ,
-      // la bande montrerait le titre officiel pendant que les cartes montrent la phrase. Le
-      // booléen dit laquelle des deux langues porte le titre officiel français.
-      enBref: b.enBref ?? null, titreFrOfficiel: b.titreFrOfficiel ?? false,
-    })),
   };
   for (const [nom, valeur] of Object.entries(derives)) {
     const contenu = JSON.stringify(valeur);
@@ -193,6 +181,33 @@ function extraireDonnees() {
   }
   return { tailles, valeurs, reecrits };
 }
+
+// Les neuf projets les plus actifs (28 déc. 2026, à la place des projets challengés) : jours
+// distincts où un procès-verbal consigne une étape ou un vote nominatif. À égalité, le plus récent.
+// Les numéros de projet ne se répètent pas d'une session à l'autre dans une même législature.
+function projetsPlusActifs(bills) {
+  const jours = new Map();
+  const racine = 'data/proces-verbaux';
+  for (const session of readdirSync(racine)) {
+    for (const f of readdirSync(`${racine}/${session}`)) {
+      if (!f.endsWith('.json')) continue;
+      const pv = JSON.parse(readFileSync(`${racine}/${session}/${f}`, 'utf8'));
+      for (const e of [...(pv.evenements ?? []), ...(pv.divisions ?? [])]) {
+        if (e.bill == null) continue;
+        if (!jours.has(e.bill)) jours.set(e.bill, new Set());
+        jours.get(e.bill).add(pv.date);
+      }
+    }
+  }
+  return bills
+    .map((b) => ({ id: b.id, num: b.num, title: b.title, titleEn: b.titleEn, status: b.status, step: b.step,
+      lastActivity: b.lastActivity, enBref: b.enBref ?? null, titreFrOfficiel: b.titreFrOfficiel ?? false,
+      jours: jours.get(b.num)?.size ?? 0 }))
+    .filter((b) => b.jours > 0)
+    .sort((a, b) => b.jours - a.jours || String(b.lastActivity).localeCompare(String(a.lastActivity)) || a.num - b.num)
+    .slice(0, 9);
+}
+const horsActifs = (bills, actifs) => { const vus = new Set(actifs.slice(0, 3).map((b) => b.id)); return bills.filter((b) => !vus.has(b.id)); };
 
 // ---------------------------------------------------------------- les pages
 //
@@ -215,7 +230,7 @@ function extraireDonnees() {
 const PAGES = [
   {
     fichier: 'index.html', vue: 'apercu', onglet: 'apercu', url: '/',
-    donnees: ['newsItems', 'motions', 'petitions', 'apercuBills', 'deputesRaw', 'stats'],
+    donnees: ['newsItems', 'motions', 'petitions', 'apercuBills', 'plusActifs', 'deputesRaw', 'stats'],
     title: 'The Legislative Assembly in plain language — DossierSaskatchewan',
     desc: "Follow Saskatchewan's Legislative Assembly in plain language: bills summarized, each MLA's recorded votes, ministers, and where every number comes from.",
     frequence: 'daily', priorite: '1.0',
@@ -408,7 +423,7 @@ function prerendus(valeurs) {
   const pluriel = (n, un, plusieurs) => `${n} ${n === 1 ? un : plusieurs}`;
   return {
     nouvellesLois: nouvellesLois(valeurs.bills),
-    apercuBills: bloc('apercuBills', 'Recently active bills', bills.slice(0, 4).map(projet),
+    apercuBills: bloc('apercuBills', 'Also active recently', horsActifs(bills, projetsPlusActifs(bills)).slice(0, 4).map(projet),
       `Official source: ${ASSEMBLEE}.`),
     // « Latest motions » remplace « What's new » à l'accueil (20 nov. 2026) : la même liste, écrite dans le HTML.
     motionsList: bloc('motions', 'Latest motions at the Legislative Assembly',

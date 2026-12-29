@@ -17,7 +17,7 @@
 // Ce sont des `let`, pas des `const` : ils sont vides jusqu'à l'arrivée des fichiers. Toute
 // fonction de rendu tourne APRÈS chargerDonnees(), et celles dont la vue n'est pas sur la page
 // sortent immédiatement (voir les gardes en tête de chacune).
-let motions = [];
+let motions = [], plusActifs = [];
 let ministers = [], bills = [], votes = [], presences = {}, historiqueLeg = {}, deputesRaw = [],
     deputeEmails = {}, newsItems = [], petitions = [], promises = [], stats = null, journal = [], lobbyistes = null, lobbyProjets = null;
 
@@ -42,6 +42,7 @@ const _remplir = {
   deputeEmails: (v) => { deputeEmails = v; },
   newsItems: (v) => { newsItems = v; },
   motions: (v) => { motions = v; },
+  plusActifs: (v) => { plusActifs = v; },
   petitions: (v) => { petitions = v; },
   promises: (v) => { promises = v; },
   stats: (v) => { stats = v; },
@@ -190,8 +191,6 @@ const translations = {
     'commandite.sur':"Commandite",
     'apercu.source':"Source officielle : <a href=\"https://www.legassembly.sk.ca/\" target=\"_blank\" rel=\"noopener\">legassembly.sk.ca</a>",
     'apercu.voirtout':"Voir tout →",
-    'signales.depute':"écrire à votre député·e",
-    'signales.agir':"Pour agir officiellement :",
     'hero.cta2n':"Les député·e·s",
     'footer.coffee':"Offre-moi un café",
     'fil.nouvelleslois':"Nouvelles lois",'nav.nouvelleslois':"Loi +",'sujet.nouvelleslois':"Les nouvelles lois de la Saskatchewan",'nlhero.l1':"Ce qui a changé,",'nlhero.l2':"mois par mois.",'nlhero.sub':"<b>Chaque loi de la Saskatchewan sanctionnée depuis janvier 2026, en quelques phrases.</b> Une loi sanctionnée n’est pas toujours en vigueur : chaque boîte dit ce qui s’applique déjà et ce qui reste à venir.",
@@ -208,7 +207,9 @@ const translations = {
     'hero.cta1':"Explorer les projets", 'hero.cta2':"Voir les votes", 'hero.indice':"Votes nominatifs par mois",
     'sanct.h':"Récolte récente · lois sanctionnées", 'sanct.source':"Source : legassembly.sk.ca · Site citoyen non officiel",
     'h.composition':"Composition — 61 sièges",
-    'h.billsrecent':"Projets de loi récemment actifs",
+    'h.billsrecent':"Aussi actifs récemment",
+    'h.actifs':"Projets de loi les plus actifs",
+    'actifs.sub':"Classés selon le nombre de jours où les procès-verbaux officiels consignent une étape ou un vote nominatif ; à égalité, le plus récent d’abord.",
     'h.ministres':"Ministres et député·e·s",
     'h.projets':"Projets de loi",
     'h.votes':"Registre des votes",
@@ -224,10 +225,6 @@ const translations = {
     'h.apropos':"D'où viennent ces données, et comment aller plus loin",
     'ph.searchMinistres':"Nom, circonscription, région ou ministère…",
     'ph.searchBills':"Numéro, titre ou mot-clé…",
-    // Voir la note du côté anglais : la bande « C'est quoi, challenger ? » change de deuxième
-    // ligne pendant la dissolution. Le français a besoin de SA clé, sinon applyLanguage
-    // retombe sur le texte écrit dans le HTML — celui qui promet une pétition.
-    'chexp.p2.dissous':"<b>Un compte (courriel) est requis</b> — une demande par personne, aucune demande anonyme. L'Assemblée est dissoute : ces projets sont morts au feuilleton. Les demandes restent enregistrées et comptées — elles diront, à la rentrée du 17 novembre, ce que les gens voulaient voir expliqué.",
     'filter.statuts':"Statuts", 'filter.etapes':"Étapes",
     'ph.searchDeputes':"Nom, circonscription ou région…",
     'ph.searchVotes':"Mot-clé : sujet, numéro de projet de loi…",
@@ -258,7 +255,6 @@ const translations = {
     'promo.diss':"Les projets de loi de la 43e législature sont morts à la dissolution du 27 août : le suivi reprendra avec les premiers projets de loi de la nouvelle législature, convoquée le 17 novembre 2026.",
     'promo.compte.h':"Votre compte",
     'promo.mesdossiers':"Mon dossier →",
-    'ch.papier':"<b>✍️ En Saskatchewan, une pétition se signe encore à l’encre.</b> Pas de pétition en ligne : chaque signature doit être originale, écrite sur la pétition même, sans photocopie, télécopie ni version électronique. Et la pétition n’arrive en Chambre que si une ou un député accepte de la présenter. L’<a href=\"https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html\" target=\"_blank\" rel=\"noopener\">Assemblée nationale du Québec</a> accepte les pétitions en ligne depuis 2009, la <a href=\"https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-f.html\" target=\"_blank\" rel=\"noopener\">Chambre des communes</a> depuis 2015. <a href=\"https://www.legassembly.sk.ca/media/xq4ddcwt/practical-guide-to-petitions-october-2024-v10.pdf\" target=\"_blank\" rel=\"noopener\">Les règles officielles ↗</a>",
     'pet.sub':"Pas de pétition électronique en Saskatchewan : elles se signent sur papier et un·e député·e les dépose en Chambre",
     'mission.eyebrow':"Notre mission",
     'mission.st1':"Le site officiel de l'Assemblée est la source la plus fiable qui existe. Celui-ci la rend juste",
@@ -352,9 +348,6 @@ const translations = {
     'projhero.sub':"Chaque projet résumé en langage courant, avec son étape réelle dans le processus. <b>Le texte intégral reste toujours à un clic sur legassembly.sk.ca.</b>",
     'legend.label':"Le chemin d'un projet de loi :",
     'legend.link':"C'est quoi ces étapes ? → Lexique",
-    'chexp.h':"✋ C'est quoi, « challenger » ?",
-    'chexp.p1':"Un clic sur « Demander une explication » = une demande citoyenne pour que le parrain du projet l'explique en langage clair, et pour qu'on le garde à l'œil ensemble.",
-    'chexp.p2':"<b>Un compte (courriel) est requis</b> — une demande par personne, aucune demande anonyme. Le total de chaque projet est public : il montre quels projets les gens veulent voir expliqués.",
     'sujet.votes':"Votes nominatifs à l'Assemblée législative",
     'votehero.l1':"Qui a voté",
     'votehero.l2':"pour, contre, absent.",
@@ -488,8 +481,6 @@ const translations = {
     'commandite.sur':"Sponsorship",
     'apercu.source':"Official source: <a href=\"https://www.legassembly.sk.ca/\" target=\"_blank\" rel=\"noopener\">legassembly.sk.ca</a>",
     'apercu.voirtout':"See all →",
-    'signales.depute':"write to your MLA",
-    'signales.agir':"To act officially:",
     'hero.cta2n':"The members",
     'fil.nouvelleslois':"New laws",'nav.nouvelleslois':"Law +",'sujet.nouvelleslois':"Saskatchewan's new laws",'nlhero.l1':"What changed,",'nlhero.l2':"month by month.",'nlhero.sub':"<b>Every Saskatchewan law given Royal Assent since January 2026, in a few sentences.</b> A law that has received Royal Assent is not always in force: each box says what already applies and what is still to come.",
     'nav.close':"Close",'nav.villes':"Cities",'nav.apercu':"Overview",'nav.ministres':"Ministers",'nav.projets':"Bills",
@@ -498,7 +489,9 @@ const translations = {
     'nav.lexique':"Glossary",'nav.rtv':"Represent your city",'nav.personnes':"Who's involved",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
     'stat.ministres':"Ministers",'stat.projets':"Bills",'stat.votes':"Votes recorded",
     'h.composition':"Composition — 61 seats",
-    'h.billsrecent':"Recently active bills",
+    'h.billsrecent':"Also active recently",
+    'h.actifs':"Most active bills",
+    'actifs.sub':"Ranked by the number of days with a step or a recorded vote in the official minutes; ties go to the most recent.",
     'h.ministres':"Ministers and MLAs",
     'h.ministres2':"The ministers",
     'min.merged.sub':"The Cabinet, then all 61 MLAs from every party — one search box for both",
@@ -541,12 +534,6 @@ const translations = {
     'lexhero.sub':"“Royal assent”, “clause-by-clause study”, “closure”… Parliament has its own vocabulary. Here, every term is explained like you'd explain it to a friend.",
     'legend.label':"A bill's path:",
     'legend.link':"What are these stages? → Glossary",
-    'chexp.h':"✋ What is “challenging”?",
-    'chexp.p1':"One click on “Ask for an explanation” = a citizen request for the bill's sponsor to explain it in plain language, and for us to keep an eye on it together.",
-    'chexp.p2':"An account (email) is required — one request per person, no anonymous requests. Each bill's total is public: it shows which bills people want explained.",
-    // Pendant la dissolution : même geste, promesse différente. Aucune Assemblée ne peut
-    // recevoir une pétition avant la rentrée — on dit donc ce qui arrive vraiment aux demandes.
-    'chexp.p2.dissous':"<b>An account (email) is required</b> — one request per person, no anonymous requests. The Assembly is dissolved: these bills died on the order paper. Requests are still recorded and counted — when it returns on 17 November, they will show what people wanted explained.",
     'lire.h':"How to read a vote",
     'lire.1.h':"Recorded division",
     'lire.1.p':"Each MLA's name is recorded in the Votes and Proceedings, the Assembly's official minutes. It's the only kind of vote that can be attributed to a person.",
@@ -665,7 +652,6 @@ const translations = {
     'lobby.link1':"Search the registry ↗",
     'lobby.link2':"Office of the Registrar of Lobbyists ↗",
     // Petitions
-    'ch.papier':"<b>✍️ In Saskatchewan, a petition is still signed in ink.</b> No online petitions: every signature must be original, written on the petition itself, with no photocopies, faxes or electronic versions. And a petition only reaches the House if an MLA agrees to present it. Quebec’s <a href=\"https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html\" target=\"_blank\" rel=\"noopener\">National Assembly</a> has accepted online petitions since 2009, the <a href=\"https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-e.html\" target=\"_blank\" rel=\"noopener\">House of Commons</a> since 2015. <a href=\"https://www.legassembly.sk.ca/media/xq4ddcwt/practical-guide-to-petitions-october-2024-v10.pdf\" target=\"_blank\" rel=\"noopener\">The official rules ↗</a>",
     'pet.sub':"No electronic petitions in Saskatchewan: they are signed on paper and an MLA presents them in the House",
     'pet.info':"Each petition above is reproduced as-is from the National Assembly's official list, with a link to the official page where you can find and sign it. The signature count shown is the one recorded at the last update — for the exact, current count, or to sign, use the \u201cFind and sign on assnat.qc.ca\u201d link on each card.",
     // Where this data comes from
@@ -933,7 +919,6 @@ function applyLanguage(){
   renderStepFilters();
   updateSortToggleLabel();  updateMinistresSortLabel();
   renderAccountBox();
-  renderAdminFlagCounts();
   renderComparateurSelects();
   renderComparateurTable();
   renderBills();
@@ -943,7 +928,7 @@ function applyLanguage(){
   renderApercuPetitions();
   renderNews();
   renderMotions();
-  renderChallenged();
+  renderActifs();
   renderPromises();
   renderJournal();
   renderLobbying();
@@ -1209,19 +1194,6 @@ const libelleSuivreLoi = (suivi, isEn) => suivi
 // comparait la date d'activité à celle de la nouvelle législature, qui n'existe pas ici.)
 const loiVivante = (b) => !ASSEMBLY.dissolved && !['mort', 'rejete', 'retire'].includes(b.status);
 
-// Un projet se « challenge » tant qu'il n'est pas devenu loi.
-//
-// ⚠️ Cette règle passait par loiVivante(), qui est faux pour TOUS les projets pendant la
-// dissolution : le bouton « Demander une explication » avait donc disparu de chaque carte du
-// site, et plus personne ne pouvait challenger quoi que ce soit — alors que c'est le geste
-// central de DossierQuébec, et qu'une campagne électorale est précisément le moment où les
-// gens veulent des explications. On laisse donc challenger les projets morts au feuilleton :
-// la demande est enregistrée, comptée, et elle dira à la rentrée ce que les gens voulaient
-// voir expliqué. Seul un projet SANCTIONNÉ (devenu loi) ne se challenge pas.
-const peutEtreChallenge = (b) => archiveLeg !== null ? false : ASSEMBLY.dissolved
-  ? b.status !== 'sanctionne'
-  : (b.status === 'encours' && loiVivante(b));
-
 /* ---------------- COMPTES (Supabase) ---------------- */
 // Auth par lien magique (courriel) — voir scripts/supabase-schema.sql pour la
 // table `follows` et ses règles de sécurité (chaque compte ne voit que ses
@@ -1268,103 +1240,6 @@ async function loadFollowsFromSupabase(){
     if(row.person_type === 'minister') followed[row.person_key] = true;
     else if(row.person_type === 'depute') followedDeputes[row.person_key] = true;
   }
-}
-
-// Projets de loi pour lesquels CE compte a demandé une explication (bill_flags).
-// La RLS n'autorise chaque personne à voir que ses propres lignes — donc ceci ne
-// révèle rien sur les autres. Alimente l'état « déjà demandé » du bouton par carte.
-let myFlaggedBills = {};
-async function loadMyFlagsFromSupabase(){
-  myFlaggedBills = {};
-  if(!currentUser) return;
-  const { data, error } = await supabaseClient.from('sk_bill_flags')
-    .select('bill_id').eq('user_id', currentUser.id);
-  if(error){ console.error('loadMyFlagsFromSupabase failed:', error); return; }
-  for(const row of (data || [])) myFlaggedBills[row.bill_id] = true;
-}
-
-// Demande une explication sur un projet de loi (bouton par carte, 3 états).
-// Réutilise la table bill_flags : RLS + limite mensuelle inchangées, l'insert
-// reste réservé au rôle authenticated avec auth.uid() = user_id. Un doublon
-// (23505 = déjà demandé) est traité comme un succès.
-async function requestExplanation(billId, btnId){
-  if(!currentUser){ goToAccount(); return; }
-  const isEn = currentLang === 'en';
-  const btn = document.getElementById(btnId);
-  if(btn) btn.disabled = true;
-
-  // 1) Vérifie que la session est ENCORE valide côté serveur (le jeton peut
-  //    avoir expiré même si currentUser est encore en mémoire). C'est la cause
-  //    la plus fréquente du faux message « limite mensuelle ».
-  const { data: fresh, error: authErr } = await supabaseClient.auth.getUser();
-  if(authErr || !fresh || !fresh.user){
-    if(btn) btn.disabled = false;
-    alert(isEn ? 'Your session has expired — please sign in again.' : 'Votre session a expiré — reconnectez-vous.');
-    goToAccount();
-    return;
-  }
-  const uid = fresh.user.id;
-
-  const { error } = await supabaseClient.from('sk_bill_flags').insert({ user_id: uid, bill_id: billId });
-  if(error && error.code !== '23505'){
-    console.error('requestExplanation insert error:', error);
-    if(btn) btn.disabled = false;
-    // 2) Distingue la VRAIE limite (≥10 en 30 jours) des autres erreurs :
-    //    on compte les demandes récentes de la personne (RLS : ne voit que
-    //    les siennes) au lieu de supposer que c'est toujours la limite.
-    let atLimit = false;
-    try{
-      const since = new Date(Date.now() - 30*864e5).toISOString();
-      const { count } = await supabaseClient.from('sk_bill_flags')
-        .select('*', { count: 'exact', head: true }).gte('created_at', since);
-      atLimit = (typeof count === 'number' && count >= 10);
-    }catch(e){}
-    alert(atLimit
-      ? (isEn ? "You've reached your monthly limit (10 requests)." : "Vous avez atteint votre limite mensuelle (10 demandes).")
-      : (isEn ? ("Couldn't record your request. (" + (error.message || error.code || 'unknown') + ")")
-              : ("Impossible d'enregistrer la demande. (" + (error.message || error.code || 'inconnu') + ")")));
-    return;
-  }
-  myFlaggedBills[billId] = true; // succès OU doublon = « challengé »
-  if(btn){
-    // Bouton réactivé (pas disabled) pour permettre de RETIRER le challenge
-    // ensuite. Le libellé indique l'état « challengé + retirer ».
-    btn.textContent = isEn ? '✓ Challenged — remove' : '✓ Challengé — retirer';
-    btn.title = isEn ? 'Click to remove your challenge' : 'Cliquer pour retirer votre challenge';
-    btn.classList.add('on');
-    btn.disabled = false;
-  }
-  challengedCache = null; renderChallenged(); renderApercuBills(); // le compteur a bougé
-}
-
-// Bascule : challenge si pas encore fait, retire si déjà fait.
-async function toggleChallenge(billId, btnId){
-  if(!currentUser){ goToAccount(); return; }
-  return myFlaggedBills[billId] ? removeExplanation(billId, btnId) : requestExplanation(billId, btnId);
-}
-
-// Retire la demande/challenge de la personne sur ce projet de loi.
-async function removeExplanation(billId, btnId){
-  const isEn = currentLang === 'en';
-  const btn = document.getElementById(btnId);
-  if(btn) btn.disabled = true;
-  const { error } = await supabaseClient.from('sk_bill_flags')
-    .delete().eq('user_id', currentUser.id).eq('bill_id', billId);
-  if(error){
-    console.error('removeExplanation delete error:', error);
-    if(btn) btn.disabled = false;
-    alert(isEn ? ("Couldn't remove your challenge. (" + (error.message || error.code || 'unknown') + ")")
-               : ("Impossible de retirer votre challenge. (" + (error.message || error.code || 'inconnu') + ")"));
-    return;
-  }
-  myFlaggedBills[billId] = false;
-  if(btn){
-    btn.textContent = (btn.classList.contains('ch-demand') ? '✋ ' : '') + (isEn ? 'Ask for an explanation' : 'Demander une explication');
-    btn.removeAttribute('title');
-    btn.classList.remove('on');
-    btn.disabled = false;
-  }
-  challengedCache = null; renderChallenged(); renderApercuBills();
 }
 
 async function signInWithMagicLink(email){
@@ -1650,12 +1525,10 @@ async function initAuth(){
     currentUser = session?.user ?? null;
     if(currentUser) await loadFollowsFromSupabase();
     await loadFollowedBills();
-    await loadMyFlagsFromSupabase();
   }catch(e){
     console.error('initAuth failed:', e);
   }finally{
     renderAccountBox();
-    renderAdminFlagCounts();
   }
 
   supabaseClient.auth.onAuthStateChange(async (event, newSession) => {
@@ -1667,12 +1540,10 @@ async function initAuth(){
       currentUser = newSession?.user ?? null;
       if(currentUser) await loadFollowsFromSupabase();
       await loadFollowedBills();
-      await loadMyFlagsFromSupabase();
     }catch(e){
       console.error('onAuthStateChange failed:', e);
     }finally{
       renderAccountBox();
-      renderAdminFlagCounts();
     }
     const kw = document.getElementById('searchMinistres')?.value || '';
     renderMinistres(kw);
@@ -1680,100 +1551,6 @@ async function initAuth(){
     renderBills();
     renderApercuBills();
   });
-}
-
-/* ---------------- DEMANDES D'EXPLICATIONS (bill_flags) ---------------- */
-// Voir scripts/supabase-schema-flags.sql. Contrainte unique côté base de
-// données : un compte ne peut demander qu'une fois par projet de loi. Le
-// numéro entré est toujours vérifié contre les vraies données `bills` avant
-// d'accepter la demande — jamais de projet de loi deviné ou inventé.
-
-// Réservé aux comptes listés dans la table `admins` (voir
-// scripts/supabase-schema-flags.sql) — les vrais chiffres de demandes par
-// projet de loi, rien d'autre que ça. Compté côté navigateur à partir des
-// lignes que la politique de sécurité autorise un·e admin à voir en entier
-// (tout le monde d'autre ne voit que ses propres demandes).
-async function checkIsAdmin(){
-  if(!currentUser) return false;
-  const { data, error } = await supabaseClient.from('admins').select('user_id').eq('user_id', currentUser.id).maybeSingle();
-  if(error){ console.error('checkIsAdmin failed:', error); return false; }
-  return !!data;
-}
-
-// Paliers de pétition (le seuil monte via le bouton admin « Resend »).
-const PETITION_TIERS = [1000, 5000, 25000];
-
-async function renderAdminFlagCounts(){
-  if(!document.getElementById('adminFlagCounts')) return;   // vue absente de cette page
-  const container = document.getElementById('adminFlagCounts');
-  if(!container) return;
-  const isAdmin = await checkIsAdmin();
-  if(!isAdmin){ container.innerHTML = ''; return; }
-  // La page du compte ne charge aucun projet : sans les titres, ce panneau n'affichait que
-  // des « #27053 ». Admins seulement, donc jamais payé par un visiteur ordinaire.
-  await chargerChallenges();
-
-  const { data, error } = await supabaseClient.from('sk_bill_flags').select('bill_id');
-  if(error){ console.error('renderAdminFlagCounts failed:', error); container.innerHTML = ''; return; }
-  // État de campagne (seuil courant + escalade en attente) — table bill_campaign.
-  const { data: campData } = CAMPAGNE_ACTIVE ? await supabaseClient.from('bill_campaign').select('bill_id, threshold, escalation_pending') : { data: [] };
-  const camp = {}; for(const r of (campData || [])) camp[r.bill_id] = r;
-
-  const isEn = currentLang === 'en';
-  const counts = {};
-  for(const row of (data || [])) counts[row.bill_id] = (counts[row.bill_id] || 0) + 1;
-  const entries = Object.entries(counts).sort((a,b) => b[1] - a[1]);
-
-  const rowsHtml = entries.length ? entries.map(([billId, count]) => {
-    const bill = projetChallenge(billId);
-    const title = bill ? (isEn ? (bill.titleEn || bill.title) : bill.title) : `#${billId}`;
-    const c = camp[billId];
-    const threshold = c ? c.threshold : PETITION_TIERS[0];
-    const pending = c && c.escalation_pending;
-    return `<div class="account-row" style="flex-wrap:wrap; gap:8px;">
-      <span style="flex:1 1 180px;">${title}</span>
-      <b>${count} / ${threshold}</b>
-      <button class="account-btn" style="padding:4px 10px; font-size:11px;" onclick="adminResend(${billId})">${pending ? (isEn ? '↑ queued' : '↑ en file') : 'Resend ↑'}</button>
-      <button class="account-btn" style="padding:4px 10px; font-size:11px;" onclick="adminReset(${billId})">Reset</button>
-    </div>`;
-  }).join('') : `<div class="account-note">${isEn ? 'No requests yet.' : 'Aucune demande pour l\'instant.'}</div>`;
-
-  container.innerHTML = `
-    <div class="account-box">
-      <div class="account-note" style="margin-bottom:10px;"><b>${isEn ? 'Explanation requests (admin only)' : "Demandes d'explications (réservé aux admins)"}</b> — ${isEn ? 'Resend raises the petition threshold and queues an escalation email in the next digest; Reset clears the campaign.' : "Resend monte le seuil de pétition et met un courriel d'escalade dans le prochain digest ; Reset remet la campagne à zéro."}</div>
-      ${rowsHtml}
-    </div>
-  `;
-}
-
-// Escalade (bouton admin) : monte le seuil de pétition au palier suivant et pose
-// escalation_pending → le prochain digest aux 2 semaines annonce « le parrain a
-// répondu mais insuffisant, on continue jusqu'à X ». Mutation via la RLS admin.
-// Saskatchewan : la campagne (seuils, escalade par courriel) n'existe pas encore. bill_campaign
-// est la table de DQ : ces deux boutons ne doivent JAMAIS y écrire un projet de la Saskatchewan.
-const CAMPAGNE_ACTIVE = false;
-async function adminResend(billId){
-  if(!CAMPAGNE_ACTIVE){ alert('La campagne (courriels aux paliers) n’existe pas encore sur DossierSaskatchewan.'); return; }
-  const { data } = await supabaseClient.from('bill_campaign').select('threshold').eq('bill_id', billId).maybeSingle();
-  const cur = data ? data.threshold : PETITION_TIERS[0];
-  const next = PETITION_TIERS.find(t => t > cur) ?? cur;
-  if(next === cur && !confirm('Seuil déjà au maximum. Renvoyer quand même un courriel d\'escalade au prochain digest ?')) return;
-  const { error } = await supabaseClient.from('bill_campaign').upsert(
-    { bill_id: billId, threshold: next, escalation_pending: true, updated_at: new Date().toISOString() },
-    { onConflict: 'bill_id' }
-  );
-  if(error){ alert('Erreur : ' + error.message); return; }
-  alert(`Escalade posée (seuil ${cur} → ${next}). Le prochain digest l'annoncera.`);
-  renderAdminFlagCounts();
-}
-
-// Reset (bouton admin) : efface la campagne de ce projet — repart à zéro.
-async function adminReset(billId){
-  if(!CAMPAGNE_ACTIVE){ alert('La campagne n’existe pas encore sur DossierSaskatchewan.'); return; }
-  if(!confirm('Réinitialiser la campagne de ce projet (repart à zéro) ?')) return;
-  const { error } = await supabaseClient.from('bill_campaign').delete().eq('bill_id', billId);
-  if(error){ alert('Erreur : ' + error.message); return; }
-  renderAdminFlagCounts();
 }
 
 /* Promesses électorales — promesse et action côte à côte, sans verdict.
@@ -2862,11 +2639,6 @@ function billCard(b, ctx){
   const noSponsorLabel = isEn ? 'Not specified' : 'Non précisé';
   const party = sponsorParty(b.sponsor);
   const partyBadge = party ? `<span class="depute-party" style="background:${partyColors[party]}; color:${partyText(party)}">${party}</span>` : '';
-  // Badge « 🔥 N demandes » (maquette) quand le projet est challengé — compte
-  // AGRÉGÉ public (challengedCache) ; absent tant que le cache n'est pas chargé
-  // (renderChallenged re-rend les listes une fois le cache arrivé).
-  const chEntry = (challengedCache || []).find(c => Number(c.bill_id) === b.id);
-  const hotBadge = chEntry ? `<span class="hot-badge">🔥 ${Number(chEntry.cnt).toLocaleString(isEn ? 'en-CA' : 'fr-CA')} ${isEn ? (Number(chEntry.cnt) > 1 ? 'requests' : 'request') : (Number(chEntry.cnt) > 1 ? 'demandes' : 'demande')}</span>` : '';
   const isFollowed = !!followedBills[b.id];
   // Le suivi (et les alertes courriel) est caché sur les projets sanctionnés :
   // ils sont finaux, ne changeront plus d'étape, donc rien à suivre. Gardé sur
@@ -2884,42 +2656,6 @@ function billCard(b, ctx){
         ? (isEn ? '🔒 Sign in to follow' : '🔒 Se connecter pour suivre')
         : libelleSuivreLoi(isFollowed, isEn)}</button>
     </div>`;
-  // Bouton « Demander une explication » (remplace l'ancien « Suivre » pour les
-  // projets de loi — le suivi des personnes reste intact ailleurs). 3 états :
-  // déconnecté (mène au compte), à demander, déjà demandé. Voir peutEtreChallenge().
-  const isFlagged = !!myFlaggedBills[b.id];
-  const canFlag = peutEtreChallenge(b);
-  const flagBtnId = 'demand-' + ctx + '-' + b.id;
-  // Pendant la dissolution, on ne promet pas un courriel « si ça devient loi » : ça ne peut
-  // pas arriver avant la rentrée. On dit ce qui se passe vraiment — la demande est comptée.
-  const mailHint = ASSEMBLY.dissolved
-    ? (isEn ? 'Recorded and counted — it waits for the new legislature on 17 November'
-            : 'Enregistrée et comptée — elle attend la rentrée du 17 novembre')
-    // Saskatchewan : pas encore de courriels de campagne (ils passent par l'envoi automatique de
-    // DQ, branché sur ses propres tables). On ne promet que ce qui arrive vraiment.
-    : (isEn ? 'Recorded and counted — the total is public'
-            : 'Enregistrée et comptée — le total est public');
-  let flagRow = '';
-  if(canFlag){
-    let hint, label, onclick = '', title = '';
-    if(!currentUser){
-      hint = isEn ? 'Sign in — one request per person, no anonymous requests' : 'Connexion requise — une demande par personne, aucune demande anonyme';
-      label = isEn ? '🔒 Sign in to challenge' : '🔒 Se connecter pour challenger';
-      onclick = "goToAccount()";
-    } else if(isFlagged){
-      // Déjà challengé → re-cliquer RETIRE le challenge (bascule).
-      hint = mailHint; label = isEn ? '✓ Challenged — remove' : '✓ Challengé — retirer';
-      title = isEn ? 'Click to remove your challenge' : 'Cliquer pour retirer votre challenge';
-      onclick = `toggleChallenge(${b.id}, '${flagBtnId}')`;
-    } else {
-      hint = mailHint; label = isEn ? 'Ask for an explanation' : 'Demander une explication';
-      onclick = `toggleChallenge(${b.id}, '${flagBtnId}')`;
-    }
-    flagRow = `<div class="bill-follow-row">
-      <span class="follow-hint">${hint}</span>
-      <button class="follow-btn ${isFlagged?'on':''}" id="${flagBtnId}"${title?` title="${title}"`:''} onclick="event.stopPropagation(); ${onclick}">${label}</button>
-    </div>`;
-  }
   // Partage du projet : toujours les trois mêmes boutons, 𝕏 / Facebook / copier.
   // Le lien pointe vers /projets-de-loi?pl=NUM, qui ouvre directement CE projet
   // (voir openBillFromQuery).
@@ -2977,7 +2713,6 @@ function billCard(b, ctx){
           })()}
         </div>
         <div class="bill-head-right">
-          ${hotBadge}
           ${aLobby(b) ? `<span class="status-pill lobby-pill" title="${isEn ? 'A registration in the Lobbyist Registry names this law' : 'Une inscription du registre des lobbyistes nomme cette loi'}">Lobbying</span>` : ''}
           ${b.omnibus ? `<span class="status-pill omnibus-pill" title="${isEn ? 'Changes several laws under one title' : 'Modifie plusieurs lois sous un seul titre'}">Omnibus${b.nbLois ? ` · ${b.nbLois} ${isEn ? 'laws' : 'lois'}` : ''}</span>` : ''}
           ${partyBadge}
@@ -3009,7 +2744,6 @@ function billCard(b, ctx){
             <div class="last-event-box">${lastActivityValue}${note ? ` — ${note}` : ''}</div>
             <a class="bill-more" href="${url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${t('btn.viewFull')}</a>
             ${followRow}
-            ${flagRow}
             ${shareRow}
           </div>
         </div>
@@ -3306,11 +3040,11 @@ function renderVotesQuickFilters(correspondRecherche){
   }).join('');
 }
 
-// Filtre rapide des projets (maquette) : Tous / En cours / Adoptés / 🔥 Challengés
+// Filtre rapide des projets (maquette) : Tous / En cours / Adoptés
 let billsQuickFilter = 'tous';
-// Challengés et Omnibus se cumulent avec le statut (Tous / Non adoptés / Adoptés) et entre eux
+// Omnibus et Lobbying se cumulent avec le statut (Tous / Non adoptés / Adoptés) et entre eux
 // (Martin, 25 sept. 2026) : « Adoptés » + « Omnibus » = les omnibus adoptés.
-const BILLS_EXTRAS = ['challenges', 'omnibus', 'lobby'];
+const BILLS_EXTRAS = ['omnibus', 'lobby'];
 // Un projet « avec lobbying » : au moins une inscription du registre nomme sa loi (data/lobby-projets.json).
 const aLobby = (b) => Boolean(lobbyProjets && lobbyProjets.projets && (lobbyProjets.projets[b.id] || []).length);
 const billsExtras = new Set();
@@ -3339,7 +3073,6 @@ function renderBillsQuickFilters(){
     ['tous', isEn ? 'All' : 'Tous'],
     ['encours', legislatureFinie() ? (isEn ? 'Not passed' : 'Non adoptés') : (isEn ? 'Active' : 'En cours')],
     ['adoptes', isEn ? 'Passed' : 'Adoptés'],
-    ['challenges', isEn ? '🔥 Challenged' : '🔥 Challengés'],
     // Omnibus (25 sept. 2026) : un projet qui touche plusieurs lois sous un seul titre.
     ['omnibus', 'Omnibus'],
     // Lobbying (6 oct. 2026) : les projets dont la loi est nommée dans le registre des lobbyistes.
@@ -3357,7 +3090,6 @@ function renderBills(keyword){
   keyword = keyword !== undefined ? keyword : (document.getElementById('searchBills')?.value || '');
   const kw = norm(keyword);
   const isEn = currentLang === 'en';
-  const ch = challengedCache || [];
   // La recherche fouille les résumés, qui ne sont plus dans la page. Dès qu'on cherche vraiment
   // quelque chose, on va les chercher et on refait le rendu une fois arrivés — plutôt que de
   // faire payer 55 ko à tous ceux qui ne cherchent jamais rien. Entre les deux, la recherche
@@ -3377,7 +3109,6 @@ function renderBills(keyword){
     const quickOk = (billsQuickFilter === 'tous'
       || (billsQuickFilter === 'encours' && (legislatureFinie() ? b.status !== 'sanctionne' : b.status === 'encours'))
       || (billsQuickFilter === 'adoptes' && b.status === 'sanctionne'))
-      && (!billsExtras.has('challenges') || ch.some(c => Number(c.bill_id) === b.id))
       && (!billsExtras.has('omnibus') || b.omnibus)
       && (!billsExtras.has('lobby') || aLobby(b));
     const summaryText = [_resumesFr, _resumesEn].map((m) => (m && m[b.id]) || '').join(' ').replace(/<[^>]+>/g, ' ');
@@ -3401,12 +3132,9 @@ function renderBills(keyword){
     if(!db) return -1;
     return billsSortDir === 'desc' ? db.localeCompare(da) : da.localeCompare(db);
   });
-  // La bande jaune « challenger » s'intercale entre le 2e et le 3e projet :
-  // 2 premiers dans #billsList, le reste dans #billsListRest (la bande est
-  // le noeud HTML statique entre les deux).
+  // 2 premiers dans #billsList, le reste dans #billsListRest.
   const el = document.getElementById('billsList');
   const rest = document.getElementById('billsListRest');
-  const banner = document.getElementById('band-challenge-explainer');
   const visibles = list.slice(0, billsShown);
   if(list.length){
     if(!billsAjoutSeulement || !rest){
@@ -3432,18 +3160,9 @@ function renderBills(keyword){
           ? `All ${list.length} shown` : `Les ${list.length} affichés`}</div>`);
       }
     }
-    // La bande explicative suit le bouton : tant qu'on peut challenger, on explique ce que
-    // ça veut dire. Pendant la dissolution, la deuxième ligne change — on ne promet pas une
-    // pétition qu'aucune Assemblée ne peut recevoir avant la rentrée.
-    if(banner){
-      banner.style.display = '';
-      const p2 = banner.querySelector('[data-i18n^="chexp.p2"]');
-      if(p2) p2.setAttribute('data-i18n', ASSEMBLY.dissolved ? 'chexp.p2.dissous' : 'chexp.p2');
-    }
   } else {
     el.innerHTML = `<div class="no-results">${isEn ? 'No bill matches this search.' : 'Aucun projet de loi ne correspond à cette recherche.'}</div>`;
     if(rest) rest.innerHTML = '';
-    if(banner) banner.style.display = 'none'; // pas de bande sur « aucun résultat »
   }
   // (idem : le compteur de l accueil vient de stats.json.)
   // Titre de résultats + note (suivent le filtre actif et la langue)
@@ -3452,7 +3171,6 @@ function renderBills(keyword){
     tous:       isEn ? 'All bills' : 'Tous les projets',
     encours:    legislatureFinie() ? (isEn ? 'Bills that never passed' : 'Projets non adoptés') : (isEn ? 'Active bills' : 'En cours'),
     adoptes:    isEn ? 'Passed bills' : 'Adoptés',
-    challenges: isEn ? 'Challenged bills' : 'Challengés',
     omnibus:    isEn ? 'Omnibus bills — several laws under one title' : 'Projets omnibus — plusieurs lois sous un seul titre',
     lobby:      isEn ? 'Bills named in the Lobbyist Registry' : 'Projets nommés dans le registre des lobbyistes',
   };
@@ -3462,7 +3180,7 @@ function renderBills(keyword){
   // garde son titre complet.
   const extras = BILLS_EXTRAS.filter(k => billsExtras.has(k));
   const titre = extras.length === 1 && billsQuickFilter === 'tous' ? titles[extras[0]]
-    : [billsQuickFilter === 'tous' && extras.length ? null : titles[billsQuickFilter], ...extras.map(k => k === 'omnibus' ? 'Omnibus' : k === 'lobby' ? 'Lobbying' : (isEn ? 'Challenged' : 'Challengés'))].filter(Boolean).join(' · ');
+    : [billsQuickFilter === 'tous' && extras.length ? null : titles[billsQuickFilter], ...extras.map(k => k === 'omnibus' ? 'Omnibus' : 'Lobbying')].filter(Boolean).join(' · ');
   if(titleEl) titleEl.textContent = titre;
   // La note dit ce qui est À L'ÉCRAN sur le total filtré — sinon annoncer « 143 »
   // au-dessus de 10 cartes laisse croire à un bogue d'affichage.
@@ -3529,101 +3247,6 @@ const dateLisible = (iso, isEn) => {
 // 3. La récolte récente : quatre cartes, le numéro, l'état, le titre, et les étapes franchies.
 
 
-// Projets « challengés » : affiche PUBLIQUEMENT les projets de loi ayant atteint
-// le seuil de demandes d'explications, via l'agrégat Supabase flag_counts() qui
-// ne renvoie QUE les totaux (jamais qui a demandé quoi). Robuste : si la fonction
-// SQL n'existe pas encore, l'appel échoue en douceur -> état vide, pas d'erreur.
-// Paliers de « challenge » (montent en continu, le compteur ne se remet jamais à
-// zéro). 500 = apparition + momentum ; 1000 = seuil pétition ; au-dessus =
-// escalade (déclenchée MANUELLEMENT par l'admin — voir le panneau admin).
-// ⚠️ La fonction SQL flag_counts() doit renvoyer les projets >= 500 (le 1er palier).
-const CHALLENGE_TIERS = [500, 1000, 2500, 5000, 25000];
-const CHALLENGE_THRESHOLD = CHALLENGE_TIERS[0];
-const PETITION_THRESHOLD = 1000;
-// Un projet apparaît dans « Projets challengés » dès la PREMIÈRE demande (pas
-// besoin d'attendre 500) — pour montrer l'élan et laisser les gens « piler »
-// dessus directement depuis l'accueil. ⚠️ Nécessite que la fonction SQL
-// flag_counts() renvoie aussi les projets sous 500 : voir
-// scripts/supabase-schema-campaign.sql (having count(*) >= 1).
-const CHALLENGE_DISPLAY_MIN = 1;
-const CHALLENGE_DISPLAY_MAX = 9; // cap total (pagine par 3 via « Voir plus »)
-// Pagination en carrousel : 3 cartes affichées à la fois. « Voir plus »
-// REMPLACE les 3 visibles par les 3 suivantes (slide-in), et reboucle au
-// début une fois au bout. La page courante survit aux re-rendus.
-let challengedPage = 0;
-const nextChallengeTier = cnt => CHALLENGE_TIERS.find(t => cnt < t) ?? null;
-let challengedCache = null;
-
-// flag_counts() ne renvoie que des `bill_id` : il faut des titres pour en faire des cartes.
-// Jusqu'au 24 septembre 2026 cette jointure se faisait sur la variable `bills` de la page —
-// or l'accueil n'en charge que 4 (`apercuBills` remplit la MÊME variable que la liste
-// complète, voir _remplir en haut). Tout projet challengé hors de ces quatre-là disparaissait
-// en silence, et l'accueil affirmait « Personne n'a encore demandé d'explication » : une
-// phrase qu'il n'était pas en mesure de savoir vraie. D'où cette liste maigre (sept champs
-// par projet), qui n'est PAS déclarée dans data-donnees et n'arrive que si l'agrégat renvoie
-// au moins un projet dont la page n'a pas le titre. Une page où rien n'est challengé ne paie
-// rien.
-let _challengeBillsP = null, _challengeParId = new Map();
-function chargerChallengeBills(){
-  if(_challengeBillsP) return _challengeBillsP;
-  _challengeBillsP = fetch('/data/site/challengeBills.json')
-    .then(r => r.ok ? r.json() : null)
-    // Un échec ne doit pas rester collé : on l'oublie pour que la prochaine tentative réessaie.
-    .catch(() => null)
-    .then(d => { if(!d) _challengeBillsP = null; return d; });
-  return _challengeBillsP;
-}
-// Le projet derrière un bill_id : d'abord ce que la page a chargé (la page des projets a les
-// 143 complets, avec parrain et note), sinon la liste maigre.
-const projetChallenge = (billId) =>
-  bills.find(b => b.id === Number(billId)) || _challengeParId.get(Number(billId)) || null;
-
-// Charge le palmarès public : des TOTAUX par projet, jamais d'identités (la RLS de
-// bill_flags protège qui a demandé quoi). Séparée du rendu le 24 septembre 2026 — enfermée
-// dans renderChallenged(), elle ne tournait que sur l'accueil, et la page des projets gardait
-// donc un filtre « 🔥 Challengés » qui ne renvoyait jamais rien et des cartes sans badge.
-async function chargerChallenges(){
-  if(challengedCache !== null) return challengedCache;
-  try{
-    const { data, error } = await supabaseClient.rpc('sk_flag_counts');
-    challengedCache = (!error && Array.isArray(data)) ? data : [];
-  }catch(e){ challengedCache = []; }
-  if(challengedCache.some(c => !bills.some(b => b.id === Number(c.bill_id)))){
-    const maigres = await chargerChallengeBills();
-    if(maigres) _challengeParId = new Map(maigres.map(b => [Number(b.id), b]));
-  }
-  // Le cache vient d'arriver : re-rend les listes de projets pour que les badges
-  // « 🔥 N demandes » apparaissent (billCard les lit) et que le filtre ait de quoi filtrer.
-  renderBills();
-  renderApercuBills();
-  return challengedCache;
-}
-
-// Partage social d'un projet challengé — accès DIRECT en un clic (pas de
-// copier-coller). Message : « X personnes contestent le projet de loi n° N —
-// [titre]. Connectez-vous pour appuyer cette demande : [lien] ». X et « Copier »
-// portent le texte complet ; Facebook n'affiche que l'aperçu du lien (règle FB,
-// pas contournable) — le bouton reste direct quand même.
-function shareChallenge(billId, count, platform, evt){
-  if(evt) evt.stopPropagation();
-  const isEn = currentLang === 'en';
-  const b = projetChallenge(billId);
-  const num = b ? b.num : '';
-  const title = b ? (isEn ? (b.titleEn || b.title) : b.title) : '';
-  const n = Number(count).toLocaleString(isEn ? 'en-CA' : 'fr-CA');
-  const url = 'https://dossiersaskatchewan.ca/' + paramLangue(true);
-  const text = isEn
-    ? `${n} people are challenging Bill no. ${num} — ${title}. Sign in to support this request:`
-    : `${n} personnes contestent le projet de loi n° ${num} — ${title}. Connectez-vous pour appuyer cette demande :`;
-  if(platform === 'x'){
-    window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url), '_blank', 'noopener,width=600,height=520');
-  } else if(platform === 'fb'){
-    window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url), '_blank', 'noopener,width=600,height=520');
-  } else { // copier
-    copierLien(text + ' ' + url, evt, isEn);
-  }
-}
-
 // Copie dans le presse-papiers, avec accusé de réception SUR le bouton cliqué :
 // son libellé devient ✓ pendant une seconde et demie.
 //
@@ -3661,7 +3284,7 @@ function copierLien(texte, evt, isEn){
 function shareBill(billId, platform, evt){
   if(evt) evt.stopPropagation();
   const isEn = currentLang === 'en';
-  const b = bills.find(x => x.id === Number(billId));
+  const b = [...bills, ...plusActifs].find(x => x.id === Number(billId));
   if(!b) return;
   const title = isEn ? (b.titleEn || b.title) : b.title;
   // L'adresse de la page du projet (scripts/build-bill-pages.js) : c'est elle que Google indexe.
@@ -3737,130 +3360,38 @@ function openBillFromQuery(){
   }
 }
 
-async function renderChallenged(){
-  const el = document.getElementById('challengedList');
-  // Le palmarès se charge MÊME quand la section n'est pas sur cette page : la page des
-  // projets en a besoin pour son filtre « 🔥 Challengés » et pour les badges de ses cartes.
-  // Les pages qui n'affichent ni l'un ni l'autre (votes, ministres…) n'appellent rien.
-  if(el || document.getElementById('billsList')) await chargerChallenges();
+// Les projets les plus actifs (data/site/plusActifs.json, compté au build dans les procès-verbaux).
+// Trois à la fois, neuf en tout ; « Voir plus » passe aux trois suivants et reboucle.
+let actifsPage = 0;
+function renderActifs(){
+  const el = document.getElementById('actifsList');
   if(!el) return;   // vue absente de cette page
+  const bande = document.getElementById('band-actifs');
+  if(bande) bande.style.display = plusActifs.length ? '' : 'none';
   const isEn = currentLang === 'en';
-  const fmt = n => n.toLocaleString(isEn ? 'en-CA' : 'fr-CA');
-  const titleEl = document.getElementById('challengedTitle');
-  const subEl = document.getElementById('challengedSub');
-  if(titleEl) titleEl.textContent = ASSEMBLY.dissolved
-    ? (isEn ? 'Bills citizens had challenged' : 'Projets que les citoyen·ne·s avaient challengés')
-    : (isEn ? 'Bills challenged by citizens' : 'Projets challengés par les citoyen·ne·s');
-  // Pendant la dissolution, on ne promet plus de pétition : ces projets sont morts
-  // au feuilleton, on présente donc la section comme une trace de la législature.
-  if(subEl) subEl.textContent = ASSEMBLY.dissolved
-    ? (isEn
-        ? 'Demands made before the Assembly was dissolved — these bills died with it and would have to start over'
-        : 'Demandes faites avant la dissolution — ces projets sont morts avec elle et devraient repartir de zéro')
-    : (isEn
-        ? `The moment one person asks for an explanation, the bill appears here — pile on in one click; at ${fmt(PETITION_THRESHOLD)}, we push for a petition.`
-        : `Dès qu'une personne demande une explication, le projet apparaît ici — appuyez en un clic ; à ${fmt(PETITION_THRESHOLD)}, on pousse pour une pétition.`);
-
-  const challenged = (challengedCache || [])
-    .map(c => ({ cnt: Number(c.cnt), bill: projetChallenge(c.bill_id) }))
-    .filter(c => c.bill && c.cnt >= CHALLENGE_DISPLAY_MIN)
-    .sort((a, b) => b.cnt - a.cnt)
-    .slice(0, CHALLENGE_DISPLAY_MAX);
-
-  if(challenged.length){
-    // Cartes compactes en GRILLE 3 colonnes, fidèles à la maquette
-    // (Apercu.dc.html) : nº bleu 900 + badge noir/jaune 🔥 N, titre 700,
-    // étape en bas séparée d'une bordure — plus le bouton « Demander »
-    // (3 états, projets actifs seulement) et le partage direct.
-    el.classList.add('ch-grid');
-    // Si la donnée a changé et que la page courante n'existe plus, on recale.
-    challengedPage = Math.min(challengedPage, Math.ceil(challenged.length / 3) - 1);
-    const pageStart = challengedPage * 3;
-    el.innerHTML = challenged.map((c, idx) => {
-      const b = c.bill;
-      const cnt = c.cnt;
-      const title = isEn ? (b.titleEn || b.title) : b.title;
-      const numLabel = isEn ? `Bill ${b.num}` : `PL Nº ${b.num}`;
-      const flames = '🔥'.repeat(Math.max(1, CHALLENGE_TIERS.filter(t => cnt >= t).length));
-      const stepLabels = isEn ? stepsEn : steps;
-      const stageIdx = Math.max(0, Math.min(stepLabels.length - 1, displayStep(b.step) - 1));
-      const stageLabel = b.status === 'encours' && loiVivante(b) ? stepLabels[stageIdx] : statusLabel(b.status, b.step);
-      const petition = cnt >= PETITION_THRESHOLD
-        ? `<div class="ch-petition">⚑ ${isEn ? 'Petition threshold reached' : 'Seuil de pétition atteint'}</div>` : '';
-      const canFlag = peutEtreChallenge(b);
-      const isFlagged = !!myFlaggedBills[b.id];
-      const flagBtnId = 'demand-ch-' + b.id;
-      let demandBtn = '';
-      if(canFlag){
-        if(!currentUser){
-          demandBtn = `<button class="ch-demand" onclick="event.stopPropagation(); goToAccount()">🔒 ${isEn ? 'Sign in to challenge' : 'Se connecter pour challenger'}</button>`;
-        } else if(isFlagged){
-          demandBtn = `<button class="ch-demand on" id="${flagBtnId}" title="${isEn ? 'Click to remove your challenge' : 'Cliquer pour retirer votre challenge'}" onclick="event.stopPropagation(); toggleChallenge(${b.id}, '${flagBtnId}')">✓ ${isEn ? 'Challenged — remove' : 'Challengé — retirer'}</button>`;
-        } else {
-          demandBtn = `<button class="ch-demand" id="${flagBtnId}" onclick="event.stopPropagation(); toggleChallenge(${b.id}, '${flagBtnId}')">✋ ${isEn ? 'Ask for an explanation' : 'Demander une explication'}</button>`;
-        }
-      }
-      return `<div class="ch-card${(idx < pageStart || idx >= pageStart + 3) ? ' ch-hidden' : ''}" onclick="goToTab('projets')">
-        <div class="ch-top">
-          <span class="ch-num">${numLabel}</span>
-          <span class="ch-badge">${flames} ${fmt(cnt)}</span>
-        </div>
-        ${(() => {
-          // « En bref » dans la bande : même phrase, carte plus étroite. Trois lignes au plus.
-          const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
-          if (!court) return `<div class="ch-title">${title}</div>`;
-          const frOff = !isEn && b.titreFrOfficiel;
-          const etiq = frOff ? 'Titre officiel :' : (isEn ? 'Official title:' : 'Titre officiel, en anglais :');
-          return `<div class="sur-titre-officiel">${frOff ? b.title : (b.titleEn || b.title)}${etiq.includes('en anglais') ? ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>' : ''}</div>`
-            + `<div class="ch-title ch-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</div>`;
-        })()}
-        ${petition}
-        <div class="ch-stage">${stageLabel}</div>
-        ${demandBtn}
-        <div class="ch-share">
-          <span>${isEn ? 'Share:' : 'Partager :'}</span>
-          <button onclick="event.stopPropagation(); shareChallenge(${b.id}, ${cnt}, 'x', event)" aria-label="Partager sur X">𝕏</button>
-          <button onclick="event.stopPropagation(); shareChallenge(${b.id}, ${cnt}, 'fb', event)" aria-label="Partager sur Facebook">FB</button>
-          <button onclick="event.stopPropagation(); shareChallenge(${b.id}, ${cnt}, 'copy', event)" aria-label="Copier">⧉</button>
-        </div>
-      </div>`;
-    }).join('');
-    const moreBtn = document.getElementById('chMoreBtn');
-    if(moreBtn) moreBtn.style.display = challenged.length > 3 ? '' : 'none';
-  } else {
-    el.classList.remove('ch-grid');
-    const moreBtn = document.getElementById('chMoreBtn');
-    if(moreBtn) moreBtn.style.display = 'none';
-    el.innerHTML = `<div style="background:var(--card); border:1px dashed var(--line); border-radius:var(--radius); padding:22px 18px; text-align:center; color:var(--slate);">
-      <div style="font-size:26px; margin-bottom:8px;">🔎</div>
-      <div style="font-size:14px; line-height:1.65; max-width:580px; margin:0 auto;">${isEn
-        ? `No one has asked for an explanation yet. The moment someone does, the bill shows up here — ask for an explanation on any active bill to get the ball rolling.`
-        : `Personne n'a encore demandé d'explication. Dès qu'une personne le fait, le projet apparaît ici — demandez une explication sur n'importe quel projet actif pour lancer le bal.`}</div>
-      <button class="sort-toggle" style="margin-top:14px; cursor:pointer;" onclick="goToTab('projets')">${isEn ? 'Go to bills →' : 'Aller aux projets de loi →'}</button>
+  el.innerHTML = plusActifs.slice(actifsPage * 3, actifsPage * 3 + 3).map((b) => {
+    const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
+    const officiel = echapperTexte(isEn ? (b.titleEn || b.title) : b.title);
+    const labels = isEn ? stepsEn : steps;
+    const etape = b.status === 'encours' && loiVivante(b)
+      ? labels[Math.max(0, Math.min(labels.length - 1, displayStep(b.step) - 1))] : statusLabel(b.status, b.step);
+    const fiche = adresseProjet({ num: b.num, legislature: LEGISLATURE_SK }, true);
+    return `<div class="ch-card" onclick="if(!event.target.closest('a,button')) location.href='${fiche}'">
+      <div class="ch-top"><span class="ch-num">${isEn ? 'Bill' : 'PL Nº'} ${b.num}</span>
+        <span class="ch-jours">${b.jours} ${isEn ? (b.jours > 1 ? 'days of activity' : 'day of activity') : (b.jours > 1 ? 'jours d’activité' : 'jour d’activité')}</span></div>
+      ${court ? `<div class="sur-titre-officiel">${officiel}${!isEn && !b.titreFrOfficiel ? ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>' : ''}</div>` : ''}
+      <a class="ch-title${court ? ' ch-enbref' : ''}" href="${fiche}">${court ? `<span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${echapperTexte(court)}` : officiel}</a>
+      <div class="ch-stage">${etape}${b.lastActivity ? ` · ${dateLisible(b.lastActivity, isEn)}` : ''}</div>
+      <div class="ch-share"><span>${isEn ? 'Share:' : 'Partager :'}</span>
+        <button onclick="shareBill(${b.id}, 'x', event)" aria-label="${isEn ? 'Share on X' : 'Partager sur X'}">𝕏</button>
+        <button onclick="shareBill(${b.id}, 'fb', event)" aria-label="${isEn ? 'Share on Facebook' : 'Partager sur Facebook'}">FB</button>
+        <button onclick="shareBill(${b.id}, 'copy', event)" aria-label="${isEn ? 'Copy link' : 'Copier le lien'}">⧉</button></div>
     </div>`;
-  }
+  }).join('');
+  const plus = document.getElementById('chMoreBtn');
+  if(plus) plus.style.display = plusActifs.length > 3 ? '' : 'none';
 }
-
-// « Voir plus » : REMPLACE les 3 cartes visibles par les 3 suivantes
-// (slide-in décalé de 80 ms par carte), et reboucle au début après la
-// dernière page.
-function showMoreChallenged(){
-  const cards = Array.from(document.querySelectorAll('#challengedList .ch-card'));
-  if(cards.length <= 3) return;
-  const pages = Math.ceil(cards.length / 3);
-  challengedPage = (challengedPage + 1) % pages;
-  const start = challengedPage * 3;
-  cards.forEach((card, i) => {
-    const show = i >= start && i < start + 3;
-    card.classList.remove('ch-reveal');
-    card.classList.toggle('ch-hidden', !show);
-    if(show){
-      void card.offsetWidth; // force le redémarrage de l'animation
-      card.classList.add('ch-reveal');
-      card.style.animationDelay = ((i - start) * 0.08) + 's';
-    }
-  });
-}
+function voirPlusActifs(){ actifsPage = (actifsPage + 1) % Math.max(1, Math.ceil(plusActifs.length / 3)); renderActifs(); }
 
 // (deputeById et voteById sont construits dans chargerDonnees.)
 
@@ -4715,27 +4246,23 @@ try{ localStorage.setItem('dq:dernier-volet', JSON.stringify({ ville: 'assemblee
   renderStepFilters();
   updateSortToggleLabel();  updateMinistresSortLabel();
   renderAccountBox();
-  renderAdminFlagCounts();
   renderComparateurSelects();
   renderComparateurTable();
   renderBills();
+  renderActifs();
   renderApercuBills();
   renderVotes();
   renderDeputes();
   renderNews();
   renderMotions();
-  // Les listes du HTML s'effacent dès que leurs cartes sont là — AVANT l'appel réseau de
-  // renderChallenged, sinon l'accueil montrait les deux versions le temps de sa réponse.
+  // Les listes du HTML s'effacent dès que leurs cartes sont là — sinon l'accueil
+  // montrerait les deux versions.
   retirerPrerendus(['apercuBills', 'newsItems', 'bills', 'votes', 'ministers', 'deputesRaw']);
   // Textes traduits, listes dessinées : la page anglaise peut se montrer (le <head> la cache).
   // Pas plus tard : la suite attend Supabase, et la page restait cachée jusqu'à 0,9 s de plus.
   // Sur /promesses et /sources, ce qui suit ne fait pas d'appel réseau : leurs listes sont
   // dessinées avant le premier affichage.
   document.documentElement.classList.add('dq-pret');
-  // Attendu : renderChallenged charge le cache PUIS re-rend la liste des projets.
-  // Sans l'attendre, ce re-rendu tardif referme la carte ouverte par le lien
-  // profond (?pl=NUM) — d'où le await avant openBillFromQuery plus bas.
-  await renderChallenged();
   promPret = true;
   renderPromises();
   await loadSnoozedSections();

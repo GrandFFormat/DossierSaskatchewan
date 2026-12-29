@@ -548,12 +548,9 @@ html[data-theme="dark"] .hero-h1-md, html[data-theme="dark"] .section-head{borde
 html[data-theme="dark"] #view-apercu .calendar-box.nb-etat{background:#1d3b2a; color:#dff3e6;}
 html[data-theme="dark"] #view-apercu .calendar-box.nb-etat .status{color:#dff3e6;}
 
-/* 2. Les projets signalés par les citoyen·ne·s. */
+/* 2. Les projets les plus actifs. */
 #view-apercu .nb-signales{margin:40px 0 0;}
-#view-apercu .nb-signales #challengedSub{display:none;}
-#view-apercu .nb-avis-petition{display:flex; gap:10px; align-items:flex-start; margin:0 0 18px; font-size:13px; line-height:1.5; color:var(--ink-2);}
-#view-apercu .nb-avis-petition::before{content:'!'; flex:none; width:14px; height:14px; margin-top:2px; border:1.5px solid var(--nb-rouge-encre); border-radius:50%; color:var(--nb-rouge-encre); font-size:10px; font-weight:700; line-height:12px; text-align:center;}
-#view-apercu #challengedList.ch-grid{grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px;}
+#view-apercu #actifsList.ch-grid{grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px;}
 #view-apercu .ch-card{background:var(--card); border:0; border-top:4px solid var(--nb-rouge); border-radius:0; box-shadow:0 1px 2px rgba(43,43,45,.14); padding:18px 20px 18px;}
 #view-apercu .ch-num{font-family:var(--nb-titre); font-weight:600; font-size:22px; color:var(--nb-bleu);}
 #view-apercu .ch-badge{background:transparent; border:0; color:var(--nb-rouge-encre); font-family:var(--nb-titre); font-weight:700; font-size:22px; padding:0; box-shadow:none;}
@@ -964,7 +961,7 @@ html:not([lang="en"]) .brand .city-flip{padding-left:16px;}
 }
 /* Les projets signalés : une colonne sur téléphone, au lieu de trois colonnes de 100 px. */
 @media (max-width:640px){
-  #band-challenged #challengedList.ch-grid{grid-template-columns:1fr;}
+  #band-actifs #actifsList.ch-grid{grid-template-columns:1fr;}
 }
 
 /* N.-B. : la page des bénévoles (23 nov. 2026). */
@@ -980,7 +977,6 @@ html[data-theme="dark"] .lien-benevoles .paix-sombre{display:block;}
 .benevoles-titre{margin:44px 0 0; font-family:var(--nb-titre); font-size:30px; line-height:1.1; text-transform:uppercase; color:var(--ink);}
 
 /* N.-B. (Martin, 3 déc. 2026) : la bande des projets les plus consultés. */
-#view-apercu .nb-avis-petition[hidden]{display:none;}
 #view-apercu .nb-avis-vues::before{content:'i'; font-style:italic;}
 #view-apercu .ch-badge.ch-rang{color:var(--nb-bleu);}
 html[data-theme="dark"] #view-apercu .ch-badge.ch-rang{color:var(--gold);}
@@ -1206,3 +1202,6 @@ html[data-theme="dark"] .th-commerce{--th:#aeadf5;}
   max-width:58%; text-align:right; line-height:1.3;}
 .nl-etude-note2{margin-top:-6px;}
 @media (max-width:600px){ .nl-etude-liste{grid-template-columns:1fr;} }
+.ch-jours{font-size:12px; font-weight:600; border:1px solid var(--nb-filet); padding:3px 8px; white-space:nowrap;}
+a.ch-title{color:inherit; text-decoration:none;}
+a.ch-title:hover{text-decoration:underline;}

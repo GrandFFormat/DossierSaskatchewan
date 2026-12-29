@@ -236,25 +236,22 @@ function goToFederal(evt){
       <div class="status" data-i18n="cal.status">The Assembly has been sitting since October 27, 2026 · third session of the 30th Legislature</div>
     </div>
 
-        <div class="nb-signales" id="band-challenged">
-    <div class="section-head" id="sec-challenged">
+        <div class="nb-signales" id="band-actifs">
+    <div class="section-head" id="sec-actifs">
       <div>
-        <h2 id="challengedTitle">Bills challenged by citizens</h2>
-        <div class="sub" id="challengedSub"></div>
+        <h2 data-i18n="h.actifs">Most active bills</h2>
+        <div class="sub" data-i18n="actifs.sub">Ranked by the number of days with a step or a recorded vote in the official minutes; ties go to the most recent.</div>
       </div>
-      <a class="ch-more" id="chMoreBtn" role="button" tabindex="0" onclick="showMoreChallenged()" data-i18n="ch.more" style="display:none;">See more →</a>
+      <a class="ch-more" id="chMoreBtn" role="button" tabindex="0" onclick="voirPlusActifs()" data-i18n="ch.more" style="display:none;">See more →</a>
     </div>
-    <p class="nb-avis-petition"><span data-i18n="ch.papier"><b>✍️ In Saskatchewan, a petition is still signed in ink.</b> No online petitions: every signature must be original, written on the petition itself, with no photocopies, faxes or electronic versions. And a petition only reaches the House if an MLA agrees to present it. Quebec’s <a href="https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html" target="_blank" rel="noopener">National Assembly</a> has accepted online petitions since 2009, the <a href="https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-e.html" target="_blank" rel="noopener">House of Commons</a> since 2015. <a href="https://www.legassembly.sk.ca/media/xq4ddcwt/practical-guide-to-petitions-october-2024-v10.pdf" target="_blank" rel="noopener">The official rules ↗</a></span></p>
-    <div id="challengedList"></div>
-    <p class="nb-agir"><span data-i18n="signales.agir">To act officially:</span> <a href="/ministres" data-i18n="signales.depute">write to your MLA</a></p>
+    <div id="actifsList" class="ch-grid"></div>
     </div>
-
 
         <div class="nb-recents">
     <div class="nb-recents-projets">
     <div class="section-head" id="sec-projets-recents">
       <div>
-        <h2 data-i18n="h.billsrecent">Recently active bills</h2>
+        <h2 data-i18n="h.billsrecent">Also active recently</h2>
       </div>
       <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">See all →</a>
     </div>
@@ -500,17 +497,7 @@ function goToFederal(evt){
     <div id="billsList"></div>
     <!--PRERENDU:billsList-->
 
-    <!-- Explainer « challenger » : adapté au VRAI mécanisme du site (compte
-         requis, 1 demande par personne, paliers 500/1000) — la maquette disait
-         « pas de compte requis », ce qui ne correspond pas à la réalité. -->
-    <div class="band band-yellow bleed" id="band-challenge-explainer">
-      <h2 data-i18n="chexp.h">✋ What is “challenging”?</h2>
-      <p data-i18n="chexp.p1">One click on “Ask for an explanation” = a citizen request for the bill's sponsor to explain it in plain language, and for us to keep an eye on it together.</p>
-      <p data-i18n="chexp.p2">An account (email) is required — one request per person, no anonymous requests. Each bill's total is public: it shows which bills people want explained.</p>
-    </div>
-
-    <!-- Reste des projets (3e et suivants) — la bande jaune ci-dessus
-         s'intercale ainsi entre le 2e et le 3e projet. -->
+    <!-- Reste des projets (3e et suivants) -->
     <div id="billsListRest"></div>
   </section>
 
@@ -683,7 +670,6 @@ function goToFederal(evt){
       </div>
       <div class="account-note" id="accountStatusNote">Connectez-vous pour synchroniser les ministres, député·e·s et projets de loi que vous suivez entre vos appareils.</div>
     </div>
-    <div id="adminFlagCounts"></div>
 
     <!-- Entrée permanente vers /promesses (la vue n'a pas d'onglet — voir la
          décision : on lui en donnera un si la page est visitée souvent). -->
