@@ -1317,10 +1317,3 @@ html[lang] #view-apercu:not(:has(#band-actu:not([hidden]))) .nb-recents-cote{mar
 html[lang] #view-apercu .nb-signales .section-head h2{font-size:clamp(28px,3.4vw,40px); line-height:.95; letter-spacing:0;}
 html[lang] #view-apercu .nb-signales .section-head{border-bottom-color:var(--nb-bleu);}
 html[lang] #view-apercu .nb-signales .section-head .sub{font-size:13px; line-height:1.5;}
-/* Les pétitions : sous le Journal, sur le papier. */
-html[lang] #band-actu .actu-grid > div + div{margin-top:56px; padding-top:32px; border-top:1px solid var(--nb-filet);}
-html[lang] #band-actu #sec-petitions h2{font-size:28px; line-height:1.05; letter-spacing:0; color:var(--ink);}
-html[lang] #band-actu #sec-petitions .sub{font-family:'Barlow',system-ui,sans-serif; font-size:14px; line-height:1.5; color:var(--slate); opacity:1;}
-html[lang] #band-actu #body-petitions{padding-left:40px;}
-html[lang] #band-actu #body-petitions :is(p, li, b, span, a){color:var(--ink);}
-@media (max-width:900px){ html[lang] #band-actu #body-petitions{padding-left:0; margin-top:16px;} }
