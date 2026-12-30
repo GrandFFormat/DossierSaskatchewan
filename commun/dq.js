@@ -3174,6 +3174,15 @@ function renderBills(keyword){
     el.innerHTML = `<div class="no-results">${isEn ? 'No bill matches this search.' : 'Aucun projet de loi ne correspond à cette recherche.'}</div>`;
     if(rest) rest.innerHTML = '';
   }
+  // Le premier projet arrive ouvert (Martin, 30 déc. 2026), sans défilement ;
+  // l'accordéon de toggleBillSummary le referme quand on en ouvre un autre.
+  const premier = list.length && !billsAjoutSeulement ? el.querySelector('.bill-summary') : null;
+  if(premier && !document.querySelector('.bill-summary.open')){
+    premier.classList.add('open');
+    remplirResume(premier);
+    const h = document.getElementById('hint-' + premier.id);
+    if(h) h.textContent = t('btn.hideSummary');
+  }
   // (idem : le compteur de l accueil vient de stats.json.)
   // Titre de résultats + note (suivent le filtre actif et la langue)
   renderBillsQuickFilters();
